@@ -56,11 +56,13 @@ These are risks identified from the data and pipeline. System-level behavior rem
 
 ## 5. Privacy, Consent, Rights/Access, and Data Governance
 
-Both original PDFs match the file fingerprints in the Week 3 manifest. The volatility file is **NBER Working Paper 22208, revised June 2016**. The inventory lists **2017**, the journal publication year. *Time Series Momentum* is the **2012** journal article. The inventory records access through UTM Library/EZproxy. Sharing permissions for both PDFs and their full-text extracts remain **to be verified**. [NBER working paper](https://www.nber.org/papers/w22208) · [Time Series Momentum journal article](https://doi.org/10.1016/j.jfineco.2011.11.003)
+Both source PDFs match the SHA-256 fingerprints recorded in the Week 3 manifest. The volatility source is Moreira and Muir’s *Volatility Managed Portfolios*, NBER Working Paper 22208, revised in June 2016 and downloaded from NBER. The momentum source is the 2012 *Time Series Momentum* journal article, downloaded from Elsevier ScienceDirect. All 426 chunks lack saved PDF page numbers, so page-level traceability remains a gap. [NBER record](https://www.nber.org/papers/w22208) · [Journal article](https://doi.org/10.1016/j.jfineco.2011.11.003)
 
-The extracted text includes author emails and office addresses. These details are unnecessary for the strategy explanations. Author names are relevant for citations. The project did not recruit participants or collect personal records directly from users for this corpus, so participant consent is recorded as **N/A**.
+The NBER PDF carries a copyright notice. The momentum PDF is marked CC BY-NC-ND 3.0. The review found source PDFs and full-text exports on the public GitHub repository. Permission to publish the processed exports remains **To verify**. The project owner will check the terms for the intended use and review access to the copies already on GitHub. [NBER PDF](https://www.nber.org/system/files/working_papers/w22208/w22208.pdf#page=1) · [Creative Commons licence](https://creativecommons.org/licenses/by-nc-nd/3.0/)
 
-The project owner will maintain the source inventory, record edition and fingerprint changes, and replace or remove affected chunks when a source changes. Procedures for reviewing, retaining, or removing superseded material still need to be documented.
+The extracted text contains author emails and office addresses. The project owner will exclude these contact details from the searchable corpus and retain author names for citations. Participant consent is recorded as **N/A** because the corpus came from research papers and the project involved no participant recruitment or direct collection of user records.
+
+The project owner is responsible for maintaining the source inventory. When a PDF is replaced, the owner will record the new edition and fingerprint, regenerate the affected chunks, and remove the superseded chunks from the searchable corpus. The procedure for archiving or deleting older files still needs to be documented.
 
 ## 6. Mitigation Plan and Residual Risk
 

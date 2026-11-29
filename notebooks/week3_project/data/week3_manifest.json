@@ -9,7 +9,7 @@
       "prepared_output": "data/processed/engineer Volatility Managed Portfolios_prepared_text.jsonl",
       "prepared_sha256": "518893812721076ecc432bece4c0b9be89294afd44b2d99ee5c113b77c1b9cb7",
       "processing_note": "fixed-char-500",
-      "source_version": "Not verified",
+      "source_version": "NBER Working Paper 22208, revised June 2016",
       "access_rights": "Not verified",
       "status": "Prepared; quality review pending"
     },
@@ -20,7 +20,7 @@
       "prepared_output": "data/processed/engineer Time series momentum_prepared_text.jsonl",
       "prepared_sha256": "8f3b396035e154d40beb7dead8e93c80f91f14fc3113200f8315eaeb35c1c9dc",
       "processing_note": "fixed-char-500",
-      "source_version": "Not verified",
+      "source_version": "Journal of Financial Economics, 2012",
       "access_rights": "Not verified",
       "status": "Prepared; quality review pending"
     }
