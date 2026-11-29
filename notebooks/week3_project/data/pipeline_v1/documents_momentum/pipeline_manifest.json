@@ -1,6 +1,6 @@
 {
   "pipeline_version": "week3-v1",
-  "generated_at_utc": "2026-11-15T16:11:45.750942+00:00",
+  "generated_at_utc": "2026-11-28T08:33:52.803566+00:00",
   "data_type": "documents_momentum",
   "configuration": {
     "chunk_size": 500,
