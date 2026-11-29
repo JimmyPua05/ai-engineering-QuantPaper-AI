@@ -55,9 +55,9 @@ Quantitative finance research papers often contain mathematical formulas and tec
 | Week | Focus | Deliverable | Status |
 |------|-------|-------------|--------|
 | W1 | System map + project scope | README + project scope document | ✅ Completed |
-| W2 | Related work review + data source selection | Literature review + confirmed data sources | ✅ Not started |
-| W3 | Data processing + retrieval design | Document-processing and retrieval prototype | ✅ Not started |
-| W4 | Data quality and responsible data | Working research retrieval and question-answering prototype | ✅ Not started |
+| W2 | Related work review + data source selection | Literature review + confirmed data sources | ✅ Completed |
+| W3 | Data processing + retrieval design | Document-processing and retrieval prototype | ✅ Completed |
+| W4 | Data quality and responsible data | Working research retrieval and question-answering prototype | ✅ Completed |
 | W5 | Python code generation | Initial code-generation prototype | ⬜ Not started |
 | W6 | Automated validation | Test cases and reference implementations | ⬜ Not started |
 | W7 | Evaluation | Experimental results and comparison | ⬜ Not started |
