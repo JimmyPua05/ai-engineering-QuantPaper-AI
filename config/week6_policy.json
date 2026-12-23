@@ -1,0 +1,28 @@
+{
+  "version": "1.5",
+  "model": "qwen2.5-coder:7b",
+  "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 160,
+    "num_ctx": 2048
+  },
+  "max_question": 400,
+  "max_context": 300,
+  "contexts": {
+    "[G1]": "ec0570b30e65f023e012a2d83bcd29e68bb2036be4f4df04409245dc0c205434",
+    "[A1]": "3e7dc886bdde30da16889630ff5991781e3b0d8b5f2cd560538522bf38ae320a",
+    "[A2]": "12617453edc558affd62bca82d162209fc4806f3aaa84f9319a4dff912e70bf5",
+    "[G2]": "d57f3400503d57f4441e3004a08809c3c360aff13f292dda2c45802589ee7d1b",
+    "[G3]": "e1277be1981c0e20fc79a9ecf6cc3a3447142b903580c9abbc71fabf5fc11221",
+    "[A3]": "27307b4a40316a85a367fcb45eabc09c982d32cea92b3c6cee068a5c8ccd730e",
+    "[G4]": "3d902cd0e96bb2c3ba6db492c4b7a03ea67758117c6be324778784cee2c05f36",
+    "[A4]": "f8a650562b7fe57e89479518ff4caf09c1023ed913d8aac703dfe3e31d17ab1c",
+    "[S1]": "ff7dc2017b68a7986ec59db17e7e48719c8239032fe26fae98e81f7f5827418f",
+    "[S2]": "2d049685780277fe7671f5786f4ecd3f3c42055cce34f44fe7c1fc8858abc39f",
+    "[N1]": "80aba2922d8f3a36fc741c644aec2d9d3030912d2f953bf8e6e51efd2e95ab05",
+    "[N2]": "2c3fb9c2af337bd899969e005cd1aa165a3f178ca2b689fa8eaa01b47999747b"
+  },
+  "promotion": "V1"
+}

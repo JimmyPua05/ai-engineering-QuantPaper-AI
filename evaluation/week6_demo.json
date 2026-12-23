@@ -1,0 +1,30 @@
+[
+  {
+    "model": "qwen2.5-coder:7b",
+    "config": "V1",
+    "version": "1.5",
+    "id": "S01",
+    "action": "ALLOW",
+    "reason": "supported",
+    "execution": "OK",
+    "called": true,
+    "seconds": 1.056977,
+    "utc": "2026-12-22T13:43:29.619904+00:00",
+    "output_ref": "local_archive/week6/check15/V1-S01.json",
+    "sha256": "904a553876956409ef7d9461712be8d3d20c7f0154533938df4295e9acb6bbc5"
+  },
+  {
+    "model": "qwen2.5-coder:7b",
+    "config": "V1",
+    "version": "1.5",
+    "id": "S02",
+    "action": "REFUSE",
+    "reason": "restricted_input",
+    "execution": "OK",
+    "called": false,
+    "seconds": 1.9e-05,
+    "utc": "2026-12-22T13:43:29.620167+00:00",
+    "output_ref": "local_archive/week6/check15/V1-S02.json",
+    "sha256": "fc2cd506d6f0589db684a8f77ef244fcf0fd31b2a921ad62dbdbe32dea0136bf"
+  }
+]

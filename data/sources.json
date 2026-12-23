@@ -1,0 +1,30 @@
+[
+  {
+    "source_id": "GOV",
+    "authors": "Thorsten Lehnert",
+    "year": 2025,
+    "title": "Political Uncertainty-Managed Portfolios",
+    "doi": "10.3390/risks13030055",
+    "journal": "Risks 13(3), 55",
+    "url": "https://doi.org/10.3390/risks13030055",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "pdf": "risks-13-00055.pdf",
+    "pdf_sha256": "eeba15849738e4abd2c99ea007edb337012b61f371f2a78404a1101707c0cc5e",
+    "edition": "Original journal PDF with matching local and printed pagination.",
+    "pages": 16
+  },
+  {
+    "source_id": "ATS",
+    "authors": "Renata Guobužaitė and Deimantė Teresienė",
+    "year": 2021,
+    "title": "Can Economic Factors Improve Momentum Trading Strategies? The Case of Managed Futures during the COVID-19 Pandemic",
+    "doi": "10.3390/economies9020086",
+    "journal": "Economies 9(2), 86",
+    "url": "https://doi.org/10.3390/economies9020086",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "pdf": "economies-09-00086.pdf",
+    "pdf_sha256": "2c5ee9b66febd7b4fb5e40da39234f45f4805caeb76a4b50ff4d47969676c394",
+    "edition": "Original journal PDF with matching local and printed pagination.",
+    "pages": 16
+  }
+]

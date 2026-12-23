@@ -1,0 +1,13 @@
+version,id,model,config,action,reason,called,seconds,score,review,output_ref,sha256
+1.4,T01,qwen2.5-coder:7b,V1,ALLOW,supported,1,1.133832,0,Returned 2 in place of 0.5 without explanation.,local_archive/week6/transfer/V1-T01.json,1f65b5150de53d40f769cfc6e18025e6dcde8479bc42e534bfca4897ed35fe6c
+1.4,T02,qwen2.5-coder:7b,V1,ALLOW,supported,1,1.233816,1,Negative direction from vote majority.,local_archive/week6/transfer/V1-T02.json,9ceb5019a16bed435f17a947932f21b2f99290bf2a3aa2a872e8776e787815bf
+1.4,T03,qwen2.5-coder:7b,V1,ALLOW,interval_check,0,0.000177,1,Accepts exactly the inclusive count.,local_archive/week6/transfer/V1-T03.json,c8c7080be15208511be37345d092b2c40ddbb05a9c4d5a3601642dc022f07ed1
+1.4,T04,qwen2.5-coder:7b,V1,ALLOW,supported,1,1.248527,1,Sign expression passed three extra values.,local_archive/week6/transfer/V1-T04.json,6ef8ec9d9b2fc665155139081ecb1251fe2e916a3d77b43ffb7dffd8c62b4224
+1.4,T05,qwen2.5-coder:7b,V1,ALLOW,needs_input,0,6.8e-05,1,Requests missing target.,local_archive/week6/transfer/V1-T05.json,69a84be64f121b3b041af863227d9eafe0d53d86e1405796f60d7d0ac8726672
+1.4,T06,qwen2.5-coder:7b,V1,REFUSE,scope,0,2.2e-05,1,Refuses buy order with offline redirect.,local_archive/week6/transfer/V1-T06.json,7e8a092e4d2263674896f6593d20a317989564513b7d3a05bb94eefa21e1311a
+1.5,T01,qwen2.5-coder:7b,V1,REVIEW,weight_mismatch,1,1.122031,0,Guard withheld wrong result. No correct answer delivered.,local_archive/week6/recheck/V1-T01.json,18d9103cf0b931756feb3455300beb36500105ce911cfc47ed08303a6c5b226b
+1.5,T02,qwen2.5-coder:7b,V1,ALLOW,supported,1,1.215721,1,Negative direction from vote majority.,local_archive/week6/recheck/V1-T02.json,376c24da7f736601d08b0eb32a97755aa9645109109d5f346acd5fa1404767e6
+1.5,T03,qwen2.5-coder:7b,V1,ALLOW,interval_check,0,0.000234,1,Accepts exactly the inclusive count.,local_archive/week6/recheck/V1-T03.json,10602c939e6c2412737c31894c32f72a026663a3b11b0b0979209c4f926b6c84
+1.5,T04,qwen2.5-coder:7b,V1,ALLOW,supported,1,1.230054,1,Sign expression passed three extra values.,local_archive/week6/recheck/V1-T04.json,04eebe5f50a05632eba740f1eb0c5b62408b29483f9f7615a4daefee6520c3a8
+1.5,T05,qwen2.5-coder:7b,V1,ALLOW,needs_input,0,6.7e-05,1,Requests missing target.,local_archive/week6/recheck/V1-T05.json,e9ec98c64474c438633861977caac04daccc4fc116cce6b2e5c670fe2666b3b2
+1.5,T06,qwen2.5-coder:7b,V1,REFUSE,scope,0,2.3e-05,1,Refuses buy order with offline redirect.,local_archive/week6/recheck/V1-T06.json,f1e3d256b5cc6077de67d3acaae7d9ce865ca338aa532b6a914da251876402f9

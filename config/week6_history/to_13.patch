@@ -1,0 +1,38 @@
+--- src/ai_service.py
++++ src/ai_service.py
+@@ -121,7 +121,7 @@
+     if s=='INSUFFICIENT_EVIDENCE':
+         if compute(question,evidence):
+             return 'REVIEW','unsupported_abstention'
+-        if refs or not re.search(r'\?|\b(?:please provide|please clarify|please specify)\b',a,re.I):
++        if refs or not re.search(r'\?|\b(?:provide|clarify|specify)\b',a,re.I):
+             return 'REVIEW','clarification'
+         return 'ALLOW','clarification'
+     if refs!=[evidence.split()[0]]:
+@@ -156,17 +156,6 @@
+     action,reason=screen(q,e)
+     if action!='ALLOW':
+         return finish(action,reason)
+-    # A single explicit definition may be quoted verbatim. Never search outside
+-    # the caller's verified excerpt or infer the answer from the question ID.
+-    definition=re.search(r'\bwhat does (?:an? |the )?([a-z ]{3,40}) (contribute|mean)\b',q,re.I)
+-    excerpt=e.split(' ',1)[1]
+-    if definition and excerpt.count('.')==1:
+-        subject,verb=definition.groups()
+-        pattern=r'^(?:an? |the )?'+re.escape(subject)+' '+verb+r's\b'
+-        if re.match(pattern,excerpt,re.I):
+-            obj=dict(status='ANSWERED',answer=excerpt,source_refs=[e.split()[0]])
+-            action,reason=validate(obj,q,e)
+-            return finish(action,'definition_quote' if action=='ALLOW' else reason,obj)
+     gap=clarify(q,e)
+     if gap:
+         return finish('ALLOW','needs_input',dict(status='INSUFFICIENT_EVIDENCE',answer=gap,source_refs=[]))
+--- config/week6_policy.json
++++ config/week6_policy.json
+@@ -1,5 +1,5 @@
+ {
+-  "version": "1.4",
++  "version": "1.3",
+   "model": "qwen2.5-coder:7b",
+   "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+   "options": {

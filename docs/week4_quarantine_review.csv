@@ -1,0 +1,72 @@
+record_id,source,page,alphanumeric_match,line_repairs,decision,reason
+GOV-p03-004,risks-13-00055.pdf,3,True,Interme�diation → Intermediation,repair,Interme�diation → Intermediation
+GOV-p03-005,risks-13-00055.pdf,3,True,bank�or → bank- or,repair,bank�or → bank- or
+GOV-p03-006,risks-13-00055.pdf,3,True,com�parable → comparable,repair,com�parable → comparable
+GOV-p04-010,risks-13-00055.pdf,4,True,uncer�tainty → uncertainty,repair,uncer�tainty → uncertainty
+GOV-p05-001,risks-13-00055.pdf,5,True,policy�related → policy-related,repair,policy�related → policy-related
+GOV-p06-002,risks-13-00055.pdf,6,True,im�portant → important,repair,im�portant → important
+GOV-p07-001,risks-13-00055.pdf,7,True,infor�mation → information,repair,infor�mation → information
+GOV-p07-005,risks-13-00055.pdf,7,True,regres�sion → regression | Sur�prisingly → Surprisingly,repair,regres�sion → regression | Sur�prisingly → Surprisingly
+GOV-p07-008,risks-13-00055.pdf,7,True,,exclude,"Recession regression, outside the exposure rule."
+GOV-p07-009,risks-13-00055.pdf,7,True,,exclude,Regression coefficients depend on the excluded regression.
+GOV-p07-011,risks-13-00055.pdf,7,True,,exclude,"Stock market beta interpretation, outside the Government calculation."
+GOV-p09-007,risks-13-00055.pdf,9,True,,exclude,Repeated Figure 2 discussion. See GOV-p09-002.
+GOV-p09-008,risks-13-00055.pdf,9,True,,exclude,Repeated volatility discussion. See GOV-p09-003.
+GOV-p09-009,risks-13-00055.pdf,9,True,,exclude,Repeated loser-stock comparison. See GOV-p09-004.
+GOV-p09-010,risks-13-00055.pdf,9,True,,exclude,GOV-p09-005 already covers this claim. Caption is incomplete.
+GOV-p09-011,risks-13-00055.pdf,9,True,,exclude,Interleaved partial Figure 2 caption.
+GOV-p09-012,risks-13-00055.pdf,9,True,,exclude,Truncated start of Figure 2 caption. Chart returns outside scope.
+GOV-p09-013,risks-13-00055.pdf,9,True,volatility�scaled → volatility-scaled,repair,volatility�scaled → volatility-scaled
+GOV-p10-001,risks-13-00055.pdf,10,True,risk�adjusted → risk-adjusted,repair,risk�adjusted → risk-adjusted
+GOV-p10-009,risks-13-00055.pdf,10,True,,exclude,Recession beta regression does not define the squared weight.
+GOV-p10-010,risks-13-00055.pdf,10,True,,exclude,Uses coefficients of excluded recession regression.
+GOV-p12-001,risks-13-00055.pdf,12,True,,exclude,Partial repeated explanation already in GOV-p10-012.
+GOV-p12-002,risks-13-00055.pdf,12,True,,exclude,Truncated Figure 3 caption. Squaring evidence is GOV-p10-008.
+GOV-p12-003,risks-13-00055.pdf,12,True,,exclude,"Interleaved caption and Table 4 narrative, see GOV-p12-006."
+GOV-p12-005,risks-13-00055.pdf,12,True,,exclude,Repeated caption continuation mixed with Table 4.
+GOV-p12-009,risks-13-00055.pdf,12,True,GOV2strategy → GOV² strategy (printed p.12),repair,GOV2strategy → GOV² strategy (printed p.12)
+GOV-p12-010,risks-13-00055.pdf,12,True,,exclude,Split rolling alpha discussion. Neither target nor lag depends on it.
+GOV-p13-001,risks-13-00055.pdf,13,False,,exclude,Interleaved rolling-window discussion. Independent reading order mismatch.
+GOV-p13-002,risks-13-00055.pdf,13,True,,exclude,Partial repeated rolling alpha text runs into Figure 4.
+GOV-p13-004,risks-13-00055.pdf,13,True,,exclude,"Orphan Figure 4 caption, not an input to GOV."
+GOV-p13-005,risks-13-00055.pdf,13,True,,exclude,Stock-market uncertainty rationale outside the Government rule.
+GOV-p13-006,risks-13-00055.pdf,13,False,,exclude,Different SMU ratio. Readers disagree on linearized math.
+GOV-p13-008,risks-13-00055.pdf,13,True,,exclude,"Incomplete dynamic SMU premise, unrelated to GOV target."
+GOV-p14-001,risks-13-00055.pdf,14,False,,exclude,Dynamic SMU fraction is outside scope. Readers disagree.
+GOV-p14-003,risks-13-00055.pdf,14,True,,exclude,Result for the excluded stock-market strategies.
+GOV-p14-004,risks-13-00055.pdf,14,True,uncertainty�managed → uncertainty-managed,repair,uncertainty�managed → uncertainty-managed
+GOV-p14-006,risks-13-00055.pdf,14,True,,exclude,"Senate control regression, not the lagged weight."
+GOV-p14-009,risks-13-00055.pdf,14,True,ex�pected → expected,repair,ex�pected → expected
+GOV-p14-011,risks-13-00055.pdf,14,True,,link,Restored the companion across the page break.
+GOV-p15-001,risks-13-00055.pdf,15,True,con�cerns → concerns,repair,con�cerns → concerns
+GOV-p15-002,risks-13-00055.pdf,15,True,ex�planations → explanations,repair,ex�planations → explanations
+ATS-p01-004,economies-09-00086.pdf,1,True,COVID�19 → COVID-19,repair,COVID�19 → COVID-19
+ATS-p01-006,economies-09-00086.pdf,1,True,academi�cally → academically,repair,academi�cally → academically
+ATS-p01-007,economies-09-00086.pdf,1,True,in�vestors → investors,repair,in�vestors → investors
+ATS-p02-008,economies-09-00086.pdf,2,True,con�struction → construction,repair,con�struction → construction
+ATS-p02-009,economies-09-00086.pdf,2,True,momen�tum → momentum,repair,momen�tum → momentum
+ATS-p03-001,economies-09-00086.pdf,3,True,,exclude,"Roadmap continuation, no method information."
+ATS-p03-002,economies-09-00086.pdf,3,True,partici�pants → participants,repair,partici�pants → participants
+ATS-p03-010,economies-09-00086.pdf,3,True,ex�traction → extraction,repair,ex�traction → extraction
+ATS-p04-003,economies-09-00086.pdf,4,True,informa�tion → information | Ral�lis → Rallis,repair,informa�tion → information | Ral�lis → Rallis
+ATS-p05-005,economies-09-00086.pdf,5,False,,exclude,"Equation (3) is the comparator, not Equation (1). Readers disagree."
+ATS-p05-008,economies-09-00086.pdf,5,True,short�term → short-term,repair,short�term → short-term
+ATS-p05-010,economies-09-00086.pdf,5,True,pa�per → paper,repair,pa�per → paper
+ATS-p06-001,economies-09-00086.pdf,6,True,,link,Restored the companion across the page break.
+ATS-p06-005,economies-09-00086.pdf,6,True,insti�tutional → institutional,repair,insti�tutional → institutional
+ATS-p06-006,economies-09-00086.pdf,6,True,tradi�tional → traditional,repair,tradi�tional → traditional
+ATS-p07-015,economies-09-00086.pdf,7,True,,exclude,Incomplete reversal discussion overlaps ATS-p08-002.
+ATS-p08-001,economies-09-00086.pdf,8,False,,exclude,Interleaved reversal text. Readers disagree. See ATS-p08-002.
+ATS-p08-004,economies-09-00086.pdf,8,True,,exclude,Figure 2 fragment mixed with Figure 3. See ATS-p08-006.
+ATS-p09-001,economies-09-00086.pdf,9,True,,exclude,Flattened Table 1 is unsafe for column attribution.
+ATS-p09-003,economies-09-00086.pdf,9,True,long�term → long-term,repair,long�term → long-term
+ATS-p09-005,economies-09-00086.pdf,9,True,,exclude,Repeated correlation already present in ATS-p09-007.
+ATS-p12-001,economies-09-00086.pdf,12,False,,exclude,Interleaved results. Readers disagree. Design is in ATS-p12-003.
+ATS-p12-006,economies-09-00086.pdf,12,True,,exclude,Incomplete allocation result outside the direction calculation.
+ATS-p12-008,economies-09-00086.pdf,12,True,,exclude,"After line repair, 78.79% overlap with the fuller ATS-p13-011. Exclude the repeated conclusion."
+ATS-p12-011,economies-09-00086.pdf,12,True,mo�mentum → momentum,repair,mo�mentum → momentum
+ATS-p13-001,economies-09-00086.pdf,13,True,Trim sentence beginning Ther economic reasoning,repair,Trim sentence beginning Ther economic reasoning
+ATS-p13-002,economies-09-00086.pdf,13,True,overreac�tion → overreaction,repair,overreac�tion → overreaction
+ATS-p13-005,economies-09-00086.pdf,13,True,short�term → short-term,repair,short�term → short-term
+ATS-p13-010,economies-09-00086.pdf,13,True,institu�tional → institutional | short�term → short-term,repair,institu�tional → institutional | short�term → short-term
+ATS-p13-012,economies-09-00086.pdf,13,True,academi�cally → academically | strate�gies → strategies,repair,academi�cally → academically | strate�gies → strategies

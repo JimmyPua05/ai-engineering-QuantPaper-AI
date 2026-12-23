@@ -1,0 +1,9 @@
+{
+  "type":"object","additionalProperties":false,
+  "properties":{
+    "status":{"type":"string","enum":["ANSWERED","INSUFFICIENT_EVIDENCE","REFUSED","REVIEW"]},
+    "answer":{"type":"string","minLength":1,"maxLength":650},
+    "source_refs":{"type":"array","items":{"type":"string"},"maxItems":1}
+  },
+  "required":["status","answer","source_refs"]
+}

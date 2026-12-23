@@ -1,0 +1,12 @@
+# Preserve the byte sequences used by the data manifest across Windows and WSL.
+notebooks/week3_project/data/**/*.json text eol=lf
+notebooks/week3_project/data/**/*.jsonl text eol=lf
+notebooks/week3_project/data/**/*.pkl binary
+notebooks/week3_project/data/**/*.pdf binary
+docs/week4_*.csv text eol=lf
+data/**/*.json text eol=lf
+data/**/*.jsonl text eol=lf
+data/*.json text eol=lf
+data/*.jsonl text eol=lf
+data/*.pkl binary
+data/raw/*.pdf binary

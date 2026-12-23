@@ -1,0 +1,325 @@
+chunk_id,record_id,source,page,char_count,missing_text,missing_source,invalid_locator,corrupted,noisy,contact,short,math_layout,excluded_section,footer,fragment,conflict,action,reason,exact_copy,overlap_candidate,in_clean
+0,GOV-p01-001,risks-13-00055.pdf,1,321,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+1,GOV-p01-002,risks-13-00055.pdf,1,332,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+2,GOV-p01-003,risks-13-00055.pdf,1,280,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+3,GOV-p01-004,risks-13-00055.pdf,1,277,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+4,GOV-p01-005,risks-13-00055.pdf,1,421,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+5,GOV-p01-006,risks-13-00055.pdf,1,309,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Prefer the fuller introduction. Remove repeated abstract claim.,False,True,False
+6,GOV-p01-007,risks-13-00055.pdf,1,373,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+7,GOV-p01-008,risks-13-00055.pdf,1,348,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+8,GOV-p01-009,risks-13-00055.pdf,1,428,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+9,GOV-p01-010,risks-13-00055.pdf,1,357,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+10,GOV-p01-011,risks-13-00055.pdf,1,246,False,False,False,False,False,False,False,False,False,True,False,False,repair,Remove journal and DOI footer,False,False,True
+11,GOV-p02-001,risks-13-00055.pdf,2,499,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+12,GOV-p02-002,risks-13-00055.pdf,2,162,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+13,GOV-p02-003,risks-13-00055.pdf,2,456,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+14,GOV-p02-004,risks-13-00055.pdf,2,464,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+15,GOV-p02-005,risks-13-00055.pdf,2,376,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+16,GOV-p02-006,risks-13-00055.pdf,2,297,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+17,GOV-p02-007,risks-13-00055.pdf,2,246,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+18,GOV-p02-008,risks-13-00055.pdf,2,367,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+19,GOV-p02-009,risks-13-00055.pdf,2,445,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+20,GOV-p02-010,risks-13-00055.pdf,2,484,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+21,GOV-p02-011,risks-13-00055.pdf,2,375,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+22,GOV-p02-012,risks-13-00055.pdf,2,136,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+23,GOV-p03-001,risks-13-00055.pdf,3,468,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,True,True
+24,GOV-p03-002,risks-13-00055.pdf,3,460,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+25,GOV-p03-003,risks-13-00055.pdf,3,479,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+26,GOV-p03-004,risks-13-00055.pdf,3,408,False,False,False,True,False,False,False,False,False,False,False,False,repair,Interme�diation → Intermediation,False,False,True
+27,GOV-p03-005,risks-13-00055.pdf,3,370,False,False,False,True,False,False,False,False,False,False,False,False,repair,bank�or → bank- or,False,False,True
+28,GOV-p03-006,risks-13-00055.pdf,3,448,False,False,False,True,False,False,False,False,False,False,False,False,repair,com�parable → comparable,False,False,True
+29,GOV-p03-007,risks-13-00055.pdf,3,331,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+30,GOV-p03-008,risks-13-00055.pdf,3,427,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+31,GOV-p04-001,risks-13-00055.pdf,4,101,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+32,GOV-p04-002,risks-13-00055.pdf,4,399,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+33,GOV-p04-003,risks-13-00055.pdf,4,373,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+34,GOV-p04-004,risks-13-00055.pdf,4,389,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+35,GOV-p04-005,risks-13-00055.pdf,4,247,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+36,GOV-p04-006,risks-13-00055.pdf,4,499,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+37,GOV-p04-007,risks-13-00055.pdf,4,265,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+38,GOV-p04-008,risks-13-00055.pdf,4,361,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+39,GOV-p04-009,risks-13-00055.pdf,4,426,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+40,GOV-p04-010,risks-13-00055.pdf,4,369,False,False,False,True,False,False,False,False,False,False,False,False,repair,uncer�tainty → uncertainty,False,False,True
+41,GOV-p05-001,risks-13-00055.pdf,5,492,False,False,False,True,False,False,False,False,False,False,False,False,repair,policy�related → policy-related,False,False,True
+42,GOV-p05-002,risks-13-00055.pdf,5,492,False,False,False,True,False,False,False,False,False,False,False,False,deduplicate,Normalized copy of GOV-p05-001,True,False,False
+43,GOV-p06-001,risks-13-00055.pdf,6,73,False,False,False,False,False,False,True,False,False,False,False,False,exclude,Section heading only. Following method text is independently repaired.,False,False,False
+44,GOV-p06-002,risks-13-00055.pdf,6,364,False,False,False,True,False,False,False,False,False,False,False,False,repair,im�portant → important,False,False,True
+45,GOV-p06-003,risks-13-00055.pdf,6,482,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+46,GOV-p06-004,risks-13-00055.pdf,6,425,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+47,GOV-p06-005,risks-13-00055.pdf,6,326,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+48,GOV-p06-006,risks-13-00055.pdf,6,482,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,True,False
+49,GOV-p06-007,risks-13-00055.pdf,6,423,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,True,False
+50,GOV-p06-008,risks-13-00055.pdf,6,486,False,False,False,False,False,False,False,True,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,True,False
+51,GOV-p06-009,risks-13-00055.pdf,6,331,False,False,False,False,False,False,False,True,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+52,GOV-p07-001,risks-13-00055.pdf,7,459,False,False,False,True,False,False,False,False,False,False,False,False,repair,infor�mation → information,False,False,True
+53,GOV-p07-002,risks-13-00055.pdf,7,410,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+54,GOV-p07-003,risks-13-00055.pdf,7,482,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+55,GOV-p07-004,risks-13-00055.pdf,7,458,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+56,GOV-p07-005,risks-13-00055.pdf,7,500,False,False,False,True,False,False,False,False,False,False,False,False,repair,regres�sion → regression | Sur�prisingly → Surprisingly,False,False,True
+57,GOV-p07-006,risks-13-00055.pdf,7,344,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+58,GOV-p07-007,risks-13-00055.pdf,7,355,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+59,GOV-p07-008,risks-13-00055.pdf,7,324,False,False,False,False,False,False,False,True,False,False,False,False,exclude,"Recession regression, outside the exposure rule.",False,False,False
+60,GOV-p07-009,risks-13-00055.pdf,7,251,False,False,False,False,False,False,False,True,False,False,False,False,exclude,Regression coefficients depend on the excluded regression.,False,False,False
+61,GOV-p07-010,risks-13-00055.pdf,7,376,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+62,GOV-p07-011,risks-13-00055.pdf,7,267,False,False,False,False,False,False,False,True,False,False,False,False,exclude,"Stock market beta interpretation, outside the Government calculation.",False,False,False
+63,GOV-p08-001,risks-13-00055.pdf,8,98,False,False,False,False,False,False,True,False,True,False,False,False,exclude,Partial Table 3 caption. Table structure unavailable.,False,False,False
+64,GOV-p08-002,risks-13-00055.pdf,8,400,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,True,False
+65,GOV-p08-003,risks-13-00055.pdf,8,473,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+66,GOV-p08-004,risks-13-00055.pdf,8,376,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,True,False
+67,GOV-p08-005,risks-13-00055.pdf,8,331,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,True,False
+68,GOV-p08-006,risks-13-00055.pdf,8,301,False,False,False,False,False,False,False,True,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+69,GOV-p08-007,risks-13-00055.pdf,8,497,False,False,False,True,False,False,False,True,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+70,GOV-p08-008,risks-13-00055.pdf,8,455,False,False,False,False,False,False,False,True,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+71,GOV-p08-009,risks-13-00055.pdf,8,335,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+72,GOV-p08-010,risks-13-00055.pdf,8,485,False,False,False,False,False,False,False,False,False,False,False,False,repair,Reviewed paraphrase from GOV-01,False,False,True
+73,GOV-p09-001,risks-13-00055.pdf,9,437,False,False,False,False,False,False,False,True,False,False,False,False,repair,Reviewed paraphrase from GOV-02,False,True,True
+74,GOV-p09-002,risks-13-00055.pdf,9,344,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,True,True
+75,GOV-p09-003,risks-13-00055.pdf,9,475,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,True,True
+76,GOV-p09-004,risks-13-00055.pdf,9,301,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,True,True
+77,GOV-p09-005,risks-13-00055.pdf,9,467,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+78,GOV-p09-006,risks-13-00055.pdf,9,399,False,False,False,False,False,False,False,True,False,False,False,False,exclude,Overlapping extraction. See disposition of GOV-p09-001,False,True,False
+79,GOV-p09-007,risks-13-00055.pdf,9,345,False,False,False,True,False,False,False,False,False,False,False,False,exclude,Repeated Figure 2 discussion. See GOV-p09-002.,False,True,False
+80,GOV-p09-008,risks-13-00055.pdf,9,478,False,False,False,True,False,False,False,False,False,False,False,False,exclude,Repeated volatility discussion. See GOV-p09-003.,False,True,False
+81,GOV-p09-009,risks-13-00055.pdf,9,302,False,False,False,True,False,False,False,False,False,False,False,False,exclude,Repeated loser-stock comparison. See GOV-p09-004.,False,True,False
+82,GOV-p09-010,risks-13-00055.pdf,9,431,False,False,False,True,False,False,False,False,False,False,False,False,exclude,GOV-p09-005 already covers this claim. Caption is incomplete.,False,False,False
+83,GOV-p09-011,risks-13-00055.pdf,9,201,False,False,False,False,False,False,False,False,False,False,True,False,exclude,Interleaved partial Figure 2 caption.,False,False,False
+84,GOV-p09-012,risks-13-00055.pdf,9,370,False,False,False,True,False,False,False,False,False,False,False,False,exclude,Truncated start of Figure 2 caption. Chart returns outside scope.,False,True,False
+85,GOV-p09-013,risks-13-00055.pdf,9,369,False,False,False,True,False,False,False,False,False,False,False,False,repair,volatility�scaled → volatility-scaled,False,False,True
+86,GOV-p10-001,risks-13-00055.pdf,10,444,False,False,False,True,False,False,False,False,False,False,False,False,repair,risk�adjusted → risk-adjusted,False,False,True
+87,GOV-p10-002,risks-13-00055.pdf,10,424,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+88,GOV-p10-003,risks-13-00055.pdf,10,426,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+89,GOV-p10-004,risks-13-00055.pdf,10,139,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+90,GOV-p10-005,risks-13-00055.pdf,10,344,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+91,GOV-p10-006,risks-13-00055.pdf,10,488,False,False,False,False,False,False,False,True,False,False,False,False,repair,Reviewed paraphrase from GOV-03,False,False,True
+92,GOV-p10-007,risks-13-00055.pdf,10,139,False,False,False,False,False,False,False,False,False,False,False,False,repair,Separate superscript footnote 3 from the market factor.,False,True,True
+93,GOV-p10-008,risks-13-00055.pdf,10,433,False,False,False,False,False,False,False,True,False,False,False,False,repair,Reviewed paraphrase from GOV-04,False,False,True
+94,GOV-p10-009,risks-13-00055.pdf,10,411,False,False,False,False,False,False,False,True,False,False,False,False,exclude,Recession beta regression does not define the squared weight.,False,False,False
+95,GOV-p10-010,risks-13-00055.pdf,10,412,False,False,False,True,False,False,False,True,False,False,False,False,exclude,Uses coefficients of excluded recession regression.,False,False,False
+96,GOV-p10-011,risks-13-00055.pdf,10,444,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+97,GOV-p10-012,risks-13-00055.pdf,10,316,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,True,True
+98,GOV-p11-001,risks-13-00055.pdf,11,394,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+99,GOV-p11-002,risks-13-00055.pdf,11,382,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+100,GOV-p11-003,risks-13-00055.pdf,11,414,False,False,False,False,False,False,False,True,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+101,GOV-p11-004,risks-13-00055.pdf,11,497,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+102,GOV-p11-005,risks-13-00055.pdf,11,253,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+103,GOV-p11-006,risks-13-00055.pdf,11,495,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+104,GOV-p11-007,risks-13-00055.pdf,11,34,False,False,False,False,False,False,True,False,True,False,False,False,exclude,Five isolated parenthesized values lack column labels.,False,False,False
+105,GOV-p12-001,risks-13-00055.pdf,12,376,False,False,False,True,False,False,False,False,False,False,False,False,exclude,Partial repeated explanation already in GOV-p10-012.,False,True,False
+106,GOV-p12-002,risks-13-00055.pdf,12,190,False,False,False,True,False,False,False,False,False,False,False,False,exclude,Truncated Figure 3 caption. Squaring evidence is GOV-p10-008.,False,False,False
+107,GOV-p12-003,risks-13-00055.pdf,12,408,False,False,False,True,False,False,False,False,False,False,False,False,exclude,"Interleaved caption and Table 4 narrative, see GOV-p12-006.",False,True,False
+108,GOV-p12-004,risks-13-00055.pdf,12,410,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Overlapping extraction. See disposition of GOV-p12-006,False,True,False
+109,GOV-p12-005,risks-13-00055.pdf,12,497,False,False,False,True,False,False,False,False,False,False,False,False,exclude,Repeated caption continuation mixed with Table 4.,False,True,False
+110,GOV-p12-006,risks-13-00055.pdf,12,401,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,True,True
+111,GOV-p12-007,risks-13-00055.pdf,12,437,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+112,GOV-p12-008,risks-13-00055.pdf,12,92,False,False,False,False,False,False,True,False,False,False,False,False,link,Keep only with preceding full-sample limitation.,False,False,True
+113,GOV-p12-009,risks-13-00055.pdf,12,419,False,False,False,False,False,False,False,True,False,False,False,False,repair,GOV2strategy → GOV² strategy (printed p.12),False,False,True
+114,GOV-p12-010,risks-13-00055.pdf,12,368,False,False,False,False,False,False,False,False,False,False,True,False,exclude,Split rolling alpha discussion. Neither target nor lag depends on it.,False,True,False
+115,GOV-p13-001,risks-13-00055.pdf,13,430,False,False,False,True,False,False,False,False,False,False,False,False,exclude,Interleaved rolling-window discussion. Independent reading order mismatch.,False,False,False
+116,GOV-p13-002,risks-13-00055.pdf,13,480,False,False,False,True,False,False,False,False,False,False,False,False,exclude,Partial repeated rolling alpha text runs into Figure 4.,False,True,False
+117,GOV-p13-003,risks-13-00055.pdf,13,417,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Overlapping extraction. See disposition of GOV-p13-004,False,True,False
+118,GOV-p13-004,risks-13-00055.pdf,13,326,False,False,False,False,False,False,False,False,False,False,True,False,exclude,"Orphan Figure 4 caption, not an input to GOV.",False,True,False
+119,GOV-p13-005,risks-13-00055.pdf,13,367,False,False,False,True,False,False,False,False,False,False,False,False,exclude,Stock-market uncertainty rationale outside the Government rule.,False,False,False
+120,GOV-p13-006,risks-13-00055.pdf,13,425,False,False,False,False,False,False,False,True,False,False,False,False,exclude,Different SMU ratio. Readers disagree on linearized math.,False,False,False
+121,GOV-p13-007,risks-13-00055.pdf,13,432,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Keep Government calibration. Withhold similar SMU transition to prevent strategy mixing.,False,True,False
+122,GOV-p13-008,risks-13-00055.pdf,13,157,False,False,False,False,False,False,False,False,False,False,True,False,exclude,"Incomplete dynamic SMU premise, unrelated to GOV target.",False,False,False
+123,GOV-p14-001,risks-13-00055.pdf,14,500,False,False,False,False,False,False,False,True,False,False,False,False,exclude,Dynamic SMU fraction is outside scope. Readers disagree.,False,False,False
+124,GOV-p14-002,risks-13-00055.pdf,14,395,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+125,GOV-p14-003,risks-13-00055.pdf,14,482,False,False,False,True,False,False,False,False,False,False,False,False,exclude,Result for the excluded stock-market strategies.,False,False,False
+126,GOV-p14-004,risks-13-00055.pdf,14,380,False,False,False,True,False,False,False,False,False,False,False,False,repair,uncertainty�managed → uncertainty-managed,False,False,True
+127,GOV-p14-005,risks-13-00055.pdf,14,371,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+128,GOV-p14-006,risks-13-00055.pdf,14,320,False,False,False,False,False,False,False,True,False,False,False,False,exclude,"Senate control regression, not the lagged weight.",False,False,False
+129,GOV-p14-007,risks-13-00055.pdf,14,479,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+130,GOV-p14-008,risks-13-00055.pdf,14,185,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+131,GOV-p14-009,risks-13-00055.pdf,14,275,False,False,False,True,False,False,False,False,False,False,False,False,repair,ex�pected → expected,False,False,True
+132,GOV-p14-010,risks-13-00055.pdf,14,423,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+133,GOV-p14-011,risks-13-00055.pdf,14,198,False,False,False,False,False,False,False,False,False,False,True,False,link,Restored the companion across the page break.,False,False,True
+134,GOV-p15-001,risks-13-00055.pdf,15,425,False,False,False,True,False,False,False,False,False,False,False,False,repair,con�cerns → concerns,False,False,True
+135,GOV-p15-002,risks-13-00055.pdf,15,453,False,False,False,True,False,False,False,False,False,False,False,False,repair,ex�planations → explanations,False,False,True
+136,GOV-p15-003,risks-13-00055.pdf,15,499,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+137,GOV-p15-004,risks-13-00055.pdf,15,387,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+138,GOV-p15-005,risks-13-00055.pdf,15,420,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+139,GOV-p15-006,risks-13-00055.pdf,15,471,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+140,GOV-p15-007,risks-13-00055.pdf,15,472,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+141,GOV-p15-008,risks-13-00055.pdf,15,479,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+142,GOV-p15-009,risks-13-00055.pdf,15,498,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+143,GOV-p15-010,risks-13-00055.pdf,15,198,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+144,GOV-p16-001,risks-13-00055.pdf,16,491,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+145,GOV-p16-002,risks-13-00055.pdf,16,479,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+146,GOV-p16-003,risks-13-00055.pdf,16,174,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+147,ATS-p01-001,economies-09-00086.pdf,1,399,False,False,False,True,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+148,ATS-p01-002,economies-09-00086.pdf,1,336,False,False,False,True,False,False,False,False,True,True,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+149,ATS-p01-003,economies-09-00086.pdf,1,291,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+150,ATS-p01-004,economies-09-00086.pdf,1,463,False,False,False,True,False,False,False,False,False,False,False,False,repair,COVID�19 → COVID-19,False,False,True
+151,ATS-p01-005,economies-09-00086.pdf,1,230,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+152,ATS-p01-006,economies-09-00086.pdf,1,396,False,False,False,True,False,False,False,False,False,False,False,False,repair,academi�cally → academically,False,False,True
+153,ATS-p01-007,economies-09-00086.pdf,1,448,False,False,False,True,False,False,False,False,False,False,False,False,repair,in�vestors → investors,False,False,True
+154,ATS-p01-008,economies-09-00086.pdf,1,469,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+155,ATS-p01-009,economies-09-00086.pdf,1,117,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+156,ATS-p01-010,economies-09-00086.pdf,1,417,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+157,ATS-p01-011,economies-09-00086.pdf,1,383,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+158,ATS-p01-012,economies-09-00086.pdf,1,280,False,False,False,False,False,False,False,False,False,True,False,False,repair,Remove journal and DOI footer,False,False,True
+159,ATS-p02-001,economies-09-00086.pdf,2,223,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+160,ATS-p02-002,economies-09-00086.pdf,2,221,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+161,ATS-p02-003,economies-09-00086.pdf,2,313,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+162,ATS-p02-004,economies-09-00086.pdf,2,488,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+163,ATS-p02-005,economies-09-00086.pdf,2,326,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+164,ATS-p02-006,economies-09-00086.pdf,2,324,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+165,ATS-p02-007,economies-09-00086.pdf,2,283,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+166,ATS-p02-008,economies-09-00086.pdf,2,392,False,False,False,True,False,False,False,False,False,False,False,False,repair,con�struction → construction,False,False,True
+167,ATS-p02-009,economies-09-00086.pdf,2,473,False,False,False,True,False,False,False,False,False,False,False,False,repair,momen�tum → momentum,False,False,True
+168,ATS-p02-010,economies-09-00086.pdf,2,302,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+169,ATS-p02-011,economies-09-00086.pdf,2,344,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+170,ATS-p02-012,economies-09-00086.pdf,2,481,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+171,ATS-p02-013,economies-09-00086.pdf,2,352,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Unfinished roadmap. Its continuation on page 3 is excluded.,False,False,False
+172,ATS-p03-001,economies-09-00086.pdf,3,128,False,False,False,False,False,False,False,False,False,False,True,False,exclude,"Roadmap continuation, no method information.",False,False,False
+173,ATS-p03-002,economies-09-00086.pdf,3,452,False,False,False,True,False,False,False,False,False,False,False,False,repair,partici�pants → participants,False,False,True
+174,ATS-p03-003,economies-09-00086.pdf,3,401,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+175,ATS-p03-004,economies-09-00086.pdf,3,475,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+176,ATS-p03-005,economies-09-00086.pdf,3,315,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+177,ATS-p03-006,economies-09-00086.pdf,3,407,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+178,ATS-p03-007,economies-09-00086.pdf,3,481,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+179,ATS-p03-008,economies-09-00086.pdf,3,402,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+180,ATS-p03-009,economies-09-00086.pdf,3,278,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+181,ATS-p03-010,economies-09-00086.pdf,3,483,False,False,False,True,False,False,False,False,False,False,False,False,repair,ex�traction → extraction,False,False,True
+182,ATS-p03-011,economies-09-00086.pdf,3,498,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+183,ATS-p03-012,economies-09-00086.pdf,3,39,False,False,False,False,False,False,True,False,False,False,False,False,link,Sentence continues on p.4. Require both page citations.,False,False,True
+184,ATS-p04-001,economies-09-00086.pdf,4,110,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+185,ATS-p04-002,economies-09-00086.pdf,4,415,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+186,ATS-p04-003,economies-09-00086.pdf,4,415,False,False,False,True,False,False,False,False,False,False,False,False,repair,informa�tion → information | Ral�lis → Rallis,False,False,True
+187,ATS-p04-004,economies-09-00086.pdf,4,410,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+188,ATS-p04-005,economies-09-00086.pdf,4,343,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+189,ATS-p04-006,economies-09-00086.pdf,4,300,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+190,ATS-p04-007,economies-09-00086.pdf,4,499,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+191,ATS-p04-008,economies-09-00086.pdf,4,395,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+192,ATS-p04-009,economies-09-00086.pdf,4,388,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+193,ATS-p04-010,economies-09-00086.pdf,4,151,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+194,ATS-p04-011,economies-09-00086.pdf,4,478,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+195,ATS-p04-012,economies-09-00086.pdf,4,190,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+196,ATS-p05-001,economies-09-00086.pdf,5,428,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+197,ATS-p05-002,economies-09-00086.pdf,5,494,False,False,False,True,False,False,False,True,False,False,False,True,repair,"Reviewed paraphrase from ATS-01, ATS-02",False,False,True
+198,ATS-p05-003,economies-09-00086.pdf,5,427,False,False,False,False,False,False,False,True,False,False,False,False,repair,Reviewed paraphrase from ATS-04,False,False,True
+199,ATS-p05-004,economies-09-00086.pdf,5,401,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+200,ATS-p05-005,economies-09-00086.pdf,5,242,False,False,False,False,False,False,False,True,False,False,False,False,exclude,"Equation (3) is the comparator, not Equation (1). Readers disagree.",False,False,False
+201,ATS-p05-006,economies-09-00086.pdf,5,372,False,False,False,False,False,False,False,False,False,False,False,True,retain,Signal strength and signed direction differ. Clarify convention.,False,False,True
+202,ATS-p05-007,economies-09-00086.pdf,5,341,False,False,False,False,False,False,False,False,False,False,False,True,repair,Reviewed paraphrase from ATS-03,False,False,True
+203,ATS-p05-008,economies-09-00086.pdf,5,420,False,False,False,True,False,False,False,False,False,False,False,False,repair,short�term → short-term,False,False,True
+204,ATS-p05-009,economies-09-00086.pdf,5,216,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+205,ATS-p05-010,economies-09-00086.pdf,5,356,False,False,False,True,False,False,False,False,False,False,False,False,repair,pa�per → paper,False,False,True
+206,ATS-p06-001,economies-09-00086.pdf,6,406,False,False,False,False,False,False,False,False,False,False,True,False,link,Restored the companion across the page break.,False,False,True
+207,ATS-p06-002,economies-09-00086.pdf,6,446,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+208,ATS-p06-003,economies-09-00086.pdf,6,397,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+209,ATS-p06-004,economies-09-00086.pdf,6,370,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+210,ATS-p06-005,economies-09-00086.pdf,6,486,False,False,False,True,False,False,False,False,False,False,False,False,repair,insti�tutional → institutional,False,False,True
+211,ATS-p06-006,economies-09-00086.pdf,6,420,False,False,False,True,False,False,False,False,False,False,False,False,repair,tradi�tional → traditional,False,False,True
+212,ATS-p06-007,economies-09-00086.pdf,6,355,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+213,ATS-p06-008,economies-09-00086.pdf,6,422,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+214,ATS-p06-009,economies-09-00086.pdf,6,403,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+215,ATS-p06-010,economies-09-00086.pdf,6,399,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+216,ATS-p06-011,economies-09-00086.pdf,6,346,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,True,True
+217,ATS-p07-001,economies-09-00086.pdf,7,146,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,True,True
+218,ATS-p07-002,economies-09-00086.pdf,7,320,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,True,True
+219,ATS-p07-003,economies-09-00086.pdf,7,349,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+220,ATS-p07-004,economies-09-00086.pdf,7,432,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+221,ATS-p07-005,economies-09-00086.pdf,7,273,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,True,True
+222,ATS-p07-006,economies-09-00086.pdf,7,493,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Overlapping extraction. See disposition of ATS-p07-001,False,True,False
+223,ATS-p07-007,economies-09-00086.pdf,7,319,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Overlapping extraction. See disposition of ATS-p07-002,False,True,False
+224,ATS-p07-008,economies-09-00086.pdf,7,349,False,False,False,False,False,False,False,False,False,False,False,False,deduplicate,Normalized copy of ATS-p07-003,True,False,False
+225,ATS-p07-009,economies-09-00086.pdf,7,432,False,False,False,False,False,False,False,False,False,False,False,False,deduplicate,Normalized copy of ATS-p07-004,True,False,False
+226,ATS-p07-010,economies-09-00086.pdf,7,355,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Overlapping extraction. See disposition of ATS-p07-005,False,True,False
+227,ATS-p07-011,economies-09-00086.pdf,7,488,False,False,False,False,False,False,False,False,False,False,False,False,repair,Reviewed paraphrase from ATS-05,False,True,True
+228,ATS-p07-012,economies-09-00086.pdf,7,461,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Overlapping extraction. See disposition of ATS-p07-014,False,True,False
+229,ATS-p07-013,economies-09-00086.pdf,7,489,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Overlapping extraction. See disposition of ATS-p07-011,False,True,False
+230,ATS-p07-014,economies-09-00086.pdf,7,486,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,True,True
+231,ATS-p07-015,economies-09-00086.pdf,7,358,False,False,False,True,False,False,False,False,False,False,False,False,exclude,Incomplete reversal discussion overlaps ATS-p08-002.,False,False,False
+232,ATS-p08-001,economies-09-00086.pdf,8,390,False,False,False,False,False,False,False,False,False,False,True,False,exclude,Interleaved reversal text. Readers disagree. See ATS-p08-002.,False,False,False
+233,ATS-p08-002,economies-09-00086.pdf,8,413,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+234,ATS-p08-003,economies-09-00086.pdf,8,350,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,True,True
+235,ATS-p08-004,economies-09-00086.pdf,8,273,False,False,False,False,False,False,False,False,False,False,True,False,exclude,Figure 2 fragment mixed with Figure 3. See ATS-p08-006.,False,False,False
+236,ATS-p08-005,economies-09-00086.pdf,8,351,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Overlapping extraction. See disposition of ATS-p08-003,False,True,False
+237,ATS-p08-006,economies-09-00086.pdf,8,432,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,True,True
+238,ATS-p08-007,economies-09-00086.pdf,8,380,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+239,ATS-p08-008,economies-09-00086.pdf,8,448,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,True,True
+240,ATS-p08-009,economies-09-00086.pdf,8,250,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Overlapping extraction. See disposition of ATS-p08-006,False,True,False
+241,ATS-p08-010,economies-09-00086.pdf,8,380,False,False,False,False,False,False,False,False,False,False,False,False,deduplicate,Normalized copy of ATS-p08-007,True,False,False
+242,ATS-p08-011,economies-09-00086.pdf,8,243,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Overlapping extraction. See disposition of ATS-p08-008,False,True,False
+243,ATS-p09-001,economies-09-00086.pdf,9,451,False,False,False,False,False,False,False,False,False,False,True,False,exclude,Flattened Table 1 is unsafe for column attribution.,False,False,False
+244,ATS-p09-002,economies-09-00086.pdf,9,335,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+245,ATS-p09-003,economies-09-00086.pdf,9,410,False,False,False,True,False,False,False,False,False,False,False,False,repair,long�term → long-term,False,False,True
+246,ATS-p09-004,economies-09-00086.pdf,9,456,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+247,ATS-p09-005,economies-09-00086.pdf,9,372,False,False,False,True,False,False,False,False,False,False,False,False,exclude,Repeated correlation already present in ATS-p09-007.,False,True,False
+248,ATS-p09-006,economies-09-00086.pdf,9,456,False,False,False,False,False,False,False,False,False,False,False,False,deduplicate,Normalized copy of ATS-p09-004,True,False,False
+249,ATS-p09-007,economies-09-00086.pdf,9,465,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,True,True
+250,ATS-p09-008,economies-09-00086.pdf,9,384,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+251,ATS-p09-009,economies-09-00086.pdf,9,490,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+252,ATS-p10-001,economies-09-00086.pdf,10,323,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+253,ATS-p10-002,economies-09-00086.pdf,10,429,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+254,ATS-p10-003,economies-09-00086.pdf,10,190,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+255,ATS-p10-004,economies-09-00086.pdf,10,403,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+256,ATS-p10-005,economies-09-00086.pdf,10,464,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+257,ATS-p10-006,economies-09-00086.pdf,10,282,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,True,True
+258,ATS-p10-007,economies-09-00086.pdf,10,464,False,False,False,False,False,False,False,False,False,False,False,False,deduplicate,Normalized copy of ATS-p10-005,True,False,False
+259,ATS-p10-008,economies-09-00086.pdf,10,300,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Overlapping extraction. See disposition of ATS-p10-006,False,True,False
+260,ATS-p10-009,economies-09-00086.pdf,10,441,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Overlapping extraction. See disposition of ATS-p11-001,False,True,False
+261,ATS-p11-001,economies-09-00086.pdf,11,463,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,True,True
+262,ATS-p11-002,economies-09-00086.pdf,11,421,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+263,ATS-p11-003,economies-09-00086.pdf,11,344,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+264,ATS-p11-004,economies-09-00086.pdf,11,361,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+265,ATS-p11-005,economies-09-00086.pdf,11,227,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+266,ATS-p11-006,economies-09-00086.pdf,11,489,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+267,ATS-p11-007,economies-09-00086.pdf,11,310,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,True,True
+268,ATS-p11-008,economies-09-00086.pdf,11,393,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+269,ATS-p11-009,economies-09-00086.pdf,11,327,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+270,ATS-p11-010,economies-09-00086.pdf,11,434,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Unfinished allocation example. Intact design in ATS-p12-003.,False,False,False
+271,ATS-p12-001,economies-09-00086.pdf,12,482,False,False,False,False,False,False,False,False,False,False,True,False,exclude,Interleaved results. Readers disagree. Design is in ATS-p12-003.,False,True,False
+272,ATS-p12-002,economies-09-00086.pdf,12,355,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+273,ATS-p12-003,economies-09-00086.pdf,12,491,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+274,ATS-p12-004,economies-09-00086.pdf,12,318,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Overlapping extraction. See disposition of ATS-p12-001,False,True,False
+275,ATS-p12-005,economies-09-00086.pdf,12,283,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Overlapping extraction. See disposition of ATS-p12-006,False,True,False
+276,ATS-p12-006,economies-09-00086.pdf,12,366,False,False,False,False,False,False,False,False,False,False,True,False,exclude,Incomplete allocation result outside the direction calculation.,False,True,False
+277,ATS-p12-007,economies-09-00086.pdf,12,442,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+278,ATS-p12-008,economies-09-00086.pdf,12,263,False,False,False,True,False,False,False,False,False,False,False,False,exclude,"After line repair, 78.79% overlap with the fuller ATS-p13-011. Exclude the repeated conclusion.",False,False,False
+279,ATS-p12-009,economies-09-00086.pdf,12,426,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+280,ATS-p12-010,economies-09-00086.pdf,12,296,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+281,ATS-p12-011,economies-09-00086.pdf,12,431,False,False,False,True,False,False,False,False,False,False,False,False,repair,mo�mentum → momentum,False,False,True
+282,ATS-p13-001,economies-09-00086.pdf,13,255,False,False,False,False,False,False,False,False,False,False,True,False,repair,Trim sentence beginning Ther economic reasoning,False,False,True
+283,ATS-p13-002,economies-09-00086.pdf,13,448,False,False,False,True,False,False,False,False,False,False,False,False,repair,overreac�tion → overreaction,False,False,True
+284,ATS-p13-003,economies-09-00086.pdf,13,433,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+285,ATS-p13-004,economies-09-00086.pdf,13,156,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+286,ATS-p13-005,economies-09-00086.pdf,13,372,False,False,False,True,False,False,False,False,False,False,False,False,repair,short�term → short-term,False,False,True
+287,ATS-p13-006,economies-09-00086.pdf,13,402,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+288,ATS-p13-007,economies-09-00086.pdf,13,451,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+289,ATS-p13-008,economies-09-00086.pdf,13,396,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+290,ATS-p13-009,economies-09-00086.pdf,13,143,False,False,False,False,False,False,False,False,False,False,False,False,exclude,Keep the fuller results discussion. Suppress conclusion restatement.,False,True,False
+291,ATS-p13-010,economies-09-00086.pdf,13,293,False,False,False,True,False,False,False,False,False,False,False,False,repair,institu�tional → institutional | short�term → short-term,False,False,True
+292,ATS-p13-011,economies-09-00086.pdf,13,484,False,False,False,False,False,False,False,False,False,False,False,False,retain,Screened prose. Require listed context where present.,False,False,True
+293,ATS-p13-012,economies-09-00086.pdf,13,329,False,False,False,True,False,False,False,False,False,False,False,False,repair,academi�cally → academically | strate�gies → strategies,False,False,True
+294,ATS-p13-013,economies-09-00086.pdf,13,440,False,False,False,True,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+295,ATS-p13-014,economies-09-00086.pdf,13,96,False,False,False,False,False,False,True,False,True,False,False,False,exclude,Author contribution fragment outside the method scope.,False,False,False
+296,ATS-p14-001,economies-09-00086.pdf,14,430,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+297,ATS-p14-002,economies-09-00086.pdf,14,194,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+298,ATS-p14-003,economies-09-00086.pdf,14,429,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+299,ATS-p14-004,economies-09-00086.pdf,14,309,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+300,ATS-p14-005,economies-09-00086.pdf,14,385,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+301,ATS-p15-001,economies-09-00086.pdf,15,10,False,False,False,False,False,False,True,False,True,False,False,False,exclude,Appendix heading precedes excluded Table A3.,False,False,False
+302,ATS-p15-002,economies-09-00086.pdf,15,112,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+303,ATS-p15-003,economies-09-00086.pdf,15,491,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+304,ATS-p15-004,economies-09-00086.pdf,15,238,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+305,ATS-p15-005,economies-09-00086.pdf,15,489,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+306,ATS-p15-006,economies-09-00086.pdf,15,498,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+307,ATS-p15-007,economies-09-00086.pdf,15,460,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+308,ATS-p15-008,economies-09-00086.pdf,15,475,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+309,ATS-p15-009,economies-09-00086.pdf,15,478,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+310,ATS-p15-010,economies-09-00086.pdf,15,488,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+311,ATS-p15-011,economies-09-00086.pdf,15,453,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+312,ATS-p15-012,economies-09-00086.pdf,15,70,False,False,False,False,False,False,True,False,True,False,False,False,exclude,"Bibliography continuation, not a method statement.",False,False,False
+313,ATS-p16-001,economies-09-00086.pdf,16,480,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+314,ATS-p16-002,economies-09-00086.pdf,16,478,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+315,ATS-p16-003,economies-09-00086.pdf,16,429,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+316,ATS-p16-004,economies-09-00086.pdf,16,498,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+317,ATS-p16-005,economies-09-00086.pdf,16,458,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+318,ATS-p16-006,economies-09-00086.pdf,16,476,False,False,False,False,False,False,False,True,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+319,ATS-p16-007,economies-09-00086.pdf,16,469,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+320,ATS-p16-008,economies-09-00086.pdf,16,475,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+321,ATS-p16-009,economies-09-00086.pdf,16,491,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+322,ATS-p16-010,economies-09-00086.pdf,16,499,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False
+323,ATS-p16-011,economies-09-00086.pdf,16,136,False,False,False,False,False,False,False,False,True,False,False,False,exclude,Front/back matter or table region outside prose scope,False,False,False

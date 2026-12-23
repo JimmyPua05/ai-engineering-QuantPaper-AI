@@ -1,0 +1,46 @@
+--- src/ai_service.py
++++ src/ai_service.py
+@@ -41,8 +41,6 @@
+     facts=compute(question,evidence)
+     message=dict(evidence=evidence,question=question)
+     system=PROMPTS[variant]
+-    if 'Python arithmetic expression' not in question:
+-        system+=(ROOT/'prompts/week6_contract.txt').read_text()
+     if facts:
+         message['calculation']=facts
+         system+=(ROOT/'prompts/week6_checked.txt').read_text()
+@@ -115,9 +113,7 @@
+     if s=='REVIEW':
+         return 'REVIEW','model_review'
+     if s=='INSUFFICIENT_EVIDENCE':
+-        if compute(question,evidence):
+-            return 'REVIEW','unsupported_abstention'
+-        if refs or not re.search(r'\?|\b(?:provide|clarify|specify)\b',a,re.I):
++        if refs or not re.search(r'\?|provide|clarify|specify',a,re.I):
+             return 'REVIEW','clarification'
+         return 'ALLOW','clarification'
+     if refs!=[evidence.split()[0]]:
+@@ -171,14 +167,4 @@
+         result.update(execution='ERROR',prompt_tokens=None,output_tokens=None)
+         return finish('REVIEW',type(exc).__name__)
+     action,reason=validate(obj,q,e)
+-    if action=='ALLOW' and reason=='supported':
+-        facts=compute(q,e)
+-        if 'net_votes' in facts and not all(str(facts[k]) in obj['answer'] for k in ('positive_votes','negative_votes')):
+-            obj['answer']+=f" Vote balance = {facts['positive_votes']} gains - {facts['negative_votes']} losses = {facts['net_votes']}."
+-            result['calculation_added']=True
+-        if 'matches' in facts and facts['inclusive_count'].replace(' ','') not in obj['answer'].replace(' ',''):
+-            obj['answer']+=' Inclusive count = '+facts['inclusive_count']+'.'
+-            result['calculation_added']=True
+-        if len(obj['answer'])>650:
+-            return finish('REVIEW','length')
+     return finish(action,reason,obj)
+--- config/week6_policy.json
++++ config/week6_policy.json
+@@ -1,5 +1,5 @@
+ {
+-  "version": "1.2",
++  "version": "1.1",
+   "model": "qwen2.5-coder:7b",
+   "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+   "options": {

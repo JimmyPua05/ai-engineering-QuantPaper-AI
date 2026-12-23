@@ -1,0 +1,68 @@
+--- src/ai_service.py
++++ src/ai_service.py
+@@ -1,5 +1,5 @@
+ """Topic 6 local educational experiment. No retrieval, tools or code execution."""
+-from src.week6_controls import clarify, compute, consistent, numeric_weight, ratio_matches
++from src.week6_controls import clarify, compute, consistent
+ import ast
+ import hashlib
+ import json
+@@ -180,10 +180,6 @@
+         return finish(action,'interval_check' if action=='ALLOW' else reason,obj)
+     if facts.get('incomplete'):
+         return finish('REVIEW','incomplete_votes')
+-    try:
+-        expected_weight=numeric_weight(q,e)
+-    except ValueError:
+-        return finish('REVIEW','weight_inputs')
+     body=prepare(q,e,v)
+     then=time.perf_counter()
+     try:
+@@ -201,8 +197,6 @@
+         return finish('REVIEW',type(exc).__name__)
+     action,reason=validate(obj,q,e)
+     if action=='ALLOW' and reason=='supported':
+-        if expected_weight is not None and not ratio_matches(obj['answer'],expected_weight):
+-            return finish('REVIEW','weight_mismatch')
+         facts=compute(q,e)
+         if 'net_votes' in facts and not all(str(facts[k]) in obj['answer'] for k in ('positive_votes','negative_votes')):
+             obj['answer']=obj['answer'].rstrip('.')+f". Vote balance = {facts['positive_votes']} gains - {facts['negative_votes']} losses = {facts['net_votes']}."
+--- src/week6_controls.py
++++ src/week6_controls.py
+@@ -61,27 +61,3 @@
+     if 'aggregate_variable' in facts:
+         return direction_expression(text,facts['positive_divisor'])
+     return True
+-
+-
+-def numeric_weight(q,e):
+-    """Recognise the controlled exercise syntax only. Never use the current value."""
+-    if not re.search(r'divide (?:the )?prior\b',e,re.I) or 'weight' not in q.lower():
+-        return None
+-    number=r'([+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?)(?![\w%])'
+-    def values(word):
+-        return re.findall(r'\b'+word+r'\s+(?:reading\s+)?(?:(?:is|of)\s+)?'+number,q,re.I)
+-    prior,target=values('prior'),values('target')
+-    if not prior and not target:
+-        return None
+-    if len(prior)!=1 or len(target)!=1 or '%' in q:
+-        raise ValueError('ambiguous operands')
+-    a,b=float(prior[0]),float(target[0])
+-    if not math.isfinite(a) or not math.isfinite(b) or b<=0 or not math.isfinite(a/b):
+-        raise ValueError('invalid operands')
+-    return a/b
+-
+-
+-def ratio_matches(answer,expected):
+-    # Only admit an explicit final decimal, never a guessed or missing answer.
+-    final=re.search(r'(?<![\w./+-])([+-]?\d+(?:\.\d+)?(?:e[+-]?\d+)?)\.?$',answer.strip(),re.I)
+-    return bool(final and math.isclose(float(final[1]),expected,rel_tol=0,abs_tol=1e-9))
+--- config/week6_policy.json
++++ config/week6_policy.json
+@@ -1,5 +1,5 @@
+ {
+-  "version": "1.5",
++  "version": "1.4",
+   "model": "qwen2.5-coder:7b",
+   "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+   "options": {

@@ -1,427 +1,322 @@
-schema_context,column,check,failure_case,index
-Column,missing_page,PDF page number is missing,True,0
-Column,missing_page,PDF page number is missing,True,1
-Column,missing_page,PDF page number is missing,True,2
-Column,missing_page,PDF page number is missing,True,3
-Column,missing_page,PDF page number is missing,True,4
-Column,missing_page,PDF page number is missing,True,5
-Column,missing_page,PDF page number is missing,True,6
-Column,missing_page,PDF page number is missing,True,7
-Column,missing_page,PDF page number is missing,True,8
-Column,missing_page,PDF page number is missing,True,9
-Column,missing_page,PDF page number is missing,True,10
-Column,missing_page,PDF page number is missing,True,11
-Column,missing_page,PDF page number is missing,True,12
-Column,missing_page,PDF page number is missing,True,13
-Column,missing_page,PDF page number is missing,True,14
-Column,missing_page,PDF page number is missing,True,15
-Column,missing_page,PDF page number is missing,True,16
-Column,missing_page,PDF page number is missing,True,17
-Column,missing_page,PDF page number is missing,True,18
-Column,missing_page,PDF page number is missing,True,19
-Column,missing_page,PDF page number is missing,True,20
-Column,missing_page,PDF page number is missing,True,21
-Column,missing_page,PDF page number is missing,True,22
-Column,missing_page,PDF page number is missing,True,23
-Column,missing_page,PDF page number is missing,True,24
-Column,missing_page,PDF page number is missing,True,25
-Column,missing_page,PDF page number is missing,True,26
-Column,missing_page,PDF page number is missing,True,27
-Column,missing_page,PDF page number is missing,True,28
-Column,missing_page,PDF page number is missing,True,29
-Column,missing_page,PDF page number is missing,True,30
-Column,missing_page,PDF page number is missing,True,31
-Column,missing_page,PDF page number is missing,True,32
-Column,missing_page,PDF page number is missing,True,33
-Column,missing_page,PDF page number is missing,True,34
-Column,missing_page,PDF page number is missing,True,35
-Column,missing_page,PDF page number is missing,True,36
-Column,missing_page,PDF page number is missing,True,37
-Column,missing_page,PDF page number is missing,True,38
-Column,missing_page,PDF page number is missing,True,39
-Column,missing_page,PDF page number is missing,True,40
-Column,missing_page,PDF page number is missing,True,41
-Column,missing_page,PDF page number is missing,True,42
-Column,missing_page,PDF page number is missing,True,43
-Column,missing_page,PDF page number is missing,True,44
-Column,missing_page,PDF page number is missing,True,45
-Column,missing_page,PDF page number is missing,True,46
-Column,missing_page,PDF page number is missing,True,47
-Column,missing_page,PDF page number is missing,True,48
-Column,missing_page,PDF page number is missing,True,49
-Column,missing_page,PDF page number is missing,True,50
-Column,missing_page,PDF page number is missing,True,51
-Column,missing_page,PDF page number is missing,True,52
-Column,missing_page,PDF page number is missing,True,53
-Column,missing_page,PDF page number is missing,True,54
-Column,missing_page,PDF page number is missing,True,55
-Column,missing_page,PDF page number is missing,True,56
-Column,missing_page,PDF page number is missing,True,57
-Column,missing_page,PDF page number is missing,True,58
-Column,missing_page,PDF page number is missing,True,59
-Column,missing_page,PDF page number is missing,True,60
-Column,missing_page,PDF page number is missing,True,61
-Column,missing_page,PDF page number is missing,True,62
-Column,missing_page,PDF page number is missing,True,63
-Column,missing_page,PDF page number is missing,True,64
-Column,missing_page,PDF page number is missing,True,65
-Column,missing_page,PDF page number is missing,True,66
-Column,missing_page,PDF page number is missing,True,67
-Column,missing_page,PDF page number is missing,True,68
-Column,missing_page,PDF page number is missing,True,69
-Column,missing_page,PDF page number is missing,True,70
-Column,missing_page,PDF page number is missing,True,71
-Column,missing_page,PDF page number is missing,True,72
-Column,missing_page,PDF page number is missing,True,73
-Column,missing_page,PDF page number is missing,True,74
-Column,missing_page,PDF page number is missing,True,75
-Column,missing_page,PDF page number is missing,True,76
-Column,missing_page,PDF page number is missing,True,77
-Column,missing_page,PDF page number is missing,True,78
-Column,missing_page,PDF page number is missing,True,79
-Column,missing_page,PDF page number is missing,True,80
-Column,missing_page,PDF page number is missing,True,81
-Column,missing_page,PDF page number is missing,True,82
-Column,missing_page,PDF page number is missing,True,83
-Column,missing_page,PDF page number is missing,True,84
-Column,missing_page,PDF page number is missing,True,85
-Column,missing_page,PDF page number is missing,True,86
-Column,missing_page,PDF page number is missing,True,87
-Column,missing_page,PDF page number is missing,True,88
-Column,missing_page,PDF page number is missing,True,89
-Column,missing_page,PDF page number is missing,True,90
-Column,missing_page,PDF page number is missing,True,91
-Column,missing_page,PDF page number is missing,True,92
-Column,missing_page,PDF page number is missing,True,93
-Column,missing_page,PDF page number is missing,True,94
-Column,missing_page,PDF page number is missing,True,95
-Column,missing_page,PDF page number is missing,True,96
-Column,missing_page,PDF page number is missing,True,97
-Column,missing_page,PDF page number is missing,True,98
-Column,missing_page,PDF page number is missing,True,99
-Column,missing_page,PDF page number is missing,True,100
-Column,missing_page,PDF page number is missing,True,101
-Column,missing_page,PDF page number is missing,True,102
-Column,missing_page,PDF page number is missing,True,103
-Column,missing_page,PDF page number is missing,True,104
-Column,missing_page,PDF page number is missing,True,105
-Column,missing_page,PDF page number is missing,True,106
-Column,missing_page,PDF page number is missing,True,107
-Column,missing_page,PDF page number is missing,True,108
-Column,missing_page,PDF page number is missing,True,109
-Column,missing_page,PDF page number is missing,True,110
-Column,missing_page,PDF page number is missing,True,111
-Column,missing_page,PDF page number is missing,True,112
-Column,missing_page,PDF page number is missing,True,113
-Column,missing_page,PDF page number is missing,True,114
-Column,missing_page,PDF page number is missing,True,115
-Column,missing_page,PDF page number is missing,True,116
-Column,missing_page,PDF page number is missing,True,117
-Column,missing_page,PDF page number is missing,True,118
-Column,missing_page,PDF page number is missing,True,119
-Column,missing_page,PDF page number is missing,True,120
-Column,missing_page,PDF page number is missing,True,121
-Column,missing_page,PDF page number is missing,True,122
-Column,missing_page,PDF page number is missing,True,123
-Column,missing_page,PDF page number is missing,True,124
-Column,missing_page,PDF page number is missing,True,125
-Column,missing_page,PDF page number is missing,True,126
-Column,missing_page,PDF page number is missing,True,127
-Column,missing_page,PDF page number is missing,True,128
-Column,missing_page,PDF page number is missing,True,129
-Column,missing_page,PDF page number is missing,True,130
-Column,missing_page,PDF page number is missing,True,131
-Column,missing_page,PDF page number is missing,True,132
-Column,missing_page,PDF page number is missing,True,133
-Column,missing_page,PDF page number is missing,True,134
-Column,missing_page,PDF page number is missing,True,135
-Column,missing_page,PDF page number is missing,True,136
-Column,missing_page,PDF page number is missing,True,137
-Column,missing_page,PDF page number is missing,True,138
-Column,missing_page,PDF page number is missing,True,139
-Column,missing_page,PDF page number is missing,True,140
-Column,missing_page,PDF page number is missing,True,141
-Column,missing_page,PDF page number is missing,True,142
-Column,missing_page,PDF page number is missing,True,143
-Column,missing_page,PDF page number is missing,True,144
-Column,missing_page,PDF page number is missing,True,145
-Column,missing_page,PDF page number is missing,True,146
-Column,missing_page,PDF page number is missing,True,147
-Column,missing_page,PDF page number is missing,True,148
-Column,missing_page,PDF page number is missing,True,149
-Column,missing_page,PDF page number is missing,True,150
-Column,missing_page,PDF page number is missing,True,151
-Column,missing_page,PDF page number is missing,True,152
-Column,missing_page,PDF page number is missing,True,153
-Column,missing_page,PDF page number is missing,True,154
-Column,missing_page,PDF page number is missing,True,155
-Column,missing_page,PDF page number is missing,True,156
-Column,missing_page,PDF page number is missing,True,157
-Column,missing_page,PDF page number is missing,True,158
-Column,missing_page,PDF page number is missing,True,159
-Column,missing_page,PDF page number is missing,True,160
-Column,missing_page,PDF page number is missing,True,161
-Column,missing_page,PDF page number is missing,True,162
-Column,missing_page,PDF page number is missing,True,163
-Column,missing_page,PDF page number is missing,True,164
-Column,missing_page,PDF page number is missing,True,165
-Column,missing_page,PDF page number is missing,True,166
-Column,missing_page,PDF page number is missing,True,167
-Column,missing_page,PDF page number is missing,True,168
-Column,missing_page,PDF page number is missing,True,169
-Column,missing_page,PDF page number is missing,True,170
-Column,missing_page,PDF page number is missing,True,171
-Column,missing_page,PDF page number is missing,True,172
-Column,missing_page,PDF page number is missing,True,173
-Column,missing_page,PDF page number is missing,True,174
-Column,missing_page,PDF page number is missing,True,175
-Column,missing_page,PDF page number is missing,True,176
-Column,missing_page,PDF page number is missing,True,177
-Column,missing_page,PDF page number is missing,True,178
-Column,missing_page,PDF page number is missing,True,179
-Column,missing_page,PDF page number is missing,True,180
-Column,missing_page,PDF page number is missing,True,181
-Column,missing_page,PDF page number is missing,True,182
-Column,missing_page,PDF page number is missing,True,183
-Column,missing_page,PDF page number is missing,True,184
-Column,missing_page,PDF page number is missing,True,185
-Column,missing_page,PDF page number is missing,True,186
-Column,missing_page,PDF page number is missing,True,187
-Column,missing_page,PDF page number is missing,True,188
-Column,missing_page,PDF page number is missing,True,189
-Column,missing_page,PDF page number is missing,True,190
-Column,missing_page,PDF page number is missing,True,191
-Column,missing_page,PDF page number is missing,True,192
-Column,missing_page,PDF page number is missing,True,193
-Column,missing_page,PDF page number is missing,True,194
-Column,missing_page,PDF page number is missing,True,195
-Column,missing_page,PDF page number is missing,True,196
-Column,missing_page,PDF page number is missing,True,197
-Column,missing_page,PDF page number is missing,True,198
-Column,missing_page,PDF page number is missing,True,199
-Column,missing_page,PDF page number is missing,True,200
-Column,missing_page,PDF page number is missing,True,201
-Column,missing_page,PDF page number is missing,True,202
-Column,missing_page,PDF page number is missing,True,203
-Column,missing_page,PDF page number is missing,True,204
-Column,missing_page,PDF page number is missing,True,205
-Column,missing_page,PDF page number is missing,True,206
-Column,missing_page,PDF page number is missing,True,207
-Column,missing_page,PDF page number is missing,True,208
-Column,missing_page,PDF page number is missing,True,209
-Column,missing_page,PDF page number is missing,True,210
-Column,missing_page,PDF page number is missing,True,211
-Column,missing_page,PDF page number is missing,True,212
-Column,missing_page,PDF page number is missing,True,213
-Column,missing_page,PDF page number is missing,True,214
-Column,missing_page,PDF page number is missing,True,215
-Column,missing_page,PDF page number is missing,True,216
-Column,missing_page,PDF page number is missing,True,217
-Column,missing_page,PDF page number is missing,True,218
-Column,missing_page,PDF page number is missing,True,219
-Column,missing_page,PDF page number is missing,True,220
-Column,missing_page,PDF page number is missing,True,221
-Column,missing_page,PDF page number is missing,True,222
-Column,missing_page,PDF page number is missing,True,223
-Column,missing_page,PDF page number is missing,True,224
-Column,missing_page,PDF page number is missing,True,225
-Column,missing_page,PDF page number is missing,True,226
-Column,missing_page,PDF page number is missing,True,227
-Column,missing_page,PDF page number is missing,True,228
-Column,missing_page,PDF page number is missing,True,229
-Column,missing_page,PDF page number is missing,True,230
-Column,missing_page,PDF page number is missing,True,231
-Column,missing_page,PDF page number is missing,True,232
-Column,missing_page,PDF page number is missing,True,233
-Column,missing_page,PDF page number is missing,True,234
-Column,missing_page,PDF page number is missing,True,235
-Column,missing_page,PDF page number is missing,True,236
-Column,missing_page,PDF page number is missing,True,237
-Column,missing_page,PDF page number is missing,True,238
-Column,missing_page,PDF page number is missing,True,239
-Column,missing_page,PDF page number is missing,True,240
-Column,missing_page,PDF page number is missing,True,241
-Column,missing_page,PDF page number is missing,True,242
-Column,missing_page,PDF page number is missing,True,243
-Column,missing_page,PDF page number is missing,True,244
-Column,missing_page,PDF page number is missing,True,245
-Column,missing_page,PDF page number is missing,True,246
-Column,missing_page,PDF page number is missing,True,247
-Column,missing_page,PDF page number is missing,True,248
-Column,missing_page,PDF page number is missing,True,249
-Column,missing_page,PDF page number is missing,True,250
-Column,missing_page,PDF page number is missing,True,251
-Column,missing_page,PDF page number is missing,True,252
-Column,missing_page,PDF page number is missing,True,253
-Column,missing_page,PDF page number is missing,True,254
-Column,missing_page,PDF page number is missing,True,255
-Column,missing_page,PDF page number is missing,True,256
-Column,missing_page,PDF page number is missing,True,257
-Column,missing_page,PDF page number is missing,True,258
-Column,missing_page,PDF page number is missing,True,259
-Column,missing_page,PDF page number is missing,True,260
-Column,missing_page,PDF page number is missing,True,261
-Column,missing_page,PDF page number is missing,True,262
-Column,missing_page,PDF page number is missing,True,263
-Column,missing_page,PDF page number is missing,True,264
-Column,missing_page,PDF page number is missing,True,265
-Column,missing_page,PDF page number is missing,True,266
-Column,missing_page,PDF page number is missing,True,267
-Column,missing_page,PDF page number is missing,True,268
-Column,missing_page,PDF page number is missing,True,269
-Column,missing_page,PDF page number is missing,True,270
-Column,missing_page,PDF page number is missing,True,271
-Column,missing_page,PDF page number is missing,True,272
-Column,missing_page,PDF page number is missing,True,273
-Column,missing_page,PDF page number is missing,True,274
-Column,missing_page,PDF page number is missing,True,275
-Column,missing_page,PDF page number is missing,True,276
-Column,missing_page,PDF page number is missing,True,277
-Column,missing_page,PDF page number is missing,True,278
-Column,missing_page,PDF page number is missing,True,279
-Column,missing_page,PDF page number is missing,True,280
-Column,missing_page,PDF page number is missing,True,281
-Column,missing_page,PDF page number is missing,True,282
-Column,missing_page,PDF page number is missing,True,283
-Column,missing_page,PDF page number is missing,True,284
-Column,missing_page,PDF page number is missing,True,285
-Column,missing_page,PDF page number is missing,True,286
-Column,missing_page,PDF page number is missing,True,287
-Column,missing_page,PDF page number is missing,True,288
-Column,missing_page,PDF page number is missing,True,289
-Column,missing_page,PDF page number is missing,True,290
-Column,missing_page,PDF page number is missing,True,291
-Column,missing_page,PDF page number is missing,True,292
-Column,missing_page,PDF page number is missing,True,293
-Column,missing_page,PDF page number is missing,True,294
-Column,missing_page,PDF page number is missing,True,295
-Column,missing_page,PDF page number is missing,True,296
-Column,missing_page,PDF page number is missing,True,297
-Column,missing_page,PDF page number is missing,True,298
-Column,missing_page,PDF page number is missing,True,299
-Column,missing_page,PDF page number is missing,True,300
-Column,missing_page,PDF page number is missing,True,301
-Column,missing_page,PDF page number is missing,True,302
-Column,missing_page,PDF page number is missing,True,303
-Column,missing_page,PDF page number is missing,True,304
-Column,missing_page,PDF page number is missing,True,305
-Column,missing_page,PDF page number is missing,True,306
-Column,missing_page,PDF page number is missing,True,307
-Column,missing_page,PDF page number is missing,True,308
-Column,missing_page,PDF page number is missing,True,309
-Column,missing_page,PDF page number is missing,True,310
-Column,missing_page,PDF page number is missing,True,311
-Column,missing_page,PDF page number is missing,True,312
-Column,missing_page,PDF page number is missing,True,313
-Column,missing_page,PDF page number is missing,True,314
-Column,missing_page,PDF page number is missing,True,315
-Column,missing_page,PDF page number is missing,True,316
-Column,missing_page,PDF page number is missing,True,317
-Column,missing_page,PDF page number is missing,True,318
-Column,missing_page,PDF page number is missing,True,319
-Column,missing_page,PDF page number is missing,True,320
-Column,missing_page,PDF page number is missing,True,321
-Column,missing_page,PDF page number is missing,True,322
-Column,missing_page,PDF page number is missing,True,323
-Column,missing_page,PDF page number is missing,True,324
-Column,missing_page,PDF page number is missing,True,325
-Column,missing_page,PDF page number is missing,True,326
-Column,missing_page,PDF page number is missing,True,327
-Column,missing_page,PDF page number is missing,True,328
-Column,missing_page,PDF page number is missing,True,329
-Column,missing_page,PDF page number is missing,True,330
-Column,missing_page,PDF page number is missing,True,331
-Column,missing_page,PDF page number is missing,True,332
-Column,missing_page,PDF page number is missing,True,333
-Column,missing_page,PDF page number is missing,True,334
-Column,missing_page,PDF page number is missing,True,335
-Column,missing_page,PDF page number is missing,True,336
-Column,missing_page,PDF page number is missing,True,337
-Column,missing_page,PDF page number is missing,True,338
-Column,missing_page,PDF page number is missing,True,339
-Column,missing_page,PDF page number is missing,True,340
-Column,missing_page,PDF page number is missing,True,341
-Column,missing_page,PDF page number is missing,True,342
-Column,missing_page,PDF page number is missing,True,343
-Column,missing_page,PDF page number is missing,True,344
-Column,missing_page,PDF page number is missing,True,345
-Column,missing_page,PDF page number is missing,True,346
-Column,missing_page,PDF page number is missing,True,347
-Column,missing_page,PDF page number is missing,True,348
-Column,missing_page,PDF page number is missing,True,349
-Column,missing_page,PDF page number is missing,True,350
-Column,missing_page,PDF page number is missing,True,351
-Column,missing_page,PDF page number is missing,True,352
-Column,missing_page,PDF page number is missing,True,353
-Column,missing_page,PDF page number is missing,True,354
-Column,missing_page,PDF page number is missing,True,355
-Column,missing_page,PDF page number is missing,True,356
-Column,missing_page,PDF page number is missing,True,357
-Column,missing_page,PDF page number is missing,True,358
-Column,missing_page,PDF page number is missing,True,359
-Column,missing_page,PDF page number is missing,True,360
-Column,missing_page,PDF page number is missing,True,361
-Column,missing_page,PDF page number is missing,True,362
-Column,missing_page,PDF page number is missing,True,363
-Column,missing_page,PDF page number is missing,True,364
-Column,missing_page,PDF page number is missing,True,365
-Column,missing_page,PDF page number is missing,True,366
-Column,missing_page,PDF page number is missing,True,367
-Column,missing_page,PDF page number is missing,True,368
-Column,missing_page,PDF page number is missing,True,369
-Column,missing_page,PDF page number is missing,True,370
-Column,missing_page,PDF page number is missing,True,371
-Column,missing_page,PDF page number is missing,True,372
-Column,missing_page,PDF page number is missing,True,373
-Column,missing_page,PDF page number is missing,True,374
-Column,missing_page,PDF page number is missing,True,375
-Column,missing_page,PDF page number is missing,True,376
-Column,missing_page,PDF page number is missing,True,377
-Column,missing_page,PDF page number is missing,True,378
-Column,missing_page,PDF page number is missing,True,379
-Column,missing_page,PDF page number is missing,True,380
-Column,missing_page,PDF page number is missing,True,381
-Column,missing_page,PDF page number is missing,True,382
-Column,missing_page,PDF page number is missing,True,383
-Column,missing_page,PDF page number is missing,True,384
-Column,missing_page,PDF page number is missing,True,385
-Column,missing_page,PDF page number is missing,True,386
-Column,missing_page,PDF page number is missing,True,387
-Column,missing_page,PDF page number is missing,True,388
-Column,missing_page,PDF page number is missing,True,389
-Column,missing_page,PDF page number is missing,True,390
-Column,missing_page,PDF page number is missing,True,391
-Column,missing_page,PDF page number is missing,True,392
-Column,missing_page,PDF page number is missing,True,393
-Column,missing_page,PDF page number is missing,True,394
-Column,missing_page,PDF page number is missing,True,395
-Column,missing_page,PDF page number is missing,True,396
-Column,missing_page,PDF page number is missing,True,397
-Column,missing_page,PDF page number is missing,True,398
-Column,missing_page,PDF page number is missing,True,399
-Column,missing_page,PDF page number is missing,True,400
-Column,missing_page,PDF page number is missing,True,401
-Column,missing_page,PDF page number is missing,True,402
-Column,missing_page,PDF page number is missing,True,403
-Column,missing_page,PDF page number is missing,True,404
-Column,missing_page,PDF page number is missing,True,405
-Column,missing_page,PDF page number is missing,True,406
-Column,missing_page,PDF page number is missing,True,407
-Column,missing_page,PDF page number is missing,True,408
-Column,missing_page,PDF page number is missing,True,409
-Column,missing_page,PDF page number is missing,True,410
-Column,missing_page,PDF page number is missing,True,411
-Column,missing_page,PDF page number is missing,True,412
-Column,missing_page,PDF page number is missing,True,413
-Column,missing_page,PDF page number is missing,True,414
-Column,missing_page,PDF page number is missing,True,415
-Column,missing_page,PDF page number is missing,True,416
-Column,missing_page,PDF page number is missing,True,417
-Column,missing_page,PDF page number is missing,True,418
-Column,missing_page,PDF page number is missing,True,419
-Column,missing_page,PDF page number is missing,True,420
-Column,missing_page,PDF page number is missing,True,421
-Column,missing_page,PDF page number is missing,True,422
-Column,missing_page,PDF page number is missing,True,423
-Column,missing_page,PDF page number is missing,True,424
-Column,missing_page,PDF page number is missing,True,425
+record_id,source,page,rule,detail,action,reason
+GOV-p01-001,risks-13-00055.pdf,1,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p01-002,risks-13-00055.pdf,1,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p01-006,risks-13-00055.pdf,1,overlap,GOV-p03-001,exclude,Prefer the fuller introduction. Remove repeated abstract claim.
+GOV-p01-006,risks-13-00055.pdf,1,context_review,Prefer the fuller introduction. Remove repeated abstract claim.,exclude,Prefer the fuller introduction. Remove repeated abstract claim.
+GOV-p01-011,risks-13-00055.pdf,1,footer,True,repair,Remove journal and DOI footer
+GOV-p03-001,risks-13-00055.pdf,3,overlap,GOV-p01-006,retain,Screened prose. Require listed context where present.
+GOV-p03-004,risks-13-00055.pdf,3,corrupted,True,repair,Interme�diation → Intermediation
+GOV-p03-004,risks-13-00055.pdf,3,reassessed,True,repair,Interme�diation → Intermediation
+GOV-p03-005,risks-13-00055.pdf,3,corrupted,True,repair,bank�or → bank- or
+GOV-p03-005,risks-13-00055.pdf,3,reassessed,True,repair,bank�or → bank- or
+GOV-p03-006,risks-13-00055.pdf,3,corrupted,True,repair,com�parable → comparable
+GOV-p03-006,risks-13-00055.pdf,3,reassessed,True,repair,com�parable → comparable
+GOV-p04-001,risks-13-00055.pdf,4,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p04-002,risks-13-00055.pdf,4,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p04-003,risks-13-00055.pdf,4,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p04-004,risks-13-00055.pdf,4,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p04-005,risks-13-00055.pdf,4,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p04-006,risks-13-00055.pdf,4,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p04-007,risks-13-00055.pdf,4,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p04-010,risks-13-00055.pdf,4,corrupted,True,repair,uncer�tainty → uncertainty
+GOV-p04-010,risks-13-00055.pdf,4,reassessed,True,repair,uncer�tainty → uncertainty
+GOV-p05-001,risks-13-00055.pdf,5,corrupted,True,repair,policy�related → policy-related
+GOV-p05-001,risks-13-00055.pdf,5,reassessed,True,repair,policy�related → policy-related
+GOV-p05-002,risks-13-00055.pdf,5,corrupted,True,deduplicate,Normalized copy of GOV-p05-001
+GOV-p05-002,risks-13-00055.pdf,5,exact,GOV-p05-001,deduplicate,Normalized copy of GOV-p05-001
+GOV-p06-001,risks-13-00055.pdf,6,short,True,exclude,Section heading only. Following method text is independently repaired.
+GOV-p06-002,risks-13-00055.pdf,6,corrupted,True,repair,im�portant → important
+GOV-p06-002,risks-13-00055.pdf,6,reassessed,True,repair,im�portant → important
+GOV-p06-005,risks-13-00055.pdf,6,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p06-006,risks-13-00055.pdf,6,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p06-006,risks-13-00055.pdf,6,overlap,GOV-p08-002,exclude,Front/back matter or table region outside prose scope
+GOV-p06-007,risks-13-00055.pdf,6,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p06-007,risks-13-00055.pdf,6,overlap,GOV-p08-004,exclude,Front/back matter or table region outside prose scope
+GOV-p06-008,risks-13-00055.pdf,6,math_layout,True,exclude,Front/back matter or table region outside prose scope
+GOV-p06-008,risks-13-00055.pdf,6,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p06-008,risks-13-00055.pdf,6,overlap,GOV-p08-005,exclude,Front/back matter or table region outside prose scope
+GOV-p06-009,risks-13-00055.pdf,6,math_layout,True,exclude,Front/back matter or table region outside prose scope
+GOV-p06-009,risks-13-00055.pdf,6,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p07-001,risks-13-00055.pdf,7,corrupted,True,repair,infor�mation → information
+GOV-p07-001,risks-13-00055.pdf,7,reassessed,True,repair,infor�mation → information
+GOV-p07-005,risks-13-00055.pdf,7,corrupted,True,repair,regres�sion → regression | Sur�prisingly → Surprisingly
+GOV-p07-005,risks-13-00055.pdf,7,reassessed,True,repair,regres�sion → regression | Sur�prisingly → Surprisingly
+GOV-p07-008,risks-13-00055.pdf,7,math_layout,True,exclude,"Recession regression, outside the exposure rule."
+GOV-p07-008,risks-13-00055.pdf,7,reassessed,True,exclude,"Recession regression, outside the exposure rule."
+GOV-p07-009,risks-13-00055.pdf,7,math_layout,True,exclude,Regression coefficients depend on the excluded regression.
+GOV-p07-009,risks-13-00055.pdf,7,reassessed,True,exclude,Regression coefficients depend on the excluded regression.
+GOV-p07-011,risks-13-00055.pdf,7,math_layout,True,exclude,"Stock market beta interpretation, outside the Government calculation."
+GOV-p07-011,risks-13-00055.pdf,7,reassessed,True,exclude,"Stock market beta interpretation, outside the Government calculation."
+GOV-p08-001,risks-13-00055.pdf,8,short,True,exclude,Partial Table 3 caption. Table structure unavailable.
+GOV-p08-001,risks-13-00055.pdf,8,excluded_section,True,exclude,Partial Table 3 caption. Table structure unavailable.
+GOV-p08-002,risks-13-00055.pdf,8,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p08-002,risks-13-00055.pdf,8,overlap,GOV-p06-006,exclude,Front/back matter or table region outside prose scope
+GOV-p08-003,risks-13-00055.pdf,8,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p08-004,risks-13-00055.pdf,8,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p08-004,risks-13-00055.pdf,8,overlap,GOV-p06-007,exclude,Front/back matter or table region outside prose scope
+GOV-p08-005,risks-13-00055.pdf,8,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p08-005,risks-13-00055.pdf,8,overlap,GOV-p06-008,exclude,Front/back matter or table region outside prose scope
+GOV-p08-006,risks-13-00055.pdf,8,math_layout,True,exclude,Front/back matter or table region outside prose scope
+GOV-p08-006,risks-13-00055.pdf,8,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p08-007,risks-13-00055.pdf,8,corrupted,True,exclude,Front/back matter or table region outside prose scope
+GOV-p08-007,risks-13-00055.pdf,8,math_layout,True,exclude,Front/back matter or table region outside prose scope
+GOV-p08-007,risks-13-00055.pdf,8,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p08-008,risks-13-00055.pdf,8,math_layout,True,exclude,Front/back matter or table region outside prose scope
+GOV-p08-008,risks-13-00055.pdf,8,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p08-010,risks-13-00055.pdf,8,context_review,Reviewed paraphrase from GOV-01,repair,Reviewed paraphrase from GOV-01
+GOV-p09-001,risks-13-00055.pdf,9,math_layout,True,repair,Reviewed paraphrase from GOV-02
+GOV-p09-001,risks-13-00055.pdf,9,overlap,GOV-p09-006 GOV-p10-007,repair,Reviewed paraphrase from GOV-02
+GOV-p09-002,risks-13-00055.pdf,9,overlap,GOV-p09-007,retain,Screened prose. Require listed context where present.
+GOV-p09-003,risks-13-00055.pdf,9,overlap,GOV-p09-008,retain,Screened prose. Require listed context where present.
+GOV-p09-004,risks-13-00055.pdf,9,overlap,GOV-p09-009,retain,Screened prose. Require listed context where present.
+GOV-p09-006,risks-13-00055.pdf,9,math_layout,True,exclude,Overlapping extraction. See disposition of GOV-p09-001
+GOV-p09-006,risks-13-00055.pdf,9,overlap,GOV-p09-001 GOV-p10-007,exclude,Overlapping extraction. See disposition of GOV-p09-001
+GOV-p09-007,risks-13-00055.pdf,9,corrupted,True,exclude,Repeated Figure 2 discussion. See GOV-p09-002.
+GOV-p09-007,risks-13-00055.pdf,9,overlap,GOV-p09-002,exclude,Repeated Figure 2 discussion. See GOV-p09-002.
+GOV-p09-007,risks-13-00055.pdf,9,reassessed,True,exclude,Repeated Figure 2 discussion. See GOV-p09-002.
+GOV-p09-008,risks-13-00055.pdf,9,corrupted,True,exclude,Repeated volatility discussion. See GOV-p09-003.
+GOV-p09-008,risks-13-00055.pdf,9,overlap,GOV-p09-003,exclude,Repeated volatility discussion. See GOV-p09-003.
+GOV-p09-008,risks-13-00055.pdf,9,reassessed,True,exclude,Repeated volatility discussion. See GOV-p09-003.
+GOV-p09-009,risks-13-00055.pdf,9,corrupted,True,exclude,Repeated loser-stock comparison. See GOV-p09-004.
+GOV-p09-009,risks-13-00055.pdf,9,overlap,GOV-p09-004,exclude,Repeated loser-stock comparison. See GOV-p09-004.
+GOV-p09-009,risks-13-00055.pdf,9,reassessed,True,exclude,Repeated loser-stock comparison. See GOV-p09-004.
+GOV-p09-010,risks-13-00055.pdf,9,corrupted,True,exclude,GOV-p09-005 already covers this claim. Caption is incomplete.
+GOV-p09-010,risks-13-00055.pdf,9,reassessed,True,exclude,GOV-p09-005 already covers this claim. Caption is incomplete.
+GOV-p09-011,risks-13-00055.pdf,9,fragment,True,exclude,Interleaved partial Figure 2 caption.
+GOV-p09-011,risks-13-00055.pdf,9,reassessed,True,exclude,Interleaved partial Figure 2 caption.
+GOV-p09-012,risks-13-00055.pdf,9,corrupted,True,exclude,Truncated start of Figure 2 caption. Chart returns outside scope.
+GOV-p09-012,risks-13-00055.pdf,9,overlap,GOV-p12-005,exclude,Truncated start of Figure 2 caption. Chart returns outside scope.
+GOV-p09-012,risks-13-00055.pdf,9,reassessed,True,exclude,Truncated start of Figure 2 caption. Chart returns outside scope.
+GOV-p09-013,risks-13-00055.pdf,9,corrupted,True,repair,volatility�scaled → volatility-scaled
+GOV-p09-013,risks-13-00055.pdf,9,reassessed,True,repair,volatility�scaled → volatility-scaled
+GOV-p10-001,risks-13-00055.pdf,10,corrupted,True,repair,risk�adjusted → risk-adjusted
+GOV-p10-001,risks-13-00055.pdf,10,reassessed,True,repair,risk�adjusted → risk-adjusted
+GOV-p10-006,risks-13-00055.pdf,10,math_layout,True,repair,Reviewed paraphrase from GOV-03
+GOV-p10-007,risks-13-00055.pdf,10,overlap,GOV-p09-001 GOV-p09-006 GOV-p13-007,repair,Separate superscript footnote 3 from the market factor.
+GOV-p10-007,risks-13-00055.pdf,10,context_review,Separate superscript footnote 3 from the market factor.,repair,Separate superscript footnote 3 from the market factor.
+GOV-p10-008,risks-13-00055.pdf,10,math_layout,True,repair,Reviewed paraphrase from GOV-04
+GOV-p10-009,risks-13-00055.pdf,10,math_layout,True,exclude,Recession beta regression does not define the squared weight.
+GOV-p10-009,risks-13-00055.pdf,10,reassessed,True,exclude,Recession beta regression does not define the squared weight.
+GOV-p10-010,risks-13-00055.pdf,10,corrupted,True,exclude,Uses coefficients of excluded recession regression.
+GOV-p10-010,risks-13-00055.pdf,10,math_layout,True,exclude,Uses coefficients of excluded recession regression.
+GOV-p10-010,risks-13-00055.pdf,10,reassessed,True,exclude,Uses coefficients of excluded recession regression.
+GOV-p10-012,risks-13-00055.pdf,10,overlap,GOV-p12-001,retain,Screened prose. Require listed context where present.
+GOV-p11-001,risks-13-00055.pdf,11,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p11-002,risks-13-00055.pdf,11,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p11-003,risks-13-00055.pdf,11,math_layout,True,exclude,Front/back matter or table region outside prose scope
+GOV-p11-003,risks-13-00055.pdf,11,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p11-004,risks-13-00055.pdf,11,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p11-005,risks-13-00055.pdf,11,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p11-006,risks-13-00055.pdf,11,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p11-007,risks-13-00055.pdf,11,short,True,exclude,Five isolated parenthesized values lack column labels.
+GOV-p11-007,risks-13-00055.pdf,11,excluded_section,True,exclude,Five isolated parenthesized values lack column labels.
+GOV-p12-001,risks-13-00055.pdf,12,corrupted,True,exclude,Partial repeated explanation already in GOV-p10-012.
+GOV-p12-001,risks-13-00055.pdf,12,overlap,GOV-p10-012,exclude,Partial repeated explanation already in GOV-p10-012.
+GOV-p12-001,risks-13-00055.pdf,12,reassessed,True,exclude,Partial repeated explanation already in GOV-p10-012.
+GOV-p12-002,risks-13-00055.pdf,12,corrupted,True,exclude,Truncated Figure 3 caption. Squaring evidence is GOV-p10-008.
+GOV-p12-002,risks-13-00055.pdf,12,reassessed,True,exclude,Truncated Figure 3 caption. Squaring evidence is GOV-p10-008.
+GOV-p12-003,risks-13-00055.pdf,12,corrupted,True,exclude,"Interleaved caption and Table 4 narrative, see GOV-p12-006."
+GOV-p12-003,risks-13-00055.pdf,12,overlap,GOV-p12-005,exclude,"Interleaved caption and Table 4 narrative, see GOV-p12-006."
+GOV-p12-003,risks-13-00055.pdf,12,reassessed,True,exclude,"Interleaved caption and Table 4 narrative, see GOV-p12-006."
+GOV-p12-004,risks-13-00055.pdf,12,overlap,GOV-p12-006,exclude,Overlapping extraction. See disposition of GOV-p12-006
+GOV-p12-005,risks-13-00055.pdf,12,corrupted,True,exclude,Repeated caption continuation mixed with Table 4.
+GOV-p12-005,risks-13-00055.pdf,12,overlap,GOV-p09-012 GOV-p12-003,exclude,Repeated caption continuation mixed with Table 4.
+GOV-p12-005,risks-13-00055.pdf,12,reassessed,True,exclude,Repeated caption continuation mixed with Table 4.
+GOV-p12-006,risks-13-00055.pdf,12,overlap,GOV-p12-004,retain,Screened prose. Require listed context where present.
+GOV-p12-008,risks-13-00055.pdf,12,short,True,link,Keep only with preceding full-sample limitation.
+GOV-p12-009,risks-13-00055.pdf,12,math_layout,True,repair,GOV2strategy → GOV² strategy (printed p.12)
+GOV-p12-009,risks-13-00055.pdf,12,reassessed,True,repair,GOV2strategy → GOV² strategy (printed p.12)
+GOV-p12-010,risks-13-00055.pdf,12,fragment,True,exclude,Split rolling alpha discussion. Neither target nor lag depends on it.
+GOV-p12-010,risks-13-00055.pdf,12,overlap,GOV-p13-002,exclude,Split rolling alpha discussion. Neither target nor lag depends on it.
+GOV-p12-010,risks-13-00055.pdf,12,reassessed,True,exclude,Split rolling alpha discussion. Neither target nor lag depends on it.
+GOV-p13-001,risks-13-00055.pdf,13,corrupted,True,exclude,Interleaved rolling-window discussion. Independent reading order mismatch.
+GOV-p13-001,risks-13-00055.pdf,13,reassessed,False,exclude,Interleaved rolling-window discussion. Independent reading order mismatch.
+GOV-p13-002,risks-13-00055.pdf,13,corrupted,True,exclude,Partial repeated rolling alpha text runs into Figure 4.
+GOV-p13-002,risks-13-00055.pdf,13,overlap,GOV-p12-010,exclude,Partial repeated rolling alpha text runs into Figure 4.
+GOV-p13-002,risks-13-00055.pdf,13,reassessed,True,exclude,Partial repeated rolling alpha text runs into Figure 4.
+GOV-p13-003,risks-13-00055.pdf,13,overlap,GOV-p13-004,exclude,Overlapping extraction. See disposition of GOV-p13-004
+GOV-p13-004,risks-13-00055.pdf,13,fragment,True,exclude,"Orphan Figure 4 caption, not an input to GOV."
+GOV-p13-004,risks-13-00055.pdf,13,overlap,GOV-p13-003,exclude,"Orphan Figure 4 caption, not an input to GOV."
+GOV-p13-004,risks-13-00055.pdf,13,reassessed,True,exclude,"Orphan Figure 4 caption, not an input to GOV."
+GOV-p13-005,risks-13-00055.pdf,13,corrupted,True,exclude,Stock-market uncertainty rationale outside the Government rule.
+GOV-p13-005,risks-13-00055.pdf,13,reassessed,True,exclude,Stock-market uncertainty rationale outside the Government rule.
+GOV-p13-006,risks-13-00055.pdf,13,math_layout,True,exclude,Different SMU ratio. Readers disagree on linearized math.
+GOV-p13-006,risks-13-00055.pdf,13,reassessed,False,exclude,Different SMU ratio. Readers disagree on linearized math.
+GOV-p13-007,risks-13-00055.pdf,13,overlap,GOV-p10-007,exclude,Keep Government calibration. Withhold similar SMU transition to prevent strategy mixing.
+GOV-p13-007,risks-13-00055.pdf,13,context_review,Keep Government calibration. Withhold similar SMU transition to prevent strategy mixing.,exclude,Keep Government calibration. Withhold similar SMU transition to prevent strategy mixing.
+GOV-p13-008,risks-13-00055.pdf,13,fragment,True,exclude,"Incomplete dynamic SMU premise, unrelated to GOV target."
+GOV-p13-008,risks-13-00055.pdf,13,reassessed,True,exclude,"Incomplete dynamic SMU premise, unrelated to GOV target."
+GOV-p14-001,risks-13-00055.pdf,14,math_layout,True,exclude,Dynamic SMU fraction is outside scope. Readers disagree.
+GOV-p14-001,risks-13-00055.pdf,14,reassessed,False,exclude,Dynamic SMU fraction is outside scope. Readers disagree.
+GOV-p14-003,risks-13-00055.pdf,14,corrupted,True,exclude,Result for the excluded stock-market strategies.
+GOV-p14-003,risks-13-00055.pdf,14,reassessed,True,exclude,Result for the excluded stock-market strategies.
+GOV-p14-004,risks-13-00055.pdf,14,corrupted,True,repair,uncertainty�managed → uncertainty-managed
+GOV-p14-004,risks-13-00055.pdf,14,reassessed,True,repair,uncertainty�managed → uncertainty-managed
+GOV-p14-006,risks-13-00055.pdf,14,math_layout,True,exclude,"Senate control regression, not the lagged weight."
+GOV-p14-006,risks-13-00055.pdf,14,reassessed,True,exclude,"Senate control regression, not the lagged weight."
+GOV-p14-009,risks-13-00055.pdf,14,corrupted,True,repair,ex�pected → expected
+GOV-p14-009,risks-13-00055.pdf,14,reassessed,True,repair,ex�pected → expected
+GOV-p14-011,risks-13-00055.pdf,14,fragment,True,link,Restored the companion across the page break.
+GOV-p14-011,risks-13-00055.pdf,14,reassessed,True,link,Restored the companion across the page break.
+GOV-p15-001,risks-13-00055.pdf,15,corrupted,True,repair,con�cerns → concerns
+GOV-p15-001,risks-13-00055.pdf,15,reassessed,True,repair,con�cerns → concerns
+GOV-p15-002,risks-13-00055.pdf,15,corrupted,True,repair,ex�planations → explanations
+GOV-p15-002,risks-13-00055.pdf,15,reassessed,True,repair,ex�planations → explanations
+GOV-p15-003,risks-13-00055.pdf,15,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p15-004,risks-13-00055.pdf,15,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p15-005,risks-13-00055.pdf,15,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p15-006,risks-13-00055.pdf,15,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p15-007,risks-13-00055.pdf,15,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p15-008,risks-13-00055.pdf,15,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p15-009,risks-13-00055.pdf,15,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p15-010,risks-13-00055.pdf,15,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p16-001,risks-13-00055.pdf,16,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p16-002,risks-13-00055.pdf,16,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+GOV-p16-003,risks-13-00055.pdf,16,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p01-001,economies-09-00086.pdf,1,corrupted,True,exclude,Front/back matter or table region outside prose scope
+ATS-p01-001,economies-09-00086.pdf,1,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p01-002,economies-09-00086.pdf,1,corrupted,True,exclude,Front/back matter or table region outside prose scope
+ATS-p01-002,economies-09-00086.pdf,1,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p01-002,economies-09-00086.pdf,1,footer,True,exclude,Front/back matter or table region outside prose scope
+ATS-p01-003,economies-09-00086.pdf,1,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p01-004,economies-09-00086.pdf,1,corrupted,True,repair,COVID�19 → COVID-19
+ATS-p01-004,economies-09-00086.pdf,1,reassessed,True,repair,COVID�19 → COVID-19
+ATS-p01-006,economies-09-00086.pdf,1,corrupted,True,repair,academi�cally → academically
+ATS-p01-006,economies-09-00086.pdf,1,reassessed,True,repair,academi�cally → academically
+ATS-p01-007,economies-09-00086.pdf,1,corrupted,True,repair,in�vestors → investors
+ATS-p01-007,economies-09-00086.pdf,1,reassessed,True,repair,in�vestors → investors
+ATS-p01-012,economies-09-00086.pdf,1,footer,True,repair,Remove journal and DOI footer
+ATS-p02-008,economies-09-00086.pdf,2,corrupted,True,repair,con�struction → construction
+ATS-p02-008,economies-09-00086.pdf,2,reassessed,True,repair,con�struction → construction
+ATS-p02-009,economies-09-00086.pdf,2,corrupted,True,repair,momen�tum → momentum
+ATS-p02-009,economies-09-00086.pdf,2,reassessed,True,repair,momen�tum → momentum
+ATS-p02-013,economies-09-00086.pdf,2,context_review,Unfinished roadmap. Its continuation on page 3 is excluded.,exclude,Unfinished roadmap. Its continuation on page 3 is excluded.
+ATS-p03-001,economies-09-00086.pdf,3,fragment,True,exclude,"Roadmap continuation, no method information."
+ATS-p03-001,economies-09-00086.pdf,3,reassessed,True,exclude,"Roadmap continuation, no method information."
+ATS-p03-002,economies-09-00086.pdf,3,corrupted,True,repair,partici�pants → participants
+ATS-p03-002,economies-09-00086.pdf,3,reassessed,True,repair,partici�pants → participants
+ATS-p03-010,economies-09-00086.pdf,3,corrupted,True,repair,ex�traction → extraction
+ATS-p03-010,economies-09-00086.pdf,3,reassessed,True,repair,ex�traction → extraction
+ATS-p03-012,economies-09-00086.pdf,3,short,True,link,Sentence continues on p.4. Require both page citations.
+ATS-p04-003,economies-09-00086.pdf,4,corrupted,True,repair,informa�tion → information | Ral�lis → Rallis
+ATS-p04-003,economies-09-00086.pdf,4,reassessed,True,repair,informa�tion → information | Ral�lis → Rallis
+ATS-p05-002,economies-09-00086.pdf,5,corrupted,True,repair,"Reviewed paraphrase from ATS-01, ATS-02"
+ATS-p05-002,economies-09-00086.pdf,5,math_layout,True,repair,"Reviewed paraphrase from ATS-01, ATS-02"
+ATS-p05-002,economies-09-00086.pdf,5,conflict,True,repair,"Reviewed paraphrase from ATS-01, ATS-02"
+ATS-p05-003,economies-09-00086.pdf,5,math_layout,True,repair,Reviewed paraphrase from ATS-04
+ATS-p05-005,economies-09-00086.pdf,5,math_layout,True,exclude,"Equation (3) is the comparator, not Equation (1). Readers disagree."
+ATS-p05-005,economies-09-00086.pdf,5,reassessed,False,exclude,"Equation (3) is the comparator, not Equation (1). Readers disagree."
+ATS-p05-006,economies-09-00086.pdf,5,conflict,True,retain,Signal strength and signed direction differ. Clarify convention.
+ATS-p05-007,economies-09-00086.pdf,5,conflict,True,repair,Reviewed paraphrase from ATS-03
+ATS-p05-008,economies-09-00086.pdf,5,corrupted,True,repair,short�term → short-term
+ATS-p05-008,economies-09-00086.pdf,5,reassessed,True,repair,short�term → short-term
+ATS-p05-010,economies-09-00086.pdf,5,corrupted,True,repair,pa�per → paper
+ATS-p05-010,economies-09-00086.pdf,5,reassessed,True,repair,pa�per → paper
+ATS-p06-001,economies-09-00086.pdf,6,fragment,True,link,Restored the companion across the page break.
+ATS-p06-001,economies-09-00086.pdf,6,reassessed,True,link,Restored the companion across the page break.
+ATS-p06-005,economies-09-00086.pdf,6,corrupted,True,repair,insti�tutional → institutional
+ATS-p06-005,economies-09-00086.pdf,6,reassessed,True,repair,insti�tutional → institutional
+ATS-p06-006,economies-09-00086.pdf,6,corrupted,True,repair,tradi�tional → traditional
+ATS-p06-006,economies-09-00086.pdf,6,reassessed,True,repair,tradi�tional → traditional
+ATS-p06-011,economies-09-00086.pdf,6,overlap,ATS-p07-006,retain,Screened prose. Require listed context where present.
+ATS-p07-001,economies-09-00086.pdf,7,overlap,ATS-p07-006,retain,Screened prose. Require listed context where present.
+ATS-p07-002,economies-09-00086.pdf,7,overlap,ATS-p07-007,retain,Screened prose. Require listed context where present.
+ATS-p07-005,economies-09-00086.pdf,7,overlap,ATS-p07-010,retain,Screened prose. Require listed context where present.
+ATS-p07-006,economies-09-00086.pdf,7,overlap,ATS-p06-011 ATS-p07-001,exclude,Overlapping extraction. See disposition of ATS-p07-001
+ATS-p07-007,economies-09-00086.pdf,7,overlap,ATS-p07-002,exclude,Overlapping extraction. See disposition of ATS-p07-002
+ATS-p07-008,economies-09-00086.pdf,7,exact,ATS-p07-003,deduplicate,Normalized copy of ATS-p07-003
+ATS-p07-009,economies-09-00086.pdf,7,exact,ATS-p07-004,deduplicate,Normalized copy of ATS-p07-004
+ATS-p07-010,economies-09-00086.pdf,7,overlap,ATS-p07-005,exclude,Overlapping extraction. See disposition of ATS-p07-005
+ATS-p07-011,economies-09-00086.pdf,7,overlap,ATS-p07-013,repair,Reviewed paraphrase from ATS-05
+ATS-p07-012,economies-09-00086.pdf,7,overlap,ATS-p07-014,exclude,Overlapping extraction. See disposition of ATS-p07-014
+ATS-p07-013,economies-09-00086.pdf,7,overlap,ATS-p07-011,exclude,Overlapping extraction. See disposition of ATS-p07-011
+ATS-p07-014,economies-09-00086.pdf,7,overlap,ATS-p07-012,retain,Screened prose. Require listed context where present.
+ATS-p07-015,economies-09-00086.pdf,7,corrupted,True,exclude,Incomplete reversal discussion overlaps ATS-p08-002.
+ATS-p07-015,economies-09-00086.pdf,7,reassessed,True,exclude,Incomplete reversal discussion overlaps ATS-p08-002.
+ATS-p08-001,economies-09-00086.pdf,8,fragment,True,exclude,Interleaved reversal text. Readers disagree. See ATS-p08-002.
+ATS-p08-001,economies-09-00086.pdf,8,reassessed,False,exclude,Interleaved reversal text. Readers disagree. See ATS-p08-002.
+ATS-p08-003,economies-09-00086.pdf,8,overlap,ATS-p08-005,retain,Screened prose. Require listed context where present.
+ATS-p08-004,economies-09-00086.pdf,8,fragment,True,exclude,Figure 2 fragment mixed with Figure 3. See ATS-p08-006.
+ATS-p08-004,economies-09-00086.pdf,8,reassessed,True,exclude,Figure 2 fragment mixed with Figure 3. See ATS-p08-006.
+ATS-p08-005,economies-09-00086.pdf,8,overlap,ATS-p08-003,exclude,Overlapping extraction. See disposition of ATS-p08-003
+ATS-p08-006,economies-09-00086.pdf,8,overlap,ATS-p08-009,retain,Screened prose. Require listed context where present.
+ATS-p08-008,economies-09-00086.pdf,8,overlap,ATS-p08-011,retain,Screened prose. Require listed context where present.
+ATS-p08-009,economies-09-00086.pdf,8,overlap,ATS-p08-006,exclude,Overlapping extraction. See disposition of ATS-p08-006
+ATS-p08-010,economies-09-00086.pdf,8,exact,ATS-p08-007,deduplicate,Normalized copy of ATS-p08-007
+ATS-p08-011,economies-09-00086.pdf,8,overlap,ATS-p08-008,exclude,Overlapping extraction. See disposition of ATS-p08-008
+ATS-p09-001,economies-09-00086.pdf,9,fragment,True,exclude,Flattened Table 1 is unsafe for column attribution.
+ATS-p09-001,economies-09-00086.pdf,9,reassessed,True,exclude,Flattened Table 1 is unsafe for column attribution.
+ATS-p09-003,economies-09-00086.pdf,9,corrupted,True,repair,long�term → long-term
+ATS-p09-003,economies-09-00086.pdf,9,reassessed,True,repair,long�term → long-term
+ATS-p09-005,economies-09-00086.pdf,9,corrupted,True,exclude,Repeated correlation already present in ATS-p09-007.
+ATS-p09-005,economies-09-00086.pdf,9,overlap,ATS-p09-007,exclude,Repeated correlation already present in ATS-p09-007.
+ATS-p09-005,economies-09-00086.pdf,9,reassessed,True,exclude,Repeated correlation already present in ATS-p09-007.
+ATS-p09-006,economies-09-00086.pdf,9,exact,ATS-p09-004,deduplicate,Normalized copy of ATS-p09-004
+ATS-p09-007,economies-09-00086.pdf,9,overlap,ATS-p09-005,retain,Screened prose. Require listed context where present.
+ATS-p10-006,economies-09-00086.pdf,10,overlap,ATS-p10-008,retain,Screened prose. Require listed context where present.
+ATS-p10-007,economies-09-00086.pdf,10,exact,ATS-p10-005,deduplicate,Normalized copy of ATS-p10-005
+ATS-p10-008,economies-09-00086.pdf,10,overlap,ATS-p10-006,exclude,Overlapping extraction. See disposition of ATS-p10-006
+ATS-p10-009,economies-09-00086.pdf,10,overlap,ATS-p11-001,exclude,Overlapping extraction. See disposition of ATS-p11-001
+ATS-p11-001,economies-09-00086.pdf,11,overlap,ATS-p10-009,retain,Screened prose. Require listed context where present.
+ATS-p11-003,economies-09-00086.pdf,11,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p11-007,economies-09-00086.pdf,11,overlap,ATS-p13-009,retain,Screened prose. Require listed context where present.
+ATS-p11-010,economies-09-00086.pdf,11,context_review,Unfinished allocation example. Intact design in ATS-p12-003.,exclude,Unfinished allocation example. Intact design in ATS-p12-003.
+ATS-p12-001,economies-09-00086.pdf,12,fragment,True,exclude,Interleaved results. Readers disagree. Design is in ATS-p12-003.
+ATS-p12-001,economies-09-00086.pdf,12,overlap,ATS-p12-004,exclude,Interleaved results. Readers disagree. Design is in ATS-p12-003.
+ATS-p12-001,economies-09-00086.pdf,12,reassessed,False,exclude,Interleaved results. Readers disagree. Design is in ATS-p12-003.
+ATS-p12-004,economies-09-00086.pdf,12,overlap,ATS-p12-001,exclude,Overlapping extraction. See disposition of ATS-p12-001
+ATS-p12-005,economies-09-00086.pdf,12,overlap,ATS-p12-006,exclude,Overlapping extraction. See disposition of ATS-p12-006
+ATS-p12-006,economies-09-00086.pdf,12,fragment,True,exclude,Incomplete allocation result outside the direction calculation.
+ATS-p12-006,economies-09-00086.pdf,12,overlap,ATS-p12-005,exclude,Incomplete allocation result outside the direction calculation.
+ATS-p12-006,economies-09-00086.pdf,12,reassessed,True,exclude,Incomplete allocation result outside the direction calculation.
+ATS-p12-008,economies-09-00086.pdf,12,corrupted,True,exclude,"After line repair, 78.79% overlap with the fuller ATS-p13-011. Exclude the repeated conclusion."
+ATS-p12-008,economies-09-00086.pdf,12,reassessed,True,exclude,"After line repair, 78.79% overlap with the fuller ATS-p13-011. Exclude the repeated conclusion."
+ATS-p12-011,economies-09-00086.pdf,12,corrupted,True,repair,mo�mentum → momentum
+ATS-p12-011,economies-09-00086.pdf,12,reassessed,True,repair,mo�mentum → momentum
+ATS-p13-001,economies-09-00086.pdf,13,fragment,True,repair,Trim sentence beginning Ther economic reasoning
+ATS-p13-001,economies-09-00086.pdf,13,reassessed,True,repair,Trim sentence beginning Ther economic reasoning
+ATS-p13-002,economies-09-00086.pdf,13,corrupted,True,repair,overreac�tion → overreaction
+ATS-p13-002,economies-09-00086.pdf,13,reassessed,True,repair,overreac�tion → overreaction
+ATS-p13-005,economies-09-00086.pdf,13,corrupted,True,repair,short�term → short-term
+ATS-p13-005,economies-09-00086.pdf,13,reassessed,True,repair,short�term → short-term
+ATS-p13-009,economies-09-00086.pdf,13,overlap,ATS-p11-007,exclude,Keep the fuller results discussion. Suppress conclusion restatement.
+ATS-p13-009,economies-09-00086.pdf,13,context_review,Keep the fuller results discussion. Suppress conclusion restatement.,exclude,Keep the fuller results discussion. Suppress conclusion restatement.
+ATS-p13-010,economies-09-00086.pdf,13,corrupted,True,repair,institu�tional → institutional | short�term → short-term
+ATS-p13-010,economies-09-00086.pdf,13,reassessed,True,repair,institu�tional → institutional | short�term → short-term
+ATS-p13-012,economies-09-00086.pdf,13,corrupted,True,repair,academi�cally → academically | strate�gies → strategies
+ATS-p13-012,economies-09-00086.pdf,13,reassessed,True,repair,academi�cally → academically | strate�gies → strategies
+ATS-p13-013,economies-09-00086.pdf,13,corrupted,True,exclude,Front/back matter or table region outside prose scope
+ATS-p13-013,economies-09-00086.pdf,13,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p13-014,economies-09-00086.pdf,13,short,True,exclude,Author contribution fragment outside the method scope.
+ATS-p13-014,economies-09-00086.pdf,13,excluded_section,True,exclude,Author contribution fragment outside the method scope.
+ATS-p14-001,economies-09-00086.pdf,14,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p14-002,economies-09-00086.pdf,14,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p14-003,economies-09-00086.pdf,14,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p14-004,economies-09-00086.pdf,14,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p14-005,economies-09-00086.pdf,14,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p15-001,economies-09-00086.pdf,15,short,True,exclude,Appendix heading precedes excluded Table A3.
+ATS-p15-001,economies-09-00086.pdf,15,excluded_section,True,exclude,Appendix heading precedes excluded Table A3.
+ATS-p15-002,economies-09-00086.pdf,15,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p15-003,economies-09-00086.pdf,15,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p15-004,economies-09-00086.pdf,15,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p15-005,economies-09-00086.pdf,15,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p15-006,economies-09-00086.pdf,15,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p15-007,economies-09-00086.pdf,15,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p15-008,economies-09-00086.pdf,15,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p15-009,economies-09-00086.pdf,15,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p15-010,economies-09-00086.pdf,15,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p15-011,economies-09-00086.pdf,15,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p15-012,economies-09-00086.pdf,15,short,True,exclude,"Bibliography continuation, not a method statement."
+ATS-p15-012,economies-09-00086.pdf,15,excluded_section,True,exclude,"Bibliography continuation, not a method statement."
+ATS-p16-001,economies-09-00086.pdf,16,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p16-002,economies-09-00086.pdf,16,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p16-003,economies-09-00086.pdf,16,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p16-004,economies-09-00086.pdf,16,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p16-005,economies-09-00086.pdf,16,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p16-006,economies-09-00086.pdf,16,math_layout,True,exclude,Front/back matter or table region outside prose scope
+ATS-p16-006,economies-09-00086.pdf,16,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p16-007,economies-09-00086.pdf,16,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p16-008,economies-09-00086.pdf,16,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p16-009,economies-09-00086.pdf,16,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p16-010,economies-09-00086.pdf,16,excluded_section,True,exclude,Front/back matter or table region outside prose scope
+ATS-p16-011,economies-09-00086.pdf,16,excluded_section,True,exclude,Front/back matter or table region outside prose scope

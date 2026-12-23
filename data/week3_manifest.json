@@ -1,0 +1,105 @@
+{
+  "pipeline_version": "week3-v1",
+  "generated_at_utc": "2026-12-22T04:19:54.390097+00:00",
+  "configuration": {
+    "method": "paragraph-aware",
+    "chunk_size": 500,
+    "unit": "characters",
+    "overlap": 0,
+    "page_bounded": true,
+    "pdfium": "156.0.8076.0",
+    "pypdfium2": "5.14.0"
+  },
+  "records": [
+    {
+      "source_id": "GOV",
+      "source_filename": "risks-13-00055.pdf",
+      "source_sha256": "eeba15849738e4abd2c99ea007edb337012b61f371f2a78404a1101707c0cc5e",
+      "source_version": "Original journal PDF with matching local and printed pagination.",
+      "doi": "10.3390/risks13030055",
+      "access_rights": "https://creativecommons.org/licenses/by/4.0/",
+      "pages_output": "data/processed/GOV_pages.jsonl",
+      "pages_sha256": "699d7e255d2aac0f3521e725b26deb3f730bef3c36cc6a1554913eb6e48566e3",
+      "prepared_output": "data/processed/GOV_prepared_text.jsonl",
+      "prepared_sha256": "57b07fb20b9ef44d64da7c4257ae229df20196e105c6280587e1f16a74b02808",
+      "processing_note": "PDFium extraction, running headers and contact lines omitted, control characters marked, whitespace reflowed and page text segmented. Equations and reading order unverified.",
+      "status": "Prepared; quality review pending",
+      "inspection": {
+        "source_id": "GOV",
+        "pages": 16,
+        "extracted_chars": 55802,
+        "prepared_chars": 55225,
+        "omitted_contact_lines": 1,
+        "records": 147,
+        "comparison": [
+          {
+            "method": "fixed",
+            "chunks": 117,
+            "min_chars": 19,
+            "median_chars": 500,
+            "max_chars": 500,
+            "cuts_between_letters": 58,
+            "under_100": 2
+          },
+          {
+            "method": "paragraph-aware",
+            "chunks": 147,
+            "min_chars": 34,
+            "median_chars": 399,
+            "max_chars": 500,
+            "cuts_between_letters": 0,
+            "under_100": 4
+          }
+        ]
+      }
+    },
+    {
+      "source_id": "ATS",
+      "source_filename": "economies-09-00086.pdf",
+      "source_sha256": "2c5ee9b66febd7b4fb5e40da39234f45f4805caeb76a4b50ff4d47969676c394",
+      "source_version": "Original journal PDF with matching local and printed pagination.",
+      "doi": "10.3390/economies9020086",
+      "access_rights": "https://creativecommons.org/licenses/by/4.0/",
+      "pages_output": "data/processed/ATS_pages.jsonl",
+      "pages_sha256": "c36e04c465f6ddde6f9b888785c0bfbef7d789ca50584556adb72fdac1d7eb62",
+      "prepared_output": "data/processed/ATS_prepared_text.jsonl",
+      "prepared_sha256": "0417fc3b95aadef8ea03601d812ce21e1726df961536cac8808940fc8ca7da78",
+      "processing_note": "PDFium extraction, running headers and contact lines omitted, control characters marked, whitespace reflowed and page text segmented. Equations and reading order unverified.",
+      "status": "Prepared; quality review pending",
+      "inspection": {
+        "source_id": "ATS",
+        "pages": 16,
+        "extracted_chars": 66620,
+        "prepared_chars": 65865,
+        "omitted_contact_lines": 2,
+        "records": 177,
+        "comparison": [
+          {
+            "method": "fixed",
+            "chunks": 139,
+            "min_chars": 38,
+            "median_chars": 500,
+            "max_chars": 500,
+            "cuts_between_letters": 75,
+            "under_100": 1
+          },
+          {
+            "method": "paragraph-aware",
+            "chunks": 177,
+            "min_chars": 10,
+            "median_chars": 399,
+            "max_chars": 499,
+            "cuts_between_letters": 0,
+            "under_100": 4
+          }
+        ]
+      }
+    }
+  ],
+  "registry_sha256": "029821ced80c06c8caf8bdd4f5d36410bed14829c99ac5766de21daa5fb77a21",
+  "total_records": 324,
+  "exports": {
+    "prepared_chunks.jsonl": "dbc47475e8140440ec853629c84b42b2324059651679db83311ba5bb9628127d",
+    "chunks.pkl": "908a9fcb3f5f2ba8a216466a1c9320c534ac51b1a6472367588021ab042c6b11"
+  }
+}

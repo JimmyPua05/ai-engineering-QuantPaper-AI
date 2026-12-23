@@ -1,92 +1,113 @@
-# Data Quality, Bias, and Responsible Data Report — QuantPaper AI
+# QuantPaper AI · Topic 4 data quality, bias and responsible data
 
-## 1. Data Quality Scorecard
+**GO for the next local engineering stage.** The reviewed dataset supports two teaching tasks, calculating a Government exposure weight with a supplied target (GOV) and finding the direction of one asset under Equation (1) (ATS). The [method evidence](../data/week4_method_evidence.json) brings each rule, its source pages and its limitations together. No individual passage authorises code generation.
 
-The review covers 426 chunks from *Volatility Managed Portfolios* and *Time Series Momentum*. It uses automated checks across the prepared data, a manual sample of 10 chunks, and targeted comparisons of important equations with the original PDFs. The ratings are project judgments. A rating of 3 means partial compliance with the checks listed. A rating of 5 means the stated check passed across the corpus.
+The previous decision covered 157 passages. We recovered 36 and withdrew five after checking repetition and context. The result is **188 of 324 passages**, with a recorded decision for every input and no open quarantine cases.
 
-| Dimension | Rating (1–5 / N.V.) | Evidence | Action / limitation |
+The [executed notebook](../notebooks/week4_quality.ipynb) and [reviewer](../src/week4_quality.py) inspect the [324 Week 3 passages](../data/prepared_chunks.jsonl) and compatibility pickle. The [Week 3 manifest](../data/week3_manifest.json) and fresh temporary rebuild verify the original files. The [Week 4 manifest](../data/week4_manifest.json) pins the input, separate notes, reviewed outputs and logs. This review used native Ubuntu on WSL2.
+
+## 1. Data quality scorecard
+
+These are judgements for the two selected teaching tasks. A 1 means unusable, 3 means useful with significant controls and 5 means all checks for the stated dimension passed without known gaps. N.V. means evidence is insufficient.
+
+| Dimension | Rating | Observed evidence | Remaining action |
 |---|---|---|---|
-| Completeness | **3/5** | All 426 chunks contain text and a source filename. All 426 lack a PDF page number. Some sampled chunks cut off words or sentences. | Preserve page references and keep method passages together when re-extracting. |
-| Consistency | **3/5** | Source filenames match the two selected PDFs. The reviewed JSONL and PKL contain matching records. The inventory gives the journal publication year for the volatility working-paper file. | Reconcile the edition information in the inventory and manifest. |
-| Accuracy | **N.V. — Not Verified** | Manual comparison confirmed damaged equations and time notation. The sample does not establish corpus-wide accuracy. | Verify the equations, settings, and definitions required for both supported methods. |
-| Timeliness | **N.V. — Not Verified** | The PDF editions were identified. There is no documented process for checking whether a source has been superseded or remains suitable for the task. | Record the selected editions and define when to review them. |
-| Uniqueness | **5/5 for exact matching** | Zero duplicates after standardizing whitespace and comparing exact text. | Near-duplicates and conflicting versions remain unverified. |
+| Completeness | 4/5 | 32 input pages, 26 retained. All ten notes and 12 required method checks have cited evidence. | Full ATS position sizing remains outside the two tasks. |
+| Consistency | 4/5 | 324 input pairs and 188 output pairs agree on text and metadata. All 32 passages requiring companions have them. | Preserve the ATS discrepancy and ask for the convention when unspecified. |
+| Accuracy | 3/5 | Printed equations checked on GOV pp. 8–10, 12 and ATS pp. 5, 7. Eight labelled paraphrases. Six second-reader mismatches excluded. | Transcription accuracy across all prose is N.V. Check additional formulas visually. |
+| Timeliness | 4/5 | Both frozen editions match the dated [source checks](week4_publication_checks.json). Neither DOI had an indexed Crossref update or OpenAlex retraction flag. | Complete GOV revision history is N.V. Recheck before a new edition or release. |
+| Uniqueness | 4/5 | No exact repeats or pairs above the review threshold remain in the final text. | Similar meanings can escape word matching. |
 
-## 2. Validation and Data-Defect Findings
+## 2. Validation and data-defect findings
 
-Pandera ran the following checks on all 426 chunks. The detailed output is saved in `week4_validation_failures.csv`.
+[Profile](week4_profile.csv) · [Validation and review log](week4_validation_failures.csv) · [Repair decisions](week4_repair_review.md)
 
-| Rule | Quality concern and condition | Failures | Example or evidence | Decision |
-|---|---|---:|---|---|
-| Valid chunk ID | Traceability. ID must be an integer of at least zero. | 0 (0%) | Chunk `0` is a valid starting index. | **Hard fail** for an invalid ID. |
-| Source present | Traceability. Filename must contain text after trimming whitespace. | 0 (0%) | Chunks identify one of the two selected PDFs. | **Hard fail** if the source is missing. |
-| Text present | Completeness. Text must contain at least one character after trimming. | 0 (0%) | All 426 chunks contain text. | **Hard fail** for an empty chunk. |
-| Minimum length | Context. Text must be at least 100 characters. In a pipeline targeting 500 characters, shorter fragments warrant inspection. | 0 (0%) | The shortest chunk was 124 characters. | **Warning** for short chunks. Review them in context. |
-| Basic character check | Extraction quality. The chunk must have no flagged null or replacement characters. | 0 (0%) | Chunk `418` passed this check even though its fraction bar was missing. | **Manual review** of flagged text and critical formulas. |
-| PDF page present | Traceability. The page field must be populated. | 426 (100%) | Chunks `418`, `153`, and `75` all show `Page: None`. | **Manual review** and repair of page references. |
+The input median was 399 characters, with a range of 10–500. The notebook includes ten reproducibly sampled records and targeted checks. Pandera enforces structural rules. Input mismatch, missing data, invalid IDs, broken locators and contact markers stop the run. Other flags trigger decisions before publication. A single passage may trigger several rules. The original rules produced **243 flags on 201 distinct passages**. The log now has **321 entries for 204 passages**, including 78 follow-up reviews. These extra entries record decisions on existing data. Each percentage below uses 324 as the denominator.
 
-The basic whitespace check flagged no chunks. Manual inspection found other extraction defects, including a missing fraction bar, a damaged negative sign, and words split at chunk boundaries. The volatility edition discrepancy is a documentation issue. Whether either selected edition has been superseded for the project’s intended use remains unverified.
+| Observable condition | Count | Example and response |
+|---|---:|---|
+| JSONL and pickle text or metadata disagree | 0 (0%) | Halt the hand-off if either fingerprint or record comparison fails. |
+| Missing text or source | 0 each (0%) | Hard fail. Neither an empty passage nor an unidentified source can support a citation. |
+| Duplicate or malformed record IDs, invalid index, page mismatch or length outside 1–500 | 0 each (0%) | Hard fail against the Week 3 contract and source metadata. |
+| Email, labelled telephone or correspondence marker | 0 (0%) | Hard fail. Review the original and remove unnecessary contact information upstream. |
+| Four consecutive spaces or newlines | 0 (0%) | Quarantine possible layout noise. Double newlines remain valid paragraph separators. |
+| Replacement, private-use or control characters | 55 (16.98%) | ATS-p05-002 was repaired from verified notes. Overall, 33 repaired, 21 excluded and one deduplicated. |
+| Shorter than 100 stripped characters | 8 (2.47%) | Under one fifth of the chunk budget signals possible fragmentation. Six excluded and two retained with required context. |
+| Formula layout cue | 23 (7.10%) | Equals, summation, sigma, indexed beta or a fused GOV label trigger review. GOV-p10-006 lost a fraction bar. Six repaired and 17 excluded. |
+| Section outside prose scope | 74 (22.84%) | Exclude registered front matter, back matter and table regions, including ATS-p15-001. |
+| First-page DOI footer marker | 3 (0.93%) | Remove the two journal footers. Exclude the front-matter record. Retain DOI metadata. |
+| Additional fragments confirmed by inspection | 13 (4.01%) | GOV-p12-010 ends mid-word. Ten excluded, two linked and one repaired. |
+| Conflicting horizon or signal interpretation | 3 (0.93%) | ATS-p05-002, 006 and 007 require joint context. Preserve alternatives. |
+| Exact normalized copy after first occurrence | 6 (1.85%) | Suppress the later ID. Assess each first occurrence independently. |
+| Substantial word sequence overlap | 58 records (17.90%) | Review 32 candidate pairs. Overlap alone cannot establish duplication. |
+| Former quarantine reviewed | 71 (21.91%) | Check page alignment, layout and scope. Recover 36 and exclude 35. |
+| Additional context review | 7 (2.16%) | Withdraw five records. Repair the GOV window and footnote. |
 
-## 3. Duplicate and Anomaly Findings
+**Publication status on 22 December 2026 UTC.** The [GOV article](https://www.mdpi.com/2227-9091/13/3/55) matches the 2025 edition. Its revision endpoint returned HTTP 403. The [ATS history](https://www.mdpi.com/2227-7099/9/2/86/notes) lists the 2021 PDF and a 2022 HTML update. The checks found no evidence invalidating either frozen PDF. This does not establish that all notices are indexed. The notebook reads the dated snapshot offline. A changed DOI, PDF fingerprint, recorded update or retraction flag blocks export.
 
-The exact-duplicate check standardized whitespace before hashing the text. It kept **426 of 426 chunks** and found **zero exact duplicates**. The duplicate-review CSV has headers and zero data rows. Both reviewed exports contain matching records and preserve the source metadata available in the input.
+## 3. Duplicate and anomaly findings
 
-Three cases were reviewed against the PDFs. The actions below are pending in the current exports.
+The [duplicate log](week4_duplicate_review.csv) preserves both IDs, filenames, pages, normalized hashes and decisions. Exact matching collapses whitespace and hashes the case-sensitive text with SHA-256. Suppressing six copies leaves 318 records before other decisions. The repeated GOV page 5 caption illustrates why keeping the first occurrence automatically would be unsafe. It also contains a damaged character.
 
-| Chunk | Verified finding | Planned action |
+For possible repeats, the reviewer compares sets of consecutive five-word sequences, ignoring case and punctuation. It flags pairs sharing at least 65% of the smaller set when each contains at least 12 sequences. This heuristic tolerates appended captions and reduces matches on short phrases. It is a review aid with no measured recall. The [repair record](week4_repair_review.md) explains the four pairs previously retained on both sides and a fifth pair exposed by correcting a broken word. The final comparison finds zero pairs above the threshold.
+
+The [71-case review](week4_quarantine_review.csv) compares each disputed passage with the same page extracted by pypdf. After normalisation, 65 matched on letters and digits. All six mismatches and 29 matching but unsuitable cases were excluded. The remaining 34 repairs and two context links are documented individually. Text agreement cannot establish fraction order or restore missing symbols.
+
+| Final action | Records | Meaning |
+|---|---:|---|
+| Retain | 139 | Screened text, with context links where needed |
+| Repair | 45 | 34 quarantine repairs, eight labelled paraphrases, two footer removals and one footnote correction |
+| Link | 4 | Unchanged fragments requiring a companion |
+| Exclude | 130 | Outside scope, redundant or unreliable |
+| Deduplicate | 6 | Later exact copies |
+
+The first three rows total 188. All 136 withheld passages remain in Week 3. The [JSONL](../data/prepared_chunks_clean.jsonl) and [pickle](../data/chunks_clean.pkl) were reopened and compared. Each record retains its original ID, input index, text fingerprint and original page offsets. The offsets refer to Week 3 text, including when the new text is a paraphrase.
+
+## 4. Representation, coverage and bias assessment
+
+![Week 3 and Week 4 coverage by source](week4_coverage_by_source.png)
+
+GOV retained 75/147 passages across 13 pages. ATS retained 113/177 across 13 pages. These are observed source counts. The following groups use the ten reviewed annotations as a domain-specific coverage check.
+
+| Required area | Expected support | Observed support and limit |
 |---|---|---|
-| `418` | The Table 9 formula on PDF page **55** of *Volatility Managed Portfolios* lost its fraction bar. The chunk also contains text from page 54. | Quarantine it from code generation until the formula and page references are verified. |
-| `153` | PDF page **18** of *Time Series Momentum* says **−12 to 0 months**. The extract shows `/C012 to 0`. | Correct the value and record the PDF page. |
-| `75` | The chunk ends at `12 mont`. PDF page **9** of *Time Series Momentum* shows the full condition, **12 months or less**. | Re-chunk the passage so the full condition stays together. |
+| GOV exposure | Input timing, ratio, calibration, squared variant and limitation | GOV-01 through GOV-05 cover seven checks linked to eight passages on pages 8–10 and 12. Target must be supplied. |
+| ATS direction | Inner signs, outer sign, competing bounds and volatility distinction | ATS-01 through ATS-05 cover five checks linked to four passages on pages 5 and 7. Direction is supported under an explicit convention. |
+| Full portfolio calculation | Sizing, asset inputs, calibration and verified implementation | Insufficient. ATS sizing is the weakest area despite the larger passage count. Its full equations are withheld. |
 
-## 4. Representation, Coverage, and Bias Assessment
-
-The corpus contains **220 volatility chunks (51.64%)** and **206 momentum chunks (48.36%)**. The chart is saved as `week4_coverage_by_source.png`. Adequate coverage for this project requires the settings, equations, and source references needed for both supported strategies.
-
-| Method | Expected evidence | Actual evidence and gap |
+| Risk and affected user | Origin → prepared data → retrieval opportunity → possible effect | Intervention and later Topic 8 test |
 |---|---|---|
-| Volatility-managed portfolios | The previous month’s realized variance and a faithful version of Equation (1). | The prose identifies the variance input. The extracted Equation (1) loses the fraction bar shown on PDF page **7**. |
-| Time series momentum | The lookback and holding periods, the position signal, and a faithful version of Equation (5). | The extract preserves the **12-month lookback** and **1-month holding period**. The extracted Equation (5) loses its fraction bar and damages time notation visible on PDF page **9**. |
+| Historical bias affecting students interpreting GOV | Full-sample uncertainty series → isolated lag statement → timing rule found without limitation → false impression of a prospective test | Link GOV-p12-007. Test that explanations disclose the limitation when queried only about the lag. |
+| Measurement bias affecting ATS implementers | PDF layout loss → damaged nested signs and bounds → prose outranks equation → wrong vote count or sign | Use reviewed direction and paired horizon notes. Test explicit and ambiguous queries and missing evidence. |
+| Representation risk affecting learners outside these markets | Two English-language settings and more surviving ATS passages → narrower evidence pool → unsupported markets matched to familiar examples → unwarranted generalisation | Limit answers to the two editions. Compare per-method recall and unsupported-question handling on held-out cases. |
 
-- **Historical risk.** The main momentum analysis uses January 1985 to December 2009 data → chunking can separate results from those dates → retrieval may surface the result alone → a user could read it as evidence of current performance. Keep the sample dates with performance claims and test that Topic 8 answers report this period.
-- **Potential representation risk.** Selecting two papers limits the strategies in the corpus → a question about a third strategy may retrieve a loosely related passage → the assistant could give an unsupported answer. Check scope before generation and test that the system identifies unsupported requests.
-- **Measurement risk.** Extraction loses a fraction bar while the basic character check passes → damaged math enters the prepared corpus → retrieval can surface it as evidence → generated code could perform the wrong operation. Verify the equations against the PDFs and test generated code against a verified reference calculation.
+These are plausible risks. No user-facing fairness, retrieval or model performance was measured.
 
-These are risks identified from the data and pipeline. System-level behavior remains to be evaluated in Topic 8.
+## 5. Privacy, consent, rights/access and governance
 
-## 5. Privacy, Consent, Rights/Access, and Data Governance
+The [inventory](week3_data_inventory.md) and [source registry](../data/sources.json) identify Thorsten Lehnert (2025) and Renata Guobužaitė and Deimantė Teresienė (2021), journal editions, DOIs, fingerprints and CC BY 4.0 notices. Keep attribution, licence URL and change descriptions with the passages. Separate tables, third-party assets and underlying datasets have no independent clearance here.
 
-Both source PDFs match the SHA-256 fingerprints recorded in the Week 3 manifest. The volatility source is Moreira and Muir’s *Volatility Managed Portfolios*, NBER Working Paper 22208, revised in June 2016 and downloaded from NBER. The momentum source is the 2012 *Time Series Momentum* journal article, downloaded from Elsevier ScienceDirect. All 426 chunks lack saved PDF page numbers, so page-level traceability remains a gap. [NBER record](https://www.nber.org/papers/w22208) · [Journal article](https://doi.org/10.1016/j.jfineco.2011.11.003)
+No participant data was collected for this exercise. Consent for new participant collection is therefore inapplicable. The publications contain public professional contact details. Week 3 omitted three contact lines. The Week 4 scan found no matching markers in prepared text. Bibliographic names remain necessary for attribution. This limited scan cannot establish absence of all personal information.
 
-The NBER PDF carries a copyright notice. The momentum PDF is marked CC BY-NC-ND 3.0. The review found source PDFs and full-text exports on the public GitHub repository. Permission to publish the processed exports remains **To verify**. The project owner will check the terms for the intended use and review access to the copies already on GitHub. [NBER PDF](https://www.nber.org/system/files/working_papers/w22208/w22208.pdf#page=1) · [Creative Commons licence](https://creativecommons.org/licenses/by-nc-nd/3.0/)
+The student project owner controls local review. Keep the frozen inputs and decisions for reproducibility. Restrict superseded material to local storage. Before sharing, check the repository history, unrelated readings, identifiable information, publisher notices and permissions. On a correction, withdrawal or removal request, suspend affected records and derived copies, review retention obligations, update the registry and repeat both checks before reuse. External transfer remains unapproved.
 
-The extracted text contains author emails and office addresses. The project owner will exclude these contact details from the searchable corpus and retain author names for citations. Participant consent is recorded as **N/A** because the corpus came from research papers and the project involved no participant recruitment or direct collection of user records.
+## 6. Mitigation plan and residual risk
 
-The project owner is responsible for maintaining the source inventory. When a PDF is replaced, the owner will record the new edition and fingerprint, regenerate the affected chunks, and remove the superseded chunks from the searchable corpus. The procedure for archiving or deleting older files still needs to be documented.
-
-## 6. Mitigation Plan and Residual Risk
-
-| Issue | Evidence | Action | Owner / timing | Residual risk |
+| Issue | Evidence | Action | Owner and timing | Remaining risk |
 |---|---|---|---|---|
-| Missing page references | 426 of 426 chunks affected | Extract by page, store the source and page with each chunk, and spot-check the location in the PDF. | Project owner, before indexing | A page can be recorded incorrectly even when the field is populated. |
-| Damaged equations and split passages | PDF comparisons for both strategies and A5 cases | Verify critical equations and definitions against the rendered PDFs. Re-chunk around sentences and equations. Re-run validation and check both exports. | Project owner, before code generation | Other tables and equations may still contain extraction errors. |
-| Edition and sharing terms | Inventory discrepancy and unverified permissions | Correct the inventory and manifest. Verify the terms for the intended use and hold public sharing of full-text files pending verification. | Project owner, before public release | Terms may differ by source, edition, or use. |
-| Unnecessary author contact details | Emails and office addresses in extracted text | Exclude contact details from the searchable corpus and keep the information needed for citations. | Project owner, before indexing | Contact details in unusual formats may require manual review. |
-| Limited method and historical coverage | Two papers and bounded study periods | Keep the supported scope and study dates with the evidence. Test supported and unsupported requests. | Project owner, Topic 8 | Retrieval may still select an incomplete passage. |
+| Equation damage | GOV pp. 8–10 and ATS p. 5 | Use reviewed evidence groups. Block standalone code use. | Student at each rebuild | New mathematical claims need visual checks. |
+| Split context | 32 dependent records | Verify all required IDs and include companions in the evidence groups. | Student at export and later integration | A future retriever could ignore links. |
+| Extraction layout | 71 cases resolved | Withhold 35 and log the evidence for each recovery. | Student on source or parser change | A new edition can change reading order. |
+| Currency and transfer | Dated checks, incomplete GOV history | Retain the local editions and recheck notices and permissions. | Student before a new release or external use | New notices may appear. |
 
-## 7. Impact on Topic 2 Requirements / Evaluation Criteria
+## 7. Impact on Topic 2 requirements and evaluation
 
-| Requirement or criterion | Risk from the current data |
-|---|---|
-| **FR2 / NFR1 — Relevant retrieval, Recall@5 ≥80%** | Split passages may separate important context from the part retrieved for a question. |
-| **FR3 / RAI1 — Source references, citation-source match ≥95%** | Missing page references make it harder to verify that a cited passage supports the answer. |
-| **FR4 / NFR2 — Methodologically correct Python, test-case pass rate ≥80%** | Missing division signs and damaged time indices can change what the code calculates. |
-| **FR6 — Indicate insufficient evidence** | When a verified formula or supported source is unavailable, the system needs to flag the gap before generating an answer or code. |
+[Requirements](week2_requirements.md) and [evaluation criteria](week2_evaluation_criteria.md) set targets. Withheld or separated evidence threatens FR2/NFR1 recall at five (80%) and FR3/RAI1 citation match (95%). Wrong bounds or inverted ratios threaten FR4/NFR2 test correctness (80% overall, all critical checks required). FR6 requires correct handling of all predefined ambiguity cases. Verification here establishes neither those targets nor successful code execution. Keep pass/fail reporting and execution controls separate under FR5 and RAI2–4.
 
-The percentages above are Topic 2 evaluation targets. This lab measured the prepared data and identified risks to those targets.
+## 8. Quality gate decision
 
-## 8. Topic 4 Quality Gate Decision
+**GO** for the two local tasks in the opening decision. No further data repair is pending for these tasks. Each has a complete cited evidence group, all disputed records have decisions, and the reviewed exports agree. The student owns the decision for these input fingerprints. A failed check suspends the hand-off.
 
-**HOLD the current corpus for downstream indexing, formula-based code generation, and public release.** The corpus has confirmed formula defects, missing page references across all records, and unresolved sharing permissions. The saved exports can serve as the baseline for local review under the applicable access terms.
+Interpret the ATS equation explicitly. The paper's narrative gives different bounds, so an unspecified request needs clarification. Require a supplied, finite positive GOV target. Preserve page links, change notices and the full-sample warning. These controls are recorded in the data. Their enforcement by a future assistant remains untested.
 
-Reassess the decision after the project owner verifies the intended use, records page references for the chunks proposed for release, checks both strategies’ equations and settings against the PDFs, and reruns validation on matching JSONL and PKL exports.
+**HOLD** for withheld records, complete portfolio replication, automatic code generation, external transfer, public release and live trading. No retrieval or model evaluation ran in Topic 4.

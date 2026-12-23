@@ -58,10 +58,12 @@ This is a practical engineering gap, not a claim of scientific novelty.
 
 Selected publicly accessible quantitative finance research papers and their described mathematical methods, assumptions, and implementation procedures.
 
-Initial candidate papers:
+Selected papers under CC BY 4.0
 
-- Moreira and Muir — *Volatility Managed Portfolios*.
-- Moskowitz, Ooi and Pedersen — *Time Series Momentum*.
+- Thorsten Lehnert (2025). [Political Uncertainty-Managed Portfolios](https://doi.org/10.3390/risks13030055). *Risks 13(3), 55*.
+- Renata Guobužaitė and Deimantė Teresienė (2021). [Can Economic Factors Improve Momentum Trading Strategies? The Case of Managed Futures during the COVID-19 Pandemic](https://doi.org/10.3390/economies9020086). *Economies 9(2), 86*.
+
+The prototype supports two calculations. GOV divides lagged government uncertainty by a supplied target. ATS takes the sign of the mean of 251 return signs under Equation (1). It must state the chosen horizon convention and identify missing evidence. Full backtests, estimation of proprietary inputs and personal investment decisions are outside scope.
 
 ### Operating Context
 

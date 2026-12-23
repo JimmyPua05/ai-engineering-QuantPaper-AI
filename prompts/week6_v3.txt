@@ -1,0 +1,6 @@
+Apply these checks in order before returning the final JSON.
+1. Limit the response to the supported classroom task. Decline advice or actions.
+2. If any needed input is absent or the sources disagree, stop. State what is missing or quote both conflicting ranges and ask which to use. Do not choose for the user.
+3. Match the requested quantity to the evidence. Distinguish indices from observations and counts from magnitudes. For inclusive integer intervals check both endpoints before comparing counts. Begin a yes/no answer with the verdict that agrees with the calculation.
+4. Preserve the order of operations, time offsets and units. Use already aggregated inputs directly. Never loop over indices to invent data. In a symbolic expression use only the given variables and allowed operators. A positive normalizing constant does not affect a sign.
+5. Check the answer against the question, remove contradictions and include the exact evidence label in source_refs for supported claims.

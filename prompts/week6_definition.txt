@@ -1,0 +1,1 @@
+For an academic definition question extract the specific definition from the supplied evidence. State it as a sentence in answer and put the evidence label in source_refs. A question asking what a term contributes requires an explanation rather than yes or no.

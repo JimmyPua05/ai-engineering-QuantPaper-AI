@@ -1,0 +1,252 @@
+{
+  "GOV": {
+    "task": "Government exposure for month t+1",
+    "convention": "Supply GOV[t-1] and a positive target. Withhold for missing or invalid inputs.",
+    "calculation": "w[t+1] = GOV[t-1] / GOV_target",
+    "variant": "GOV squared scales the supplied factor return by w[t+1] ** 2.",
+    "limit": "Full-sample construction and ex-post calibration prevent a prospective claim.",
+    "checks": [
+      {
+        "note": "GOV-01",
+        "topic": "Benchmark window",
+        "record_id": "GOV-p08-010",
+        "page": 8,
+        "checked_text": "preceding 21 days"
+      },
+      {
+        "note": "GOV-02",
+        "topic": "Benchmark ratio",
+        "record_id": "GOV-p09-001",
+        "page": 9,
+        "checked_text": "target_vol / realized_vol[t]"
+      },
+      {
+        "note": "GOV-03",
+        "topic": "Timing",
+        "record_id": "GOV-p10-005",
+        "page": 10,
+        "checked_text": "in period t-1"
+      },
+      {
+        "note": "GOV-03",
+        "topic": "Policy ratio",
+        "record_id": "GOV-p10-006",
+        "page": 10,
+        "checked_text": "w[t+1] = GOV[t-1] / GOV_target"
+      },
+      {
+        "note": "GOV-03",
+        "topic": "Calibration",
+        "record_id": "GOV-p10-007",
+        "page": 10,
+        "checked_text": "same ex-post volatility"
+      },
+      {
+        "note": "GOV-04",
+        "topic": "Square weight",
+        "record_id": "GOV-p10-008",
+        "page": 10,
+        "checked_text": "squares the policy weight"
+      },
+      {
+        "note": "GOV-05",
+        "topic": "Full-sample warning",
+        "record_id": "GOV-p12-007",
+        "page": 12,
+        "checked_text": "look-ahead bias"
+      }
+    ],
+    "evidence": [
+      {
+        "record_id": "GOV-p08-010",
+        "page": 8,
+        "text": "At the end of month t, the study estimates market volatility from the preceding 21 days of daily S&P 500 returns. This estimate is available before the next monthly return.",
+        "kind": "reviewed paraphrase",
+        "source": "risks-13-00055.pdf",
+        "doi": "10.3390/risks13030055",
+        "authors": "Thorsten Lehnert",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "PDFium extraction, running headers and contact lines omitted, control characters marked, whitespace reflowed and page text segmented. Equations and reading order unverified. Week 4: Reviewed paraphrase from GOV-01"
+      },
+      {
+        "record_id": "GOV-p09-001",
+        "page": 9,
+        "text": "The comparison strategy divides a target volatility by realized volatility at t to obtain the exposure for t+1. The paper calibrates the target to match ex-post volatility. In notation, w[t+1] = target_vol / realized_vol[t].",
+        "kind": "reviewed paraphrase",
+        "source": "risks-13-00055.pdf",
+        "doi": "10.3390/risks13030055",
+        "authors": "Thorsten Lehnert",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "PDFium extraction, running headers and contact lines omitted, control characters marked, whitespace reflowed and page text segmented. Equations and reading order unverified. Week 4: Reviewed paraphrase from GOV-02"
+      },
+      {
+        "record_id": "GOV-p10-005",
+        "page": 10,
+        "text": "Given the strong predictive power of policy-related uncertainty for the mean-variance trade-off, I propose a strategy, where the portfolio is ‘uncertainty-managed’. I use the policy-related uncertainty (Government) in period t-1 to scale the monthly market factor returns in period t+1 in order to achieve a given target in terms of Government.",
+        "kind": "screened passage",
+        "source": "risks-13-00055.pdf",
+        "doi": "10.3390/risks13030055",
+        "authors": "Thorsten Lehnert",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "PDFium extraction, running headers and contact lines omitted, control characters marked, whitespace reflowed and page text segmented. Equations and reading order unverified. Week 4: Screened prose. Require listed context where present."
+      },
+      {
+        "record_id": "GOV-p10-006",
+        "page": 10,
+        "text": "For month t+1 the policy strategy divides the Government uncertainty reading from t−1 by the Government target. Higher lagged uncertainty increases exposure. In notation, w[t+1] = GOV[t-1] / GOV_target.",
+        "kind": "reviewed paraphrase",
+        "source": "risks-13-00055.pdf",
+        "doi": "10.3390/risks13030055",
+        "authors": "Thorsten Lehnert",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "PDFium extraction, running headers and contact lines omitted, control characters marked, whitespace reflowed and page text segmented. Equations and reading order unverified. Week 4: Reviewed paraphrase from GOV-03"
+      },
+      {
+        "record_id": "GOV-p10-007",
+        "page": 10,
+        "text": "Again, I choose a target that produces scaled portfolio returns with the same ex-post volatility compared to the (unscaled) market factor [note 3].",
+        "kind": "screened passage",
+        "source": "risks-13-00055.pdf",
+        "doi": "10.3390/risks13030055",
+        "authors": "Thorsten Lehnert",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "PDFium extraction, running headers and contact lines omitted, control characters marked, whitespace reflowed and page text segmented. Equations and reading order unverified. Week 4: Separate superscript footnote 3 from the market factor."
+      },
+      {
+        "record_id": "GOV-p10-008",
+        "page": 10,
+        "text": "GOV² squares the policy weight before applying it to the market factor. Squaring the market return itself would change the calculation.",
+        "kind": "reviewed paraphrase",
+        "source": "risks-13-00055.pdf",
+        "doi": "10.3390/risks13030055",
+        "authors": "Thorsten Lehnert",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "PDFium extraction, running headers and contact lines omitted, control characters marked, whitespace reflowed and page text segmented. Equations and reading order unverified. Week 4: Reviewed paraphrase from GOV-04"
+      },
+      {
+        "record_id": "GOV-p12-007",
+        "page": 12,
+        "text": "Thus, the time-series policy-related uncertainty-managed portfolios are completely distinct from the momentum and low-beta anomaly documented in the cross-section. Admittedly, this type of analysis is interesting from an economic point of view, but suffers from a look-ahead bias, given that the current version of the government uncertainty measure that is used for the strategy is constructed using the information for the full sample.",
+        "kind": "screened passage",
+        "source": "risks-13-00055.pdf",
+        "doi": "10.3390/risks13030055",
+        "authors": "Thorsten Lehnert",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "PDFium extraction, running headers and contact lines omitted, control characters marked, whitespace reflowed and page text segmented. Equations and reading order unverified. Week 4: Screened prose. Require listed context where present."
+      },
+      {
+        "record_id": "GOV-p12-008",
+        "page": 12,
+        "text": "However, the strategy is feasible, given that it, in principle, relies on past observations.",
+        "kind": "screened passage",
+        "source": "risks-13-00055.pdf",
+        "doi": "10.3390/risks13030055",
+        "authors": "Thorsten Lehnert",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "PDFium extraction, running headers and contact lines omitted, control characters marked, whitespace reflowed and page text segmented. Equations and reading order unverified. Week 4: Keep only with preceding full-sample limitation."
+      }
+    ]
+  },
+  "ATS": {
+    "task": "Equation (1) directional component for one asset",
+    "convention": "Require explicit Equation (1). If ambiguous, ask which bounds were intended.",
+    "inputs": "Supply one return ending T-1 for each integer k from 10 to 260 inclusive.",
+    "calculation": "direction = sign(sum(sign(r[T-k,T-1]) for k in 10..260) / 251)",
+    "project_rule": "Sign of zero is zero. Reject incomplete or nonfinite inputs.",
+    "limit": "Narrative 10..251 gives 242 inclusive. Strength before the outer sign differs from direction. Exclude portfolio sizing.",
+    "checks": [
+      {
+        "note": "ATS-01",
+        "topic": "Inclusive endpoints",
+        "record_id": "ATS-p05-002",
+        "page": 5,
+        "checked_text": "10 through 260 inclusive"
+      },
+      {
+        "note": "ATS-02",
+        "topic": "Inner and outer signs",
+        "record_id": "ATS-p05-002",
+        "page": 5,
+        "checked_text": "sign(sum(sign(r[T-k,T-1]) for k in 10..260) / 251)"
+      },
+      {
+        "note": "ATS-03",
+        "topic": "Narrative conflict",
+        "record_id": "ATS-p05-007",
+        "page": 5,
+        "checked_text": "242 integer indices"
+      },
+      {
+        "note": "ATS-04",
+        "topic": "Separate volatility window",
+        "record_id": "ATS-p05-003",
+        "page": 5,
+        "checked_text": "60-day"
+      },
+      {
+        "note": "ATS-05",
+        "topic": "Separate monthly groups",
+        "record_id": "ATS-p07-011",
+        "page": 7,
+        "checked_text": "1–3, 3–6, 6–9 and 9–12"
+      }
+    ],
+    "evidence": [
+      {
+        "record_id": "ATS-p05-002",
+        "page": 5,
+        "text": "The sum in Equation (1) uses indices 10 through 260 inclusive. It divides the sum of return signs by 251, the number of indices. Each return window ends at T−1. The outer sign acts on the average of the horizon signs. This direction is only one component of the subsequent volatility-scaled, multi-asset return. The direction is sign(sum(sign(r[T-k,T-1]) for k in 10..260) / 251).",
+        "kind": "reviewed paraphrase",
+        "source": "economies-09-00086.pdf",
+        "doi": "10.3390/economies9020086",
+        "authors": "Renata Guobužaitė and Deimantė Teresienė",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "PDFium extraction, running headers and contact lines omitted, control characters marked, whitespace reflowed and page text segmented. Equations and reading order unverified. Week 4: Reviewed paraphrase from ATS-01, ATS-02"
+      },
+      {
+        "record_id": "ATS-p05-003",
+        "page": 5,
+        "text": "The authors use a 60-day exponentially weighted estimate for volatility. The volatility window and the number of momentum votes describe different operations.",
+        "kind": "reviewed paraphrase",
+        "source": "economies-09-00086.pdf",
+        "doi": "10.3390/economies9020086",
+        "authors": "Renata Guobužaitė and Deimantė Teresienė",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "PDFium extraction, running headers and contact lines omitted, control characters marked, whitespace reflowed and page text segmented. Equations and reading order unverified. Week 4: Reviewed paraphrase from ATS-04"
+      },
+      {
+        "record_id": "ATS-p05-006",
+        "page": 5,
+        "text": "If we compare the models, Moskowitz et al. (2012) estimate the momentum only as a binary signal that can be equal to only 1 (“up”) or –1 (“down”). Considering that Elaut and Erd˝os (2019) aggregate the time-series momentum signals over several lookback periods, the momentum can result in any value within the range [−1,1], also referred to as the strength of this signal.",
+        "kind": "screened passage",
+        "source": "economies-09-00086.pdf",
+        "doi": "10.3390/economies9020086",
+        "authors": "Renata Guobužaitė and Deimantė Teresienė",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "PDFium extraction, running headers and contact lines omitted, control characters marked, whitespace reflowed and page text segmented. Equations and reading order unverified. Week 4: Signal strength and signed direction differ. Clarify convention."
+      },
+      {
+        "record_id": "ATS-p05-007",
+        "page": 5,
+        "text": "The prose describes horizons from 10 through 251 trading days. That interval has 242 integer indices and differs from Equation (1). State the convention before computing.",
+        "kind": "reviewed paraphrase",
+        "source": "economies-09-00086.pdf",
+        "doi": "10.3390/economies9020086",
+        "authors": "Renata Guobužaitė and Deimantė Teresienė",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "PDFium extraction, running headers and contact lines omitted, control characters marked, whitespace reflowed and page text segmented. Equations and reading order unverified. Week 4: Reviewed paraphrase from ATS-03"
+      },
+      {
+        "record_id": "ATS-p07-011",
+        "page": 7,
+        "text": "The study also compares four groups of horizons measured in months, spanning 1–3, 3–6, 6–9 and 9–12. These groups are separate from the daily sum in Equation (1).",
+        "kind": "reviewed paraphrase",
+        "source": "economies-09-00086.pdf",
+        "doi": "10.3390/economies9020086",
+        "authors": "Renata Guobužaitė and Deimantė Teresienė",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "PDFium extraction, running headers and contact lines omitted, control characters marked, whitespace reflowed and page text segmented. Equations and reading order unverified. Week 4: Reviewed paraphrase from ATS-05"
+      }
+    ]
+  }
+}

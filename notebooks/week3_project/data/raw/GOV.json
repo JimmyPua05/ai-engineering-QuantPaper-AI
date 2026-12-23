@@ -1,0 +1,51 @@
+{
+  "source_id": "GOV",
+  "authors": "Thorsten Lehnert",
+  "year": 2025,
+  "title": "Political Uncertainty-Managed Portfolios",
+  "doi": "10.3390/risks13030055",
+  "journal": "Risks 13(3), 55",
+  "url": "https://doi.org/10.3390/risks13030055",
+  "notes": [
+    [
+      8,
+      "Section 3.2",
+      "At the end of month t, the study estimates market volatility from the preceding 21 days of daily S&P 500 returns. This estimate is available before the next monthly return.",
+      8,
+      "previous 21 days"
+    ],
+    [
+      9,
+      "Section 3.2, volatility comparison",
+      "The comparison strategy divides a target volatility by realized volatility at t to obtain the exposure for t+1. The paper calibrates the target to match ex-post volatility. In notation, w[t+1] = target_vol / realized_vol[t].",
+      9,
+      "volatility compared to"
+    ],
+    [
+      10,
+      "Section 3.2, policy weight",
+      "For month t+1 the policy strategy divides the Government uncertainty reading from t−1 by the Government target. Higher lagged uncertainty increases exposure. In notation, w[t+1] = GOV[t-1] / GOV_target.",
+      10,
+      "in period t-1"
+    ],
+    [
+      10,
+      "Section 3.2, Figure 3 discussion",
+      "GOV² squares the policy weight before applying it to the market factor. Squaring the market return itself would change the calculation.",
+      10,
+      "squared weights"
+    ],
+    [
+      12,
+      "Section 3.2, limitation",
+      "The uncertainty series incorporates information from the full sample. Lagged inputs alone do not remove the resulting look-ahead risk in this historical analysis.",
+      12,
+      "look-ahead bias"
+    ]
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Selected method summaries in our own words. Page numbers follow the printed journal article.",
+  "pdf": "risks-13-00055.pdf",
+  "pdf_sha256": "eeba15849738e4abd2c99ea007edb337012b61f371f2a78404a1101707c0cc5e",
+  "edition": "Original journal PDF with matching local and printed pagination."
+}

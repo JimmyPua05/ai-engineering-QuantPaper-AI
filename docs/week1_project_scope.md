@@ -75,13 +75,11 @@ URL: https://arxiv.org/abs/2506.02314
 **Source 2:** QuantCode-Eval paper and benchmark description — useful as evidence and related work.  
 URL: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6801618
 
-**Source 3:** Moreira and Muir, “Volatility Managed Portfolios,” NBER Working Paper 22208 — a candidate research paper for the assistant's document corpus.  
-URL: https://www.nber.org/papers/w22208
+**Source 3 (GOV)** Thorsten Lehnert (2025). [Political Uncertainty-Managed Portfolios](https://doi.org/10.3390/risks13030055). *Risks 13(3), 55*.
 
-**Source 4:** Moskowitz, Ooi, and Pedersen, “Time Series Momentum” — a candidate research paper for the assistant's document corpus.  
-URL: https://doi.org/10.1016/j.jfineco.2011.11.003
+**Source 4 (ATS)** Renata Guobužaitė and Deimantė Teresienė (2021). [Can Economic Factors Improve Momentum Trading Strategies? The Case of Managed Futures during the COVID-19 Pandemic](https://doi.org/10.3390/economies9020086). *Economies 9(2), 86*.
 
-
+The prototype supports two calculations. GOV divides lagged government uncertainty by a supplied target. ATS takes the sign of the mean of 251 return signs under Equation (1). It must state the chosen horizon convention and identify missing evidence. Full backtests, estimation of proprietary inputs and personal investment decisions are outside scope.
 
 ## Similar to EduAdvisor
 Both systems use document retrieval to answer user questions with evidence from source documents. Both require document processing, retrieval, grounded response generation, and evaluation of answer quality.

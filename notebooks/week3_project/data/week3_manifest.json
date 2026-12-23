@@ -1,28 +1,51 @@
 {
-  "pipeline_version": "week3-v1",
-  "generated_at_utc": "2026-11-28T08:33:33.464476+00:00",
+  "pipeline_version": "ccby-v4",
   "records": [
     {
-      "source_id": "S01",
-      "source_filename": "engineer Volatility Managed Portfolios.pdf",
-      "source_sha256": "be1ea92102e1394e9ddec9545489902f45e5a07b42bd4c42faf8ee372e99fa7a",
-      "prepared_output": "data/processed/engineer Volatility Managed Portfolios_prepared_text.jsonl",
-      "prepared_sha256": "518893812721076ecc432bece4c0b9be89294afd44b2d99ee5c113b77c1b9cb7",
-      "processing_note": "fixed-char-500",
-      "source_version": "NBER Working Paper 22208, revised June 2016",
-      "access_rights": "Not verified",
-      "status": "Prepared; quality review pending"
+      "source_id": "GOV",
+      "authors": "Thorsten Lehnert",
+      "year": 2025,
+      "title": "Political Uncertainty-Managed Portfolios",
+      "doi": "10.3390/risks13030055",
+      "journal": "Risks 13(3), 55",
+      "url": "https://doi.org/10.3390/risks13030055",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Selected method summaries in our own words. Page numbers follow the printed journal article.",
+      "pdf": "risks-13-00055.pdf",
+      "pdf_sha256": "eeba15849738e4abd2c99ea007edb337012b61f371f2a78404a1101707c0cc5e",
+      "edition": "Original journal PDF with matching local and printed pagination.",
+      "pdf_pages": 16,
+      "source": "GOV.json",
+      "source_sha256": "a7e3110411f4d82233f7fa95a1d0ddc02f9f56ae5f043756822c66a8f077f258",
+      "records": 5,
+      "prepared_output": "processed/GOV.jsonl",
+      "prepared_sha256": "90a6456d366897fca02004f9dae45c2c5ea6b361a27822eea9da10aa1873967a"
     },
     {
-      "source_id": "S02",
-      "source_filename": "engineer Time series momentum.pdf",
-      "source_sha256": "a83ede95ff2c86116bf58d919676aed5d6b33c4014137cd6b05aff6467ffaf07",
-      "prepared_output": "data/processed/engineer Time series momentum_prepared_text.jsonl",
-      "prepared_sha256": "8f3b396035e154d40beb7dead8e93c80f91f14fc3113200f8315eaeb35c1c9dc",
-      "processing_note": "fixed-char-500",
-      "source_version": "Journal of Financial Economics, 2012",
-      "access_rights": "Not verified",
-      "status": "Prepared; quality review pending"
+      "source_id": "ATS",
+      "authors": "Renata Guobužaitė and Deimantė Teresienė",
+      "year": 2021,
+      "title": "Can Economic Factors Improve Momentum Trading Strategies? The Case of Managed Futures during the COVID-19 Pandemic",
+      "doi": "10.3390/economies9020086",
+      "journal": "Economies 9(2), 86",
+      "url": "https://doi.org/10.3390/economies9020086",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Selected method summaries in our own words. Page numbers follow the printed journal article.",
+      "pdf": "economies-09-00086.pdf",
+      "pdf_sha256": "2c5ee9b66febd7b4fb5e40da39234f45f4805caeb76a4b50ff4d47969676c394",
+      "edition": "Original journal PDF with matching local and printed pagination.",
+      "pdf_pages": 16,
+      "source": "ATS.json",
+      "source_sha256": "6ca7f1e603afb1f1412ce578c2770cb5dd19b3705f0b80fea33d006cbfd65d61",
+      "records": 5,
+      "prepared_output": "processed/ATS.jsonl",
+      "prepared_sha256": "a83a09ea81d78116d5c6a3949048405b2434f122fc60e4add1db951fc488324e"
     }
-  ]
+  ],
+  "exports": {
+    "chunks.pkl": "cb54f0c1b3e044243bb83c9e50edc296168230e85f4a3917c227068b5f1416eb",
+    "chunks_clean.pkl": "cb54f0c1b3e044243bb83c9e50edc296168230e85f4a3917c227068b5f1416eb",
+    "prepared_chunks.jsonl": "2ec4a1c2d6f5c9de009b92012ac4d8fd628d5d2867a6c3045b3888da878df193",
+    "prepared_chunks_clean.jsonl": "2ec4a1c2d6f5c9de009b92012ac4d8fd628d5d2867a6c3045b3888da878df193"
+  }
 }

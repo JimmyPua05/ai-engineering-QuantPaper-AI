@@ -61,3 +61,6 @@ The design intentionally avoids committing to specific models, vector databases,
 - Code validation is separated from code generation.
 - Scope and safety controls are included.
 - The architecture remains conceptual and can be simplified or refined as implementation progresses.
+## Source admission and conflicting evidence
+
+The preparation script verifies each PDF against its recorded hash and checks the local page anchors. Only the reviewed summaries enter the proposed index. Keep the DOI, version, local page and journal page with each result. FR2 retrieves both ATS-01 and ATS-03 for lookback questions. FR3 explains their disagreement. FR6 asks for clarification if the caller does not specify which convention to use. For GOV calculations, distinguish the benchmark in GOV-02 from the policy exposure in GOV-03. A test runner checks the implementation separately and never treats a matching citation as proof that the code is correct.

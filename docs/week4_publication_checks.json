@@ -1,0 +1,32 @@
+{
+  "checked_utc": "2026-12-22",
+  "method": "Dated snapshot. Crossref works metadata and reverse updates filter, OpenAlex work record and MDPI publisher evidence. No service is queried by the notebook.",
+  "sources": {
+    "GOV": {
+      "doi": "10.3390/risks13030055",
+      "pdf_sha256": "eeba15849738e4abd2c99ea007edb337012b61f371f2a78404a1101707c0cc5e",
+      "published": "2025-03-18",
+      "publisher": "https://www.mdpi.com/2227-9091/13/3/55",
+      "publisher_evidence": "Indexed MDPI article and typeset PDF match title, author, DOI and publication date. No correction or retraction notice located in the searches. Direct notes endpoint returned HTTP 403. Full revision history not verified.",
+      "versions": "https://www.mdpi.com/2227-9091/13/3/55/notes",
+      "crossref": "https://api.crossref.org/works/10.3390/risks13030055",
+      "updates": "https://api.crossref.org/works?filter=updates%3A10.3390%2Frisks13030055&rows=2",
+      "update_count": 0,
+      "openalex": "https://api.openalex.org/works/https://doi.org/10.3390/risks13030055",
+      "is_retracted": false
+    },
+    "ATS": {
+      "doi": "10.3390/economies9020086",
+      "pdf_sha256": "2c5ee9b66febd7b4fb5e40da39234f45f4805caeb76a4b50ff4d47969676c394",
+      "published": "2021-05-28",
+      "publisher": "https://www.mdpi.com/2227-7099/9/2/86",
+      "publisher_evidence": "MDPI article and indexed version notes show PDF version of record on 28 May 2021 and an HTML update on 26 July 2022. No replacement PDF, correction or retraction identified in the records examined.",
+      "versions": "https://www.mdpi.com/2227-7099/9/2/86/notes",
+      "crossref": "https://api.crossref.org/works/10.3390/economies9020086",
+      "updates": "https://api.crossref.org/works?filter=updates%3A10.3390%2Feconomies9020086&rows=2",
+      "update_count": 0,
+      "openalex": "https://api.openalex.org/works/https://doi.org/10.3390/economies9020086",
+      "is_retracted": false
+    }
+  }
+}

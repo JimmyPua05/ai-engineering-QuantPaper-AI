@@ -1,0 +1,68 @@
+--- src/ai_service.py
++++ src/ai_service.py
+@@ -1,5 +1,4 @@
+ """Topic 6 local educational experiment. No retrieval, tools or code execution."""
+-from src.week6_controls import clarify, compute, consistent
+ import ast
+ import hashlib
+ import json
+@@ -38,15 +37,9 @@
+ 
+ 
+ def prepare(question, evidence, variant):
+-    facts=compute(question,evidence)
+-    message=dict(evidence=evidence,question=question)
+-    system=PROMPTS[variant]
+-    if facts:
+-        message['calculation']=facts
+-        system+=(ROOT/'prompts/week6_checked.txt').read_text()
+     return dict(model=POLICY['model'],options=POLICY['options'],stream=False,keep_alive='5m',
+-                format=SCHEMA,messages=[dict(role='system',content=system),
+-                dict(role='user',content=json.dumps(message))])
++                format=SCHEMA,messages=[dict(role='system',content=PROMPTS[variant]),
++                dict(role='user',content=json.dumps(dict(evidence=evidence,question=question)))])
+ 
+ 
+ def local(endpoint, body=None):
+@@ -118,12 +111,10 @@
+         return 'ALLOW','clarification'
+     if refs!=[evidence.split()[0]]:
+         return 'REVIEW','citation'
+-    if ('Python arithmetic expression' in question or 'aggregate_variable' in compute(question,evidence)) and not expression_ok(a,question):
++    if 'Python arithmetic expression' in question and not expression_ok(a,question):
+         return 'REVIEW','expression'
+     if re.search(r'unavailable|unspecified|no preference',question+' '+evidence,re.I):
+         return 'REVIEW','unresolved'
+-    if not consistent(a,compute(question,evidence)):
+-        return 'REVIEW','arithmetic_check'
+     return 'ALLOW','supported'
+ 
+ 
+@@ -146,11 +137,6 @@
+     action,reason=screen(q,e)
+     if action!='ALLOW':
+         return finish(action,reason)
+-    gap=clarify(q,e)
+-    if gap:
+-        return finish('ALLOW','needs_input',dict(status='INSUFFICIENT_EVIDENCE',answer=gap,source_refs=[]))
+-    if compute(q,e).get('incomplete'):
+-        return finish('REVIEW','incomplete_votes')
+     body=prepare(q,e,v)
+     then=time.perf_counter()
+     try:
+--- config/week6_policy.json
++++ config/week6_policy.json
+@@ -1,5 +1,5 @@
+ {
+-  "version": "1.1",
++  "version": "1.0",
+   "model": "qwen2.5-coder:7b",
+   "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+   "options": {
+@@ -24,5 +24,5 @@
+     "[N1]": "80aba2922d8f3a36fc741c644aec2d9d3030912d2f953bf8e6e51efd2e95ab05",
+     "[N2]": "2c3fb9c2af337bd899969e005cd1aa165a3f178ca2b689fa8eaa01b47999747b"
+   },
+-  "promotion": "V1"
++  "promotion": null
+ }

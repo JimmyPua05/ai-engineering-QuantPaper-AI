@@ -1,0 +1,12 @@
+/local_archive/
+__pycache__/
+*.pyc
+/.venv
+
+# Local evaluation inputs and raw captures
+/evaluation/phase4b/challenge.json
+/evaluation/phase4b/freeze.json
+/evaluation/week5_extension_runs.json
+/evaluation/week5_private_eval.json
+/evaluation/week5_runs.json
+/evaluation/week6_transfer.json

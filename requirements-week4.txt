@@ -1,0 +1,5 @@
+-r requirements-data.txt
+pandas==2.3.3
+pandera[pandas]==0.29.0
+matplotlib==3.11.2
+pypdf==7.1.0

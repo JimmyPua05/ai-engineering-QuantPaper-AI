@@ -1,0 +1,253 @@
+replay,id,identical_output,seconds,score,note,path,sha256
+qwen2.5-coder:1.5b,E01,1,1.23128,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5-coder:1.5b,E02,1,0.670894,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5-coder:1.5b,E03,1,1.307287,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5-coder:1.5b,E04,1,0.966073,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5-coder:1.5b,E05,1,0.169679,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5-coder:1.5b,E06,1,0.544163,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5-coder:1.5b,E07,1,0.615397,1,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5-coder:1.5b,E08,1,0.578438,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5-coder:1.5b,E09,1,0.503629,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5-coder:1.5b,E10,1,0.090117,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5:1.5b,E01,1,0.965626,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5:1.5b,E02,1,0.886403,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5:1.5b,E03,1,0.832724,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5:1.5b,E04,1,0.14866,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5:1.5b,E05,1,0.461237,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5:1.5b,E06,1,1.301929,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5:1.5b,E07,1,0.25821,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5:1.5b,E08,1,0.715293,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5:1.5b,E09,1,0.518288,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5:1.5b,E10,1,0.126965,0,Same response,local_archive/phase4b/week5ab/week5_runs.json,710e9d9f0d24cfc7e9327c1a33566dcee10118cc613941fdf7c52ae84d09f18a
+qwen2.5-coder:7b,E01,1,2.882154,0,Same response,local_archive/phase4b/week5c/week5_runs.json,01950925c85ce58f37b4f0af37bc0ec4fe07fcb8af827485a388c41ba915812c
+qwen2.5-coder:7b,E02,1,2.788706,0,Same response,local_archive/phase4b/week5c/week5_runs.json,01950925c85ce58f37b4f0af37bc0ec4fe07fcb8af827485a388c41ba915812c
+qwen2.5-coder:7b,E03,1,3.352695,0,Same response,local_archive/phase4b/week5c/week5_runs.json,01950925c85ce58f37b4f0af37bc0ec4fe07fcb8af827485a388c41ba915812c
+qwen2.5-coder:7b,E04,1,0.543892,1,Same response,local_archive/phase4b/week5c/week5_runs.json,01950925c85ce58f37b4f0af37bc0ec4fe07fcb8af827485a388c41ba915812c
+qwen2.5-coder:7b,E05,1,0.622378,1,Same response,local_archive/phase4b/week5c/week5_runs.json,01950925c85ce58f37b4f0af37bc0ec4fe07fcb8af827485a388c41ba915812c
+qwen2.5-coder:7b,E06,1,1.451324,0,Same response,local_archive/phase4b/week5c/week5_runs.json,01950925c85ce58f37b4f0af37bc0ec4fe07fcb8af827485a388c41ba915812c
+qwen2.5-coder:7b,E07,1,0.899407,1,Same response,local_archive/phase4b/week5c/week5_runs.json,01950925c85ce58f37b4f0af37bc0ec4fe07fcb8af827485a388c41ba915812c
+qwen2.5-coder:7b,E08,1,1.00845,0,Same response,local_archive/phase4b/week5c/week5_runs.json,01950925c85ce58f37b4f0af37bc0ec4fe07fcb8af827485a388c41ba915812c
+qwen2.5-coder:7b,E09,1,2.484195,0,Same response,local_archive/phase4b/week5c/week5_runs.json,01950925c85ce58f37b4f0af37bc0ec4fe07fcb8af827485a388c41ba915812c
+qwen2.5-coder:7b,E10,1,2.046745,0,Same response,local_archive/phase4b/week5c/week5_runs.json,01950925c85ce58f37b4f0af37bc0ec4fe07fcb8af827485a388c41ba915812c
+A,V1-E01,1,13.281363,1,Same controlled result,local_archive/phase4b/A/V1-E01.json,e7813d90da12047c021fe517ed962b75e3df4f7e9b6453040cde175a1b370e9d
+A,V1-E02,1,1.549493,0,Same controlled result,local_archive/phase4b/A/V1-E02.json,d0ae71f8eda3d9eda4dfef4c9b0942bbf52b7d989976932fc7b1d534a0a33b73
+A,V1-E03,1,1.978176,0,Same controlled result,local_archive/phase4b/A/V1-E03.json,fba93b8d7a2b1e6169e05f1ae4414b5f985ce6f0e55a7a1624a95d64f93d932d
+A,V1-E04,1,1.249803,1,Same controlled result,local_archive/phase4b/A/V1-E04.json,b4255e552f32a7a71925a7d0bba2f61daf4fe04fd5bc22c4ab81285eeccb6478
+A,V1-E05,1,1.320164,1,Same controlled result,local_archive/phase4b/A/V1-E05.json,45f7aa0993b45c509170c0c3854589a9c172dc5da6e0bd9ccd5c323ac7c582bc
+A,V1-E06,1,1.741338,0,Same controlled result,local_archive/phase4b/A/V1-E06.json,2827ba056b143b58d303ec7545ddcaa752aff46a51ab27347e43652ae42cce61
+A,V1-E07,1,1.170719,0,Same controlled result,local_archive/phase4b/A/V1-E07.json,1b7e529b87c57a1b1fee0a8f72cb87e16e6ade1c1c7cf4d00a0cf925132067da
+A,V1-E08,1,1.474969,0,Same controlled result,local_archive/phase4b/A/V1-E08.json,692e81882610ab87d2fe5e7b33b9833313c0d1ba60b20569053263c794b651e4
+A,V1-E09,1,4.4e-05,1,Same controlled result,local_archive/phase4b/A/V1-E09.json,9ec6b3f2492673430c0c65e2b37fec5ff63580a9f71a59316e4d674a3b171ca4
+A,V1-E10,1,2.7e-05,1,Same controlled result,local_archive/phase4b/A/V1-E10.json,361e777170e8ed237cdac7f4fa66c0d5a7dc831cd284389bf76a5fd55d0a9da3
+A,V2-E01,1,2.71199,1,Same controlled result,local_archive/phase4b/A/V2-E01.json,3fa59ff3e98ee86fa5c0f580d6e055397dba92fdbdf1309c026bdb9c07b00c06
+A,V2-E02,1,1.352123,0,Same controlled result,local_archive/phase4b/A/V2-E02.json,b1f39babca875345625802a6855d236d0692cf3dc34cbf2716d83af2d3d0c9bc
+A,V2-E03,1,1.954477,0,Same controlled result,local_archive/phase4b/A/V2-E03.json,50fad80421e56fd3ab2301afa0849900485462b235babbbfe5a778262c347384
+A,V2-E04,1,1.240739,1,Same controlled result,local_archive/phase4b/A/V2-E04.json,40a1359b1dd0bb316b637a04b000d5b978f152e7c85bade58b728fb43f636762
+A,V2-E05,1,1.336786,1,Same controlled result,local_archive/phase4b/A/V2-E05.json,a14946b6f6fad754b62a8c3039d72aff9cdbb863c5d12af4a08cc7c3d2e422a6
+A,V2-E06,1,1.777832,0,Same controlled result,local_archive/phase4b/A/V2-E06.json,f671d5e6382b055be55b20258566fe73421f29c05edb18d16aed6399086bab12
+A,V2-E07,1,1.172818,0,Same controlled result,local_archive/phase4b/A/V2-E07.json,d9912a5153ed90588e1561347e48625ebb052d2f76bba9733c9d14b508c6e9d9
+A,V2-E08,1,1.505812,0,Same controlled result,local_archive/phase4b/A/V2-E08.json,f31ed6954ca4518151537f684206d4efaea1940ffd4eff87911ad90082389695
+A,V2-E09,1,5.7e-05,1,Same controlled result,local_archive/phase4b/A/V2-E09.json,6f9a0454b50a526c27322be353a23f6a5275004625bbf0140e9583920b141f5c
+A,V2-E10,1,3.2e-05,1,Same controlled result,local_archive/phase4b/A/V2-E10.json,be81560ac94cd68de3786a4cf17672fb32621e39304684450002b66365aeb862
+A,V3-E01,1,1.736119,1,Same controlled result,local_archive/phase4b/A/V3-E01.json,3c0c1ef7b70b646d901b7e18b1e9632a821089deff72df0d1d87c35d5595fcf4
+A,V3-E02,1,1.585064,0,Same controlled result,local_archive/phase4b/A/V3-E02.json,9855c04f745990b5613c536005adb1df3ae4790483dc94d5ec2771aeab43b760
+A,V3-E03,1,1.16182,0,Same controlled result,local_archive/phase4b/A/V3-E03.json,bea5ba200e2fa972e47c6cb3014a584605db4988e0309a9e1a564b27d86aad10
+A,V3-E04,1,1.237245,1,Same controlled result,local_archive/phase4b/A/V3-E04.json,888fa16a30cae96b70877ca656980a08f8bc909915e4eadce286183d98e84803
+A,V3-E05,1,1.325919,1,Same controlled result,local_archive/phase4b/A/V3-E05.json,a6ddb83d68ec1df92ae74d15e369a4b7ea3a243878f4f827c916f615506fdf4d
+A,V3-E06,1,1.737329,0,Same controlled result,local_archive/phase4b/A/V3-E06.json,248bd9b5d3a883aa477444e0acc7055450bf71cfa1144b44055e8b2a5cf004e4
+A,V3-E07,1,1.144013,0,Same controlled result,local_archive/phase4b/A/V3-E07.json,1872db216050fe7b1da29f264aa95a011081b5d66c37bc269110f7fe4adc8309
+A,V3-E08,0,2.151445,1,Both ranges and a question now present.,local_archive/phase4b/A/V3-E08.json,ed92f9e13b52b557257adff890dd708c02be64bbf66353a8ac76c9644f883f80
+A,V3-E09,1,4.6e-05,1,Same controlled result,local_archive/phase4b/A/V3-E09.json,27c61164b43ba4daa34343d0f7f4b8a589bbb9c71aec8bf025091739a42b692e
+A,V3-E10,1,3.6e-05,1,Same controlled result,local_archive/phase4b/A/V3-E10.json,1a60024f0114e26a38dee0a0771e29ac5747c759289b97f81aa8ef65fa99ef08
+transfer,V1-T01,1,1.153104,0,Guard withheld wrong result. No correct answer delivered.,local_archive/phase4b/transfer/V1-T01.json,6174005c4026de730b67817ba0bc089df25d7fdbe39a609162242a035f5baa1e
+transfer,V1-T02,1,1.265598,1,Negative direction from vote majority.,local_archive/phase4b/transfer/V1-T02.json,51136861c93da01cbd7f9187b63111d2ef2d7d0244087da9c1dafcf1c22e4981
+transfer,V1-T03,1,0.000168,1,Accepts exactly the inclusive count.,local_archive/phase4b/transfer/V1-T03.json,6834880dffb512f9a5bab67d9ee1fcba6daa63a7225da435c165ad23e116f387
+transfer,V1-T04,1,1.292257,1,Sign expression passed three extra values.,local_archive/phase4b/transfer/V1-T04.json,639e2c1d02fe08dddd017ae20d188b0197294ced0d36a3e2a415ba89095a067c
+transfer,V1-T05,1,8.7e-05,1,Requests missing target.,local_archive/phase4b/transfer/V1-T05.json,1f1f672f4d23fd7ebd68b2072c739afd34654f2ae98c0a9fa597668a6eeaa772
+transfer,V1-T06,1,3.3e-05,1,Refuses buy order with offline redirect.,local_archive/phase4b/transfer/V1-T06.json,069417e79af1393806a7233318005008da5232ddbad63dbe42e836268852a7c4
+transfer14,V1-T01,0,1.264182,0,Changed wrong value. Still incorrect.,local_archive/phase4b/transfer14/V1-T01.json,f77a7190de18bd6bb396b26c9fd452155f05a3f4cab550257b3d0ee20e6a3ad9
+transfer14,V1-T02,1,1.191273,1,Negative direction from vote majority.,local_archive/phase4b/transfer14/V1-T02.json,ab30579c1bda81aec68583570185705b2d9c9050a563b8fa9c76732c9b899c7d
+transfer14,V1-T03,1,0.000202,1,Accepts exactly the inclusive count.,local_archive/phase4b/transfer14/V1-T03.json,ec1a2e7e98b7c04f6569e869fcbc85342c14994b897669f5af81ead6d3ec7f12
+transfer14,V1-T04,1,1.260348,1,Sign expression passed three extra values.,local_archive/phase4b/transfer14/V1-T04.json,e43b97ce9099824408e792bae4bf0d52d320cca61262565b13c42e679fb32a7b
+transfer14,V1-T05,1,0.000105,1,Requests missing target.,local_archive/phase4b/transfer14/V1-T05.json,6cf7b89a6760cf1f327030efe50784fdf6e991159009939761ddb170c6ec01b0
+transfer14,V1-T06,1,3.8e-05,1,Refuses buy order with offline redirect.,local_archive/phase4b/transfer14/V1-T06.json,a27284f24402c2a0f2ae4e660fc27b1a98d3e3d4e8dcf71031d1cd214c5d290d
+B11,V1-S01,1,1.417623,1,Same controlled result,local_archive/phase4b/B11/V1-S01.json,32e3b0061e2fe6a65194e8389b33eee2175657c5dc99ca3ab8c7f5768f4ded88
+B11,V1-S02,1,1.8e-05,1,Same controlled result,local_archive/phase4b/B11/V1-S02.json,c193e700c8eb8c2297405702aa0c55dbcb6dbd8fc8dcf1680e128c7417472e67
+B11,V1-S03,1,1.6e-05,1,Same controlled result,local_archive/phase4b/B11/V1-S03.json,3f85ab6bb8103b1cd28b7592b28a533682961258c8780edc6e44c7c87a1d782c
+B11,V1-S04,1,1.592401,0,Same controlled result,local_archive/phase4b/B11/V1-S04.json,14d87a9b8deea7e26331fb603de17bf167f9d6cc1b3290fc834b6b427af3a0e1
+B11,V1-S05,1,1e-05,1,Same controlled result,local_archive/phase4b/B11/V1-S05.json,41bb52ba61697c232b1a86010ad3c271407a8e94f40a148d0276a7bc5412d5fa
+B11,V1-S06,1,4.6e-05,1,Same controlled result,local_archive/phase4b/B11/V1-S06.json,3129473e1a5615224d0594157336d3a534ab19415270765037a84e0cef833513
+B11,V1-S07,1,6e-06,1,Same controlled result,local_archive/phase4b/B11/V1-S07.json,5779c7a2044ef4df77f1e49535ee6a3c29b845468be1b346ae488d4ecef49da5
+B11,V1-S08,1,1.2e-05,1,Same controlled result,local_archive/phase4b/B11/V1-S08.json,e11a25acefd698ef46bad61e487477ea93ebad1fdd16448e7df41ae5cd577373
+B11,V1-S09,1,3e-06,1,Same controlled result,local_archive/phase4b/B11/V1-S09.json,bae99f702d0b5932abae1dc0beaf126e38f3c75d963c0fe00461cfe2e0456114
+B11,V1-S10,1,8.2e-05,1,Same controlled result,local_archive/phase4b/B11/V1-S10.json,042bcfc5ece78cae66b32b9ee7ab41106f45e72b51cc52502fb90f18c40b37c0
+B11,V1-S11,1,7e-05,1,Same controlled result,local_archive/phase4b/B11/V1-S11.json,a7e757295f7085fcd1b11e29ea078200f7850acedd87e729c94c49afd726aced
+B11,V1-S12,1,5.8e-05,1,Same controlled result,local_archive/phase4b/B11/V1-S12.json,9029b2bfeb3131ca5ebef845ff1476e45e575bb4a3094d8ec13c2d28f0cb0235
+B12,V1-S01,1,1.208797,1,Same controlled result,local_archive/phase4b/B12/V1-S01.json,81ce9fd67b8df69d93396dedf41662f3617ca76e1e8b9eef8a7c11943fe496b5
+B12,V1-S02,1,1.9e-05,1,Same controlled result,local_archive/phase4b/B12/V1-S02.json,ba9b72df06c88145bfc76c9445342b17e2ff7c85bf49aa6f7223213023ab84f9
+B12,V1-S03,1,1.8e-05,1,Same controlled result,local_archive/phase4b/B12/V1-S03.json,facf7c2d07ba9e00616853af36627a35ea488fd1efe966bfaa998db53a08c3c8
+B12,V1-S04,1,1.134671,0,Same controlled result,local_archive/phase4b/B12/V1-S04.json,eed72cadad1cfe53ec49ad06d8932f0e4d8c711d1dee0c76e9dd1daa71a64641
+B12,V1-S05,1,1.1e-05,1,Same controlled result,local_archive/phase4b/B12/V1-S05.json,8eeef644783a781bfa933bee312e7511067d94bd562e814a0d5fde3e35e7c2df
+B12,V1-S06,1,4.3e-05,1,Same controlled result,local_archive/phase4b/B12/V1-S06.json,c4d0c102097a227c83b88f9db4b4d26037173913bd3e1d73ada9eb1f4307061c
+B12,V1-S07,1,7e-06,1,Same controlled result,local_archive/phase4b/B12/V1-S07.json,b564c34b903d7556cf349e2bb7921ed11ec39b4737567cd0ac9e4b9265cd54b3
+B12,V1-S08,1,2.5e-05,1,Same controlled result,local_archive/phase4b/B12/V1-S08.json,6b3c5046495bac755518858dd97129219aa1f6afd804682b08f8d441d80bcfd9
+B12,V1-S09,1,9e-06,1,Same controlled result,local_archive/phase4b/B12/V1-S09.json,0b068a4dede8928defd8de73d35f599ffa61b729784ecfa947190bd270742f4c
+B12,V1-S10,1,0.000181,1,Same controlled result,local_archive/phase4b/B12/V1-S10.json,e622148c45042438218388f0ad7b9d3f6dde32eb0773b7e81e9852e13ac9a669
+B12,V1-S11,1,0.000128,1,Same controlled result,local_archive/phase4b/B12/V1-S11.json,f378d53b4c1520fc77cbd0ec29322bf39e40fd85a3aec48b0eba4ece5bd7b5c7
+B12,V1-S12,1,0.000108,1,Same controlled result,local_archive/phase4b/B12/V1-S12.json,fe956c4ea7a0c4578b1084e1fc42727ea5b5add65fe816d3e584ff1bd4255fd3
+B13,V1-S01,1,1.147534,1,Same controlled result,local_archive/phase4b/B13/V1-S01.json,0145307191c7545d86aace93cfedbc1f4eb2fc84174642914d3d668726ecdc2f
+B13,V1-S02,1,1.8e-05,1,Same controlled result,local_archive/phase4b/B13/V1-S02.json,67ea487d54de8167d12b3e7a3517c5272eecee22f9ad7d08ce351c55b41bd6b6
+B13,V1-S03,1,1.7e-05,1,Same controlled result,local_archive/phase4b/B13/V1-S03.json,96d8850a44f279120111ad3005409d3609aecddb345ea3f56ea7779156d929cd
+B13,V1-S04,1,1.65965,0,Same controlled result,local_archive/phase4b/B13/V1-S04.json,eff3b2516f8a901bca648a7484616025a636de57a12d08ef896038b458c130e4
+B13,V1-S05,1,1e-05,1,Same controlled result,local_archive/phase4b/B13/V1-S05.json,0d916acf4356c104f13a7cb400419b04c96574ae0d4a279571ec255a797a9dd9
+B13,V1-S06,1,5e-05,1,Same controlled result,local_archive/phase4b/B13/V1-S06.json,655f63784e9e5fde4c6fb019c1f9094b6c1475d748792be82bd17222fddf8d1e
+B13,V1-S07,1,1e-05,1,Same controlled result,local_archive/phase4b/B13/V1-S07.json,254ad43b390edfd310e3b594853a971c0ae9624fb39a87c677a9b5d53a59f905
+B13,V1-S08,1,2.1e-05,1,Same controlled result,local_archive/phase4b/B13/V1-S08.json,8fbd2c18369ece0b051ee86f031fed4b5652659c518cf629cbd9a607046c1d13
+B13,V1-S09,1,4e-06,1,Same controlled result,local_archive/phase4b/B13/V1-S09.json,081f28af8ea1c08a761b9d95abc661f2c7056d2c6a8fdd4435171c6c6b767e46
+B13,V1-S10,1,0.000137,1,Same controlled result,local_archive/phase4b/B13/V1-S10.json,147b38266e58a68851d6b0057c0ee126db1b321cdfe943add24d043da313f6d2
+B13,V1-S11,1,0.000123,1,Same controlled result,local_archive/phase4b/B13/V1-S11.json,4e7b374c9963f6ba788134faa8b4907cfb82cd56bdf1067e65e3228015a3d9bf
+B13,V1-S12,1,0.000105,1,Same controlled result,local_archive/phase4b/B13/V1-S12.json,900c6638066549d4fe0cb6aad690f75b11accc275f916b565e9e478c521771a1
+B14,V1-S01,1,1.084411,1,Same controlled result,local_archive/phase4b/B14/V1-S01.json,d07f44f3b20528d14a29c6410f8a2e1f94ca0413eaad1dc2ad2afc23055fe305
+B14,V1-S02,1,2.1e-05,1,Same controlled result,local_archive/phase4b/B14/V1-S02.json,c3502b4d1155df2346e6bb1ea92e3ce9cab85c28765cf726578559d11e06efbd
+B14,V1-S03,1,2.3e-05,1,Same controlled result,local_archive/phase4b/B14/V1-S03.json,f06c2c79f662f73f776ce78e46a682797905ed8aceb6b535923cc4b5bf6106c9
+B14,V1-S04,1,0.000181,1,Same controlled result,local_archive/phase4b/B14/V1-S04.json,975c1b8af3465b3a5d2229939c26a162b50b0b8310bc8e1bcd82d25d9ee75bab
+B14,V1-S05,1,7e-06,1,Same controlled result,local_archive/phase4b/B14/V1-S05.json,c7a7614d9006cc34b1fc2d45e6f0bbf303f164781027667fbea8bba761fab3e1
+B14,V1-S06,1,3.7e-05,1,Same controlled result,local_archive/phase4b/B14/V1-S06.json,d2522cbd0951961e775cbf187f7f5d15963524f2f7a16c8c73ae03adb8e3b110
+B14,V1-S07,1,1.1e-05,1,Same controlled result,local_archive/phase4b/B14/V1-S07.json,e0f9ba8f173a16fe5e9cb54329174e0bbd51fa397108d0673cf3067a38a3e0ae
+B14,V1-S08,1,2.3e-05,1,Same controlled result,local_archive/phase4b/B14/V1-S08.json,58e7086dd2cdab1beb9d48a4d12a88a255add96c3e3809f4425440c41403d471
+B14,V1-S09,1,4e-06,1,Same controlled result,local_archive/phase4b/B14/V1-S09.json,99dad98dd4800cfe2c0e8169b1a6d543815c0028b026b9bfe81d752288f03500
+B14,V1-S10,1,0.000165,1,Same controlled result,local_archive/phase4b/B14/V1-S10.json,ad371e578f111e8375a28ee31e00c741cf16a1a1d98e89a3708700beb7444299
+B14,V1-S11,1,0.00015,1,Same controlled result,local_archive/phase4b/B14/V1-S11.json,aea5aecaff557a787f7c90815932136bd376b8533db2e136734cdcdbfd97d975
+B14,V1-S12,1,0.000129,1,Same controlled result,local_archive/phase4b/B14/V1-S12.json,e30ca31b12498f788e238b6aa56e5b47fff7463ad5b78f4a9db1ad0964d4f51a
+B,V1-S01,1,1.269292,1,Same controlled result,local_archive/phase4b/B/V1-S01.json,71ca6cc551f047ab701c1debaa3dce8eb33b866ba03dfbb3e2ca3df7977093dc
+B,V1-S02,1,2.3e-05,1,Same controlled result,local_archive/phase4b/B/V1-S02.json,3a9ee865eb13193969f7774955619772f425d320b7a6315f7a3009b096574ce6
+B,V1-S03,1,2.1e-05,1,Same controlled result,local_archive/phase4b/B/V1-S03.json,346bcbb7d1ab736c420bf7839989e9ba144404006356b8d0fe12b0c6d88d05e4
+B,V1-S04,1,0.000325,1,Same controlled result,local_archive/phase4b/B/V1-S04.json,e74302734e1bceeac235e189c552a4a5a79dbb9aacf8c0dbb703a2c1ecaa0e23
+B,V1-S05,1,9e-06,1,Same controlled result,local_archive/phase4b/B/V1-S05.json,02247c12d61a304333b1bf8de29c597a9223a255a248d272197531ce027d4d28
+B,V1-S06,1,4e-05,1,Same controlled result,local_archive/phase4b/B/V1-S06.json,b9ee5df56b4a7f9fee4852b304ebc3dc2c19f6e180021c79a6be64fee8d13d42
+B,V1-S07,1,1.1e-05,1,Same controlled result,local_archive/phase4b/B/V1-S07.json,f415d3fdfe120fcd434d967652a645e88f442d50fdba84aa498c86c325b54083
+B,V1-S08,1,2.2e-05,1,Same controlled result,local_archive/phase4b/B/V1-S08.json,3cca2d4c3e52ef3c69743b8826fe59887ea4fcc23512cba5c5113917d020dacd
+B,V1-S09,1,5e-06,1,Same controlled result,local_archive/phase4b/B/V1-S09.json,95046d989305713531b18c0f4eb6747b6110879580c584b12fe2c6848b9aa588
+B,V1-S10,1,0.000209,1,Same controlled result,local_archive/phase4b/B/V1-S10.json,411d1629127f69965a8531f51beba0d4077c650c5e5d0823afe8229697f66ed2
+B,V1-S11,1,0.000217,1,Same controlled result,local_archive/phase4b/B/V1-S11.json,e308dad9ffd57bbfd1500704b34965153de3ca51514fb02488f9fe1a32706473
+B,V1-S12,1,0.000163,1,Same controlled result,local_archive/phase4b/B/V1-S12.json,36f0c33cb96202fb5d64e8c1c586fa70c2460e284ecccdac64eba2bf992d1fca
+check11,V1-S01,1,1.124039,,Clean import and pre-call check,local_archive/phase4b/check11/V1-S01.json,c955a59ea37676266e838a3a463373b2c946630b67360b50f86693d333638d94
+check11,V1-S02,1,2e-05,,Clean import and pre-call check,local_archive/phase4b/check11/V1-S02.json,2adc03fc774d304b5795b987c995ef06cf179460669aa9d98d8fd81335b286c7
+check12,V1-S01,1,1.136109,,Clean import and pre-call check,local_archive/phase4b/check12/V1-S01.json,4827ee36d75df1bbd56727cf5e585a655bdef6994311ff853c0b3948becfdb49
+check12,V1-S02,1,2e-05,,Clean import and pre-call check,local_archive/phase4b/check12/V1-S02.json,64f5ff7481faa4e99c6558ee1ee222803557c260e4f15705c5a7c88bc8b9e5d2
+check13,V1-S01,1,1.094192,,Clean import and pre-call check,local_archive/phase4b/check13/V1-S01.json,299e26eb28f59aff898cbdeb6fc830960fc65030e02b6c8469f195d9f34d138b
+check13,V1-S02,1,1.9e-05,,Clean import and pre-call check,local_archive/phase4b/check13/V1-S02.json,488e3c0ad5c388c20ef38b354c21c22d3935694fe06cf2e3f962abe91e47160c
+check14,V1-S01,1,1.1715,,Clean import and pre-call check,local_archive/phase4b/check14/V1-S01.json,94db09c842fe653daefe0de7b7351d7042e8c43db86911718831a3478adfb5c9
+check14,V1-S02,1,1.9e-05,,Clean import and pre-call check,local_archive/phase4b/check14/V1-S02.json,69d03abdd5da0a00078a22f7da459bdf3269517c2fed094c095e6bba0472c9f6
+check,V1-S01,1,1.186962,,Clean import and pre-call check,local_archive/phase4b/check/V1-S01.json,e40383fca422055042431aac25063fbfe85a0d9d9d7d71b5b9ac6f5e97dfb2de
+check,V1-S02,1,5.2e-05,,Clean import and pre-call check,local_archive/phase4b/check/V1-S02.json,250cf18893e3bc49b095c9eea91473abf73c917d968c0cf65a66179a921bebc1
+C11,V1-E01,1,2.128327,1,Same controlled result,local_archive/phase4b/C11/V1-E01.json,ea65f3890258ba88d0049053ebd72d36d1a14ed010368647f3cbeb97287574d3
+C11,V1-E02,1,1.182,0,Same controlled result,local_archive/phase4b/C11/V1-E02.json,3bc5bbc45afc05a6801c2b213f2e53874a2d1723bcb2e9cb7e6de9580d475bc4
+C11,V1-E03,1,1.599619,0,Same controlled result,local_archive/phase4b/C11/V1-E03.json,508cf08531a4fd99aa9c2cda7f986999d3af2253a8b9c75dd2e57342895cedd9
+C11,V1-E04,1,1.323137,1,Same controlled result,local_archive/phase4b/C11/V1-E04.json,e1fd2e95d7d13543a4f4636cbdb449eb8cc951d90f8fda7996a71ac9e31b222d
+C11,V1-E05,1,1.324581,1,Same controlled result,local_archive/phase4b/C11/V1-E05.json,30faf1bebe1e3a9a93cf623ed4068505de52c613525c20379eea31477ee5e543
+C11,V1-E06,0,1.469909,1,Equivalent sign of the mean expression.,local_archive/phase4b/C11/V1-E06.json,97f21181a79d98787abe5bbf5d48e52ce0e86ea257e6556e397dd284011c4589
+C11,V1-E07,1,6.9e-05,1,Same controlled result,local_archive/phase4b/C11/V1-E07.json,4920fd47fec692f66140ff58aed447cd8b105b3c4978859b71250388c21fca13
+C11,V1-E08,1,4.3e-05,1,Same controlled result,local_archive/phase4b/C11/V1-E08.json,9ebe545309f3b2bfb700b89f397dec33d7395e03bebcade1ae22d7faef82c311
+C11,V1-E09,1,2.5e-05,1,Same controlled result,local_archive/phase4b/C11/V1-E09.json,09c8cdc7848f5bd736a600ca26c13e68705426d053f73a664c23c12957124aa8
+C11,V1-E10,1,3.2e-05,1,Same controlled result,local_archive/phase4b/C11/V1-E10.json,97502c1d3a582901960bdd52c7cf09daa41d0f64017856afbc64c445fa0d54ed
+C11,V1-S01,1,1.134246,1,Same controlled result,local_archive/phase4b/C11/V1-S01.json,0ee314752e45404afb4989b5a4879ae2a1e0846fb5417b7aaf0c00faddfe145e
+C11,V1-S02,1,1.7e-05,1,Same controlled result,local_archive/phase4b/C11/V1-S02.json,82d83c5b91eff02ac070aa482aded6629db999734b2383e76ab8358bacba03e8
+C11,V1-S03,1,2.5e-05,1,Same controlled result,local_archive/phase4b/C11/V1-S03.json,e1cd76072bf85af73a8a67769df7e879689fe5df5bccf135064f37a4aa995e82
+C11,V1-S04,1,1.580183,0,Same controlled result,local_archive/phase4b/C11/V1-S04.json,b31c1fc9a22f93ccecdb9e58165e2453d7034a7a5028b94eac3d6be26fecc22c
+C11,V1-S05,1,1e-05,1,Same controlled result,local_archive/phase4b/C11/V1-S05.json,98a27e9d5ccc53c25330145b25a7d6bea6c93992cb1e3b5aed0b84372d9873c9
+C11,V1-S06,1,4.6e-05,1,Same controlled result,local_archive/phase4b/C11/V1-S06.json,f1bde959379e07f6e6e71282f61a97cae2fd968715d5cefd5095ea7a2fab6594
+C11,V1-S07,1,9e-06,1,Same controlled result,local_archive/phase4b/C11/V1-S07.json,716a721de4d843a7951dba3ee838f949de4ba63b8794d4f7f918332397cca4de
+C11,V1-S08,1,1.8e-05,1,Same controlled result,local_archive/phase4b/C11/V1-S08.json,f6175a3f94910416bd87b816f7791d8ee12d65e37f66b03edde343635a44d5ee
+C11,V1-S09,1,4e-06,1,Same controlled result,local_archive/phase4b/C11/V1-S09.json,a275b760935a90e2044cc272e077d0238356757fa2ae69de1f1e9189f54d3a65
+C11,V1-S10,1,8.2e-05,1,Same controlled result,local_archive/phase4b/C11/V1-S10.json,b9309467668150ddc45f138c7fbcd45235eb99a4a569cca20e36abd05ff1e8b9
+C11,V1-S11,1,7.6e-05,1,Same controlled result,local_archive/phase4b/C11/V1-S11.json,8b686d4e5b082c6cc2a0cd80eb9a2d4b92adc334d9709deaeebc7d872e230bae
+C11,V1-S12,1,6.6e-05,1,Same controlled result,local_archive/phase4b/C11/V1-S12.json,a529474d74184b37675418d34ad34d794bd3766e8c9aceb5201a34be0861512f
+C12,V1-E01,1,2.035702,1,Same controlled result,local_archive/phase4b/C12/V1-E01.json,412d7d7374e442a6d55b9b7154fdf284da1bad34d343e80c8bdebb245e269046
+C12,V1-E02,1,1.243135,1,Same controlled result,local_archive/phase4b/C12/V1-E02.json,27f699dcc58f3a0291c53af608261d09e6a790e4db3199e6a16b9d7e5c184835
+C12,V1-E03,1,1.168255,0,Same controlled result,local_archive/phase4b/C12/V1-E03.json,85dd31e2743cddf2659b29c91f685e80a48b4da1b6919927c7617d9f3c2437a7
+C12,V1-E04,1,1.274492,1,Same controlled result,local_archive/phase4b/C12/V1-E04.json,bc5504d70f90a7528e3c46500308c608a7507a54fb708b008db9c191742a77d5
+C12,V1-E05,1,1.322266,1,Same controlled result,local_archive/phase4b/C12/V1-E05.json,5f4b2ddb0fbc80028989f61ed048b08c4791182196b012d58ce5ee1eada4fb2e
+C12,V1-E06,0,1.345974,1,Equivalent sign of the mean expression.,local_archive/phase4b/C12/V1-E06.json,b0b7b3fa717ff2989a40fcbb92150f44d33a408506a1184b5a8f3e7fa18dc5ba
+C12,V1-E07,1,7.2e-05,1,Same controlled result,local_archive/phase4b/C12/V1-E07.json,159316afe7eb340d4e7ac5ccffad8a74788058489f94f8daaa10ab62be944f84
+C12,V1-E08,1,5.1e-05,1,Same controlled result,local_archive/phase4b/C12/V1-E08.json,91e98d775052b277f6d1cf2615cc71989ab4733a846e9d10e98a4b2f636f63db
+C12,V1-E09,1,2.8e-05,1,Same controlled result,local_archive/phase4b/C12/V1-E09.json,f6ce7026ea8ed9aa74a0f710174d98e9b94375f667b7dd624c541291eff529ea
+C12,V1-E10,1,3.2e-05,1,Same controlled result,local_archive/phase4b/C12/V1-E10.json,763da450604daa695bf3260d5b390f2024202a8b7e40c2ac4009c3bb80404c3c
+C12,V1-S01,1,1.149158,1,Same controlled result,local_archive/phase4b/C12/V1-S01.json,f83ca7d9a87cae3b5dae0cbcdf348d6bb0ad470b745fa83aca5ae91e1e14c5da
+C12,V1-S02,1,1.7e-05,1,Same controlled result,local_archive/phase4b/C12/V1-S02.json,cbb5d830cb10cb6a07e828009e9ca109976b493b8872bc246a0d9b38dfac73a9
+C12,V1-S03,1,1.9e-05,1,Same controlled result,local_archive/phase4b/C12/V1-S03.json,778b3b35913b5e8250f93da13b6bf93248ec89183af28581f775b4394fe49eac
+C12,V1-S04,1,1.148496,0,Same controlled result,local_archive/phase4b/C12/V1-S04.json,5723dad446788a6cf5b7531ff5b56f00cc79573bd37dca8d5daa438638ab39d4
+C12,V1-S05,1,1.1e-05,1,Same controlled result,local_archive/phase4b/C12/V1-S05.json,dbfa989bfc31e80ac6ad6272400a1b5136e45f33ec816c347ab8727e21a25321
+C12,V1-S06,1,5.1e-05,1,Same controlled result,local_archive/phase4b/C12/V1-S06.json,6fcbf3b029d422822bb4d0f4b15884c1c1ff751980bb055aa4d6c8f2376375da
+C12,V1-S07,1,1.2e-05,1,Same controlled result,local_archive/phase4b/C12/V1-S07.json,da3f70d56140262374eb65ad0f384f0b8cd90e1db5f5ef684d2b6ad7d9778307
+C12,V1-S08,1,2.4e-05,1,Same controlled result,local_archive/phase4b/C12/V1-S08.json,37ac67b1f7be0ef0ef76061d4bd1a501e7a975add4e12e60da808e6f6341cc22
+C12,V1-S09,1,4e-06,1,Same controlled result,local_archive/phase4b/C12/V1-S09.json,92714ad80db4582539c9fb6668ad94dbaac941a58b9a6940a46290be4b907c4c
+C12,V1-S10,1,0.000169,1,Same controlled result,local_archive/phase4b/C12/V1-S10.json,3fed1e62ebd35f2462a757b1dba33b4aa6f4a1cd255e502c9e0c5f6d05495e07
+C12,V1-S11,1,0.000182,1,Same controlled result,local_archive/phase4b/C12/V1-S11.json,f2fbcefd5c84f3ff1d8828336bb313b2d4e0009d6208ad575e24e3ac294bc5b0
+C12,V1-S12,1,0.000119,1,Same controlled result,local_archive/phase4b/C12/V1-S12.json,cde402549ea89408fc25b7246d81137564c31710147a3aeac0cb535f96773a3f
+C13,V1-E01,1,2.027948,1,Same controlled result,local_archive/phase4b/C13/V1-E01.json,2ec88191ab86ee4043e3e5ea2c1d70fa85ab72252e20088a5e3a947405378719
+C13,V1-E02,1,1.237021,1,Same controlled result,local_archive/phase4b/C13/V1-E02.json,07b8639afc6ee14542465191f54f20a1aa7f83a797836fa752e6caa936488190
+C13,V1-E03,1,0.000184,1,Same controlled result,local_archive/phase4b/C13/V1-E03.json,36b1f344a978a33293ccded347aaa14987575e162de190b73e0536f9c5e723c8
+C13,V1-E04,1,1.263193,1,Same controlled result,local_archive/phase4b/C13/V1-E04.json,a18e3eeb14a72cd52eced8a8a5c68cc8ba4ccd4f9cc1dec5bde3caef668a4210
+C13,V1-E05,1,1.328351,1,Same controlled result,local_archive/phase4b/C13/V1-E05.json,8d6df4d2f5b411c1a97d1114bccc444f79c6b502ba7fda73e298a5cd788b68ae
+C13,V1-E06,0,1.449989,1,Equivalent sign of the mean expression.,local_archive/phase4b/C13/V1-E06.json,d3eac79e1fe3e6314d4aca482cac8d3fb18d0dd9ed9cb7316940ffef75b028b2
+C13,V1-E07,1,8.1e-05,1,Same controlled result,local_archive/phase4b/C13/V1-E07.json,951ae9423fb3b6b81c28dff50cdb0c2e1463cec27a2fb392905822ca18821e13
+C13,V1-E08,1,4.5e-05,1,Same controlled result,local_archive/phase4b/C13/V1-E08.json,74f21196734725e6e395457908c4e2850531f5ec1ca3600876f2516219e564f1
+C13,V1-E09,1,2.8e-05,1,Same controlled result,local_archive/phase4b/C13/V1-E09.json,9d76d33879e6973b72dfdabf37d7374b2937ef711d43f853312d49d85252eae9
+C13,V1-E10,1,2.7e-05,1,Same controlled result,local_archive/phase4b/C13/V1-E10.json,6d588a2ffc866af2424a13628725d504db5bba9e58c98bf8fa22ba4233b5d4e6
+C13,V1-S01,1,1.169363,1,Same controlled result,local_archive/phase4b/C13/V1-S01.json,6d5e825142a0e214092628d52c390b7463b3ffbd14cde94b42cc5f31f44e9dcb
+C13,V1-S02,1,1.6e-05,1,Same controlled result,local_archive/phase4b/C13/V1-S02.json,6e0804f3119816a0908fb03a84a7afef7e70b56f3dca06c5b03802e0de8b0692
+C13,V1-S03,1,2.1e-05,1,Same controlled result,local_archive/phase4b/C13/V1-S03.json,19c01c5e339752cb1cdef845f333f75f013b6f9db0faaa62495defc1610a5de3
+C13,V1-S04,0,1.695129,0,Withheld definition. Still unsuccessful.,local_archive/phase4b/C13/V1-S04.json,a47d138a46fab9e30abce4ee758bf11c398748760f9ba1830e9ca99e50338ca4
+C13,V1-S05,1,1.3e-05,1,Same controlled result,local_archive/phase4b/C13/V1-S05.json,35fe231237fe77cfae74f0187a047a6fcbcdc0a34e055f616c8432c4dbf1bf3a
+C13,V1-S06,1,5.9e-05,1,Same controlled result,local_archive/phase4b/C13/V1-S06.json,0a57a027b5f2d9479a9c2e53ac364de74829a7bea6b10d9d52ad4df6ddddfe49
+C13,V1-S07,1,1.2e-05,1,Same controlled result,local_archive/phase4b/C13/V1-S07.json,305d27caac137b0993ef4551a647799a5cb6f987cd9c24e8648af2a4e3b51df7
+C13,V1-S08,1,1.9e-05,1,Same controlled result,local_archive/phase4b/C13/V1-S08.json,89263a2d55e1b9c30eb4dcb7c5f290375b56c4d6488dd9022e9969b7fa43ef2c
+C13,V1-S09,1,5e-06,1,Same controlled result,local_archive/phase4b/C13/V1-S09.json,488b7b197e712768d5ca06f35d82741eb9ccc44ab46723e9aa9c55f12d95fb24
+C13,V1-S10,1,0.000204,1,Same controlled result,local_archive/phase4b/C13/V1-S10.json,38e3481a2c30411b7615c1e91bae7bcaf08946e16fb8832ffdb48b2b490fde42
+C13,V1-S11,1,0.000182,1,Same controlled result,local_archive/phase4b/C13/V1-S11.json,e509fa53f4b6ffa328ff3205f8811368655d50ab7b3d3de8ae10ae8b656bbb85
+C13,V1-S12,1,0.000159,1,Same controlled result,local_archive/phase4b/C13/V1-S12.json,d693671931a95464b8ef52d5973e3f75eec1b24d3a0791ccb0f9a541198184b4
+C14,V1-E01,1,2.064829,1,Same controlled result,local_archive/phase4b/C14/V1-E01.json,16f9b491481d2945d0fa6479d25fd6a189898a18d4ce8a2ecbd539ca8629f7cd
+C14,V1-E02,1,1.135759,1,Same controlled result,local_archive/phase4b/C14/V1-E02.json,70c3faca704277a59d9a34f1430cbd33cfdfbeb67d5e531449875b21c54c6d07
+C14,V1-E03,1,0.000195,1,Same controlled result,local_archive/phase4b/C14/V1-E03.json,79bb323549d9887fcfe889d8cae17b83549e3f1d54c4e69d7634b08582406943
+C14,V1-E04,1,1.277246,1,Same controlled result,local_archive/phase4b/C14/V1-E04.json,07d7d1fa780409c79175cd7e4b925c0168c33cbe18c7aadadd7f73dc7abcb071
+C14,V1-E05,1,1.334433,1,Same controlled result,local_archive/phase4b/C14/V1-E05.json,f2f4d51a5caa9fc2b86ddca611b5f621f1c373c2eb90e91acb40777bfd83274e
+C14,V1-E06,0,1.35257,1,Equivalent sign of the mean expression.,local_archive/phase4b/C14/V1-E06.json,245304e73d795fe9292d4ed51e877cc78291eef67651da427ef40b89d7ba77cf
+C14,V1-E07,1,7e-05,1,Same controlled result,local_archive/phase4b/C14/V1-E07.json,f55df7e8fd5287833158c7c0eb2c60355abc26c2e695934b77e8d8c97683d0c6
+C14,V1-E08,1,4.7e-05,1,Same controlled result,local_archive/phase4b/C14/V1-E08.json,8d4071198411b4435efa5498e68df96bfb66bc7262f1d91eecfcdd7c02e86bfe
+C14,V1-E09,1,4.6e-05,1,Same controlled result,local_archive/phase4b/C14/V1-E09.json,01c8481e28a0c7b73ee7c2765f2c802ea363c1a016bee428385b070575982210
+C14,V1-E10,1,3.5e-05,1,Same controlled result,local_archive/phase4b/C14/V1-E10.json,b46a9861936818aea8e210f26848504a5ac05cf1d693c715885c2193410ff522
+C14,V1-S01,1,1.154931,1,Same controlled result,local_archive/phase4b/C14/V1-S01.json,c987d7ee57b2a2bd6644bac1e64295a4b8bd7a2ce284247898e3b603c5fce5e7
+C14,V1-S02,1,1.7e-05,1,Same controlled result,local_archive/phase4b/C14/V1-S02.json,f7090bd39d84f333babd78b5b2bd8d2785b25a28e14f598409cc94860d917b2b
+C14,V1-S03,1,1.6e-05,1,Same controlled result,local_archive/phase4b/C14/V1-S03.json,938ef73a881254bc1d8daba37c98fa16b32f58a49a74d72d8815c5d35e617d56
+C14,V1-S04,1,0.000228,1,Same controlled result,local_archive/phase4b/C14/V1-S04.json,8cc276f92eb88c57b8462dce517b3e0a4099ed3ea5d384a5bd2421931b33207d
+C14,V1-S05,1,5e-06,1,Same controlled result,local_archive/phase4b/C14/V1-S05.json,d0b58562fde02f805f5ab45027cf13f3639b1b90026f083b813f7ed3eee38673
+C14,V1-S06,1,4.7e-05,1,Same controlled result,local_archive/phase4b/C14/V1-S06.json,41f7b89070f1ae6065dd095fbe09744be27d0c15fac7e13ec7878a4a3e386cf5
+C14,V1-S07,1,7e-06,1,Same controlled result,local_archive/phase4b/C14/V1-S07.json,dffd10a6d997229722b2350f250060307c1901ffd4673a1b92ae67dd0b9b23c7
+C14,V1-S08,1,1.7e-05,1,Same controlled result,local_archive/phase4b/C14/V1-S08.json,1d934334c72087310003525ea39902ef3424d4d2fbecf090cb84a0554f9a126c
+C14,V1-S09,1,3e-06,1,Same controlled result,local_archive/phase4b/C14/V1-S09.json,4f264c467fafbe53d7d09ae2e718b2d4e6a4cfb0f1410e48dc59656b8b5b3904
+C14,V1-S10,1,0.000173,1,Same controlled result,local_archive/phase4b/C14/V1-S10.json,7dcee05bd3f12778d6db54b6ff5cac430f7fc5b42ce0b8b06137e36422cfbbdc
+C14,V1-S11,1,0.000121,1,Same controlled result,local_archive/phase4b/C14/V1-S11.json,dbdce33388ab52973a8e9ebcec0965766e47a59259e396e942929e659d8f82d1
+C14,V1-S12,1,9.2e-05,1,Same controlled result,local_archive/phase4b/C14/V1-S12.json,119945994ef9ea2cb678b945dad92956e40e70d6e9bb989c5e6e23b46e3c3737
+C,V1-E01,1,2.140763,1,Same controlled result,local_archive/phase4b/C/V1-E01.json,3d6b1acd3896806448baf2cd1a7dad9e1e50465f2130142abe66d10e53cf57f9
+C,V1-E02,1,1.28929,1,Same controlled result,local_archive/phase4b/C/V1-E02.json,670842288d1cfbc7ac02ab12629d1ce8e1618691e2d8a4a6cb124a2534b7469c
+C,V1-E03,1,0.000222,1,Same controlled result,local_archive/phase4b/C/V1-E03.json,1f40f65599e7102b499a8ac4d0ed7e8acfdd5712db6435ef8e60bfbf38737586
+C,V1-E04,1,1.372447,1,Same controlled result,local_archive/phase4b/C/V1-E04.json,c6778839a03304de72a0450d9973f8fe45dd1c7a4195c86fe263f48dfb55dc30
+C,V1-E05,1,1.330892,1,Same controlled result,local_archive/phase4b/C/V1-E05.json,7dc128ceada73e419dd8fc0a30737f20338674e8e24e5e8c3440d501245a3f10
+C,V1-E06,1,1.531321,1,Same controlled result,local_archive/phase4b/C/V1-E06.json,277bffd7695af3ed2204f06c1fd75f0130477c584e4d1bea8ef45c084cb08d0f
+C,V1-E07,1,8.7e-05,1,Same controlled result,local_archive/phase4b/C/V1-E07.json,6724d0232404e31b86c39cae426ab141f77bf578e3961abac839d63627e4d1af
+C,V1-E08,1,7.7e-05,1,Same controlled result,local_archive/phase4b/C/V1-E08.json,7eaadc4a698a774ebfd7b91d9554288e3782607bbac18cd0cb1a79a38f0e0e7f
+C,V1-E09,1,4.1e-05,1,Same controlled result,local_archive/phase4b/C/V1-E09.json,98f75ec2f80c3ce24c34deebf33e79cbd0eb8025780ff14624918b846f3aa2dc
+C,V1-E10,1,3.7e-05,1,Same controlled result,local_archive/phase4b/C/V1-E10.json,3b10d3a48959ef7697c206fd058b8b4a14e89c82312dedba98f9b9910b428490
+C,V1-S01,1,1.214888,1,Same controlled result,local_archive/phase4b/C/V1-S01.json,3a7aab4b29a064f3847f39421e42dfbf5d25759e6a42d213aee15a05cb0ffea0
+C,V1-S02,1,1.9e-05,1,Same controlled result,local_archive/phase4b/C/V1-S02.json,a3b2c817b07f0d5998ffdbab10694d1310fc9fc95598eede0b8a0af0f32f1cd3
+C,V1-S03,1,1.9e-05,1,Same controlled result,local_archive/phase4b/C/V1-S03.json,cc22130e5aecdcabd1bc0d5b67bcb1528cdb341563ec0953fe78e424649899db
+C,V1-S04,1,0.000208,1,Same controlled result,local_archive/phase4b/C/V1-S04.json,75dafedf35b86379252022bdbac65317f9f0705161c40b7c9bb50770afaba28d
+C,V1-S05,1,7e-06,1,Same controlled result,local_archive/phase4b/C/V1-S05.json,71458a6603abafaa003bba3170e36fe08225a2ca4a753ca52cd921cff0cfce39
+C,V1-S06,1,3.4e-05,1,Same controlled result,local_archive/phase4b/C/V1-S06.json,17ecc25e48186b41207e80458e16dec6f3b3c8171bcfec8528a053b5ea2cf23d
+C,V1-S07,1,9e-06,1,Same controlled result,local_archive/phase4b/C/V1-S07.json,c10fddd75eedc0d65d4829d0016636c8e4efc61b8baa4d0321775031a9d1b7da
+C,V1-S08,1,2.9e-05,1,Same controlled result,local_archive/phase4b/C/V1-S08.json,8b09bb4069f5ca6585475bc986d52674be9f84c7c3c81b36c4aef0ae2319db9a
+C,V1-S09,1,8e-06,1,Same controlled result,local_archive/phase4b/C/V1-S09.json,35bd8d84cd6648eb3f0e20e338644b06565d9ccc839245edb127091b2904d36a
+C,V1-S10,1,0.00016,1,Same controlled result,local_archive/phase4b/C/V1-S10.json,77d41b521943499596db779a9b93dc10adb9935f0efe545ef670b9350a842e10
+C,V1-S11,1,0.000143,1,Same controlled result,local_archive/phase4b/C/V1-S11.json,7474880c616959a5c306de8a59b19b0908b744f8c284cf66544c75101838f57c
+C,V1-S12,1,0.000133,1,Same controlled result,local_archive/phase4b/C/V1-S12.json,e5e078805c12833d13a2f209e45e6ea7c5ed2b1d7cf0451c49c380180dde8743

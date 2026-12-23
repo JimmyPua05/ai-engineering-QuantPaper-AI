@@ -1,5 +1,7 @@
 # QuantPaper AI — A Research-Grounded Quantitative Finance Code Assistant
 
+> **Public coursework copy.** The private Week 5 questions, raw model responses, transfer answer key, frozen challenge and its seed stay local. The Week 5 CSV contains scores and timing with the response column removed. The Week 6 notebook omits the live response. Historical manifests describe the original local runs. Full evaluation and checksum verification require the original private files.
+
 > An AI-powered assistant that helps students and beginner quantitative finance researchers understand research papers and translate selected quantitative finance methods into Python code.
 
 ## Problem Statement
@@ -37,18 +39,39 @@ Quantitative finance research papers often contain mathematical formulas and tec
 - Beginners who want to understand and implement quantitative finance research methods.
 - Students and researchers who want to translate mathematical methods from research papers into Python code.
 
-## Data Sources
+## Active research papers
 
-- **Volatility Managed Portfolios** — Moreira and Muir, NBER Working Paper 22208. A candidate research paper for the initial corpus.  
-  URL: https://www.nber.org/papers/w22208
+- [GOV PDF](data/raw/risks-13-00055.pdf) · Thorsten Lehnert (2025). [Political Uncertainty-Managed Portfolios](https://doi.org/10.3390/risks13030055). *Risks 13(3), 55*.
 
-- **Time Series Momentum** — Moskowitz, Ooi, and Pedersen. A candidate paper for exploring and implementing a quantitative finance method.  
-  URL: https://doi.org/10.1016/j.jfineco.2011.11.003
+- [ATS PDF](data/raw/economies-09-00086.pdf) · Renata Guobužaitė and Deimantė Teresienė (2021). [Can Economic Factors Improve Momentum Trading Strategies? The Case of Managed Futures during the COVID-19 Pandemic](https://doi.org/10.3390/economies9020086). *Economies 9(2), 86*.
 
-- **ResearchCodeBench** — A related research benchmark that may inform evaluation design.  
-  URL: https://arxiv.org/abs/2506.02314
+The prototype supports two calculations. GOV divides lagged government uncertainty by a supplied target. ATS takes the sign of the mean of 251 return signs under Equation (1). It must state the chosen horizon convention and identify missing evidence. Full backtests, estimation of proprietary inputs and personal investment decisions are outside scope.
 
+## Week 3 · Reproduce the PDF pipeline
 
+The [executed notebook](notebooks/week3_pipeline.ipynb) and [Python pipeline](src/week3_pipeline.py) use [two registered editions](data/sources.json). The native WSL run extracted text from all 32 pages. With a 500-character limit, fixed splitting produced 256 passages and cut between letters 133 times. Paragraph-aware splitting produced 324 passages and cut between letters zero times. The selected method leaves eight passages shorter than 100 characters. These results measure segmentation only.
+
+From the repository root, use Python 3.12 with the pinned reader. In the existing WSL setup, activate the project environment with `source .venv/bin/activate`. In a fresh environment install `python -m pip install -r requirements-data.txt`. For interactive work use the **QuantPaper-AI (.venv)** kernel.
+
+```sh
+python src/week3_pipeline.py --verify
+python src/week3_pipeline.py
+python -m unittest discover -s tests -p 'test_week3_pipeline.py' -v
+```
+
+The first command checks saved outputs without replacing them. The second rebuilds Week 3 and updates the manifest timestamps. The third exercises the pipeline in temporary storage. For a first build without saved outputs, run the second command first.
+
+| Topic 3 evidence | Files |
+|---|---|
+| Sources and rationale | [Inventory](docs/week3_data_inventory.md) · [Decisions and comparison](docs/week3_pipeline_decisions.md) |
+| Workflow | [Diagram](docs/week3_pipeline_diagram.png) · [Editable Draw.io file](docs/week3_pipeline_diagram.drawio) |
+| Part B | [Per-paper files](data/processed/) · [Preparation manifest](data/week3_manifest.json) |
+| Part C | [V1 passages](data/pipeline_v1/documents/prepared_text.jsonl) · [Run manifest](data/pipeline_v1/documents/pipeline_manifest.json) |
+| Frozen input to Topic 4 | [Prepared JSONL](data/prepared_chunks.jsonl) · [Compatibility pickle](data/chunks.pkl) |
+
+Week 3 outputs remain frozen as the baseline. The [ten reviewed notes](notebooks/week3_project/data/prepared_chunks.jsonl) and their [manifest](notebooks/week3_project/data/week3_manifest.json) are separate evidence. The legacy notes script writes its own CSV logs under `docs/legacy_notes_*`. It does not perform the current quality review.
+
+The articles carry [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Keep the authors, DOI, licence and change notes with derived records. Both files are the original 16-page journal PDFs. Treat separately credited materials and datasets separately. Other background readings are outside this two-paper permission review.
 
 ## Weekly Progress
 
@@ -56,26 +79,71 @@ Quantitative finance research papers often contain mathematical formulas and tec
 |------|-------|-------------|--------|
 | W1 | System map + project scope | README + project scope document | ✅ Completed |
 | W2 | Related work review + data source selection | Literature review + confirmed data sources | ✅ Completed |
-| W3 | Data preparation and provenance | PDF extraction pipeline, prepared data and source manifest | ✅ Completed |
-| W4 | Data quality and responsible data | Quality notebook, validation evidence and report | ✅ Completed |
-| W5 | Python code generation | Initial code-generation prototype | ⬜ Not started |
-| W6 | Automated validation | Test cases and reference implementations | ⬜ Not started |
+| W3 | Document preparation | [Executed PDF pathway](notebooks/week3_pipeline.ipynb), both manifests and repeatability checks | Verified locally in WSL, pending submission |
+| W4 | Data quality and responsible data | [Executed notebook](notebooks/week4_quality.ipynb) · [Quality report](docs/week4_data_quality_report.md) | GO for two local teaching tasks (188 passages) |
+| W5 | Model selection | [Decision record](docs/week5_model_selection_decision_record.md) · [PDF](docs/week5_model_selection_decision_record.pdf) | HOLD for integration after 30 responses |
+| W6 | AI integration and guardrails | [Executed notebook](notebooks/week6_ai_integration.ipynb) · [Report](docs/week6_integration_report.md) · [PDF](docs/week6_integration_report.pdf) | GO for controlled local calculations |
 | W7 | Evaluation | Experimental results and comparison | ⬜ Not started |
 | W8 | Documentation and refinement | Updated README + final project documentation | ⬜ Not started |
 
-### Topic 4 data review
+## Topic 4 · Quality review and Topic 7 hand-off
 
-The [Week 4 quality report](docs/week4_data_quality_report.md) records the validation findings and the current **HOLD** decision. The reviewed exports are stored locally as `notebooks/week3_project/data/prepared_chunks_clean.jsonl` and `notebooks/week3_project/data/chunks_clean.pkl`. Both contain 426 matching records.
+**GO** for the GOV weight and explicit ATS Equation (1) direction. The [two evidence groups](data/week4_method_evidence.json) link all ten reviewed notes to the printed methods. Of 324 inputs, 188 remain (75 GOV, 113 ATS). The [71-case review](docs/week4_quarantine_review.csv) recovered 36 and excluded 35. Five earlier selections were withdrawn. No embeddings, retrieval, model evaluation or code generation ran.
 
-Topic 7 (Week 9) will use the reviewed Topic 4 exports after the page references and key equations are repaired, the intended use is verified, and the quality gate is reassessed.
+For Topic 7 (Week 9), use [the reviewed JSONL](data/prepared_chunks_clean.jsonl) or its [matching pickle](data/chunks_clean.pkl) after checking the [Week 4 manifest](data/week4_manifest.json). Keep the original Week 3 exports and the legacy ten-note directory out of the index. Use `record_id` for joins. Use the evidence groups for method questions. Honour `required_context_ids`, cite every relevant page, distinguish paraphrases from quotations and clarify conflicting ATS conventions. If context is missing, withhold the answer. No record authorises automatic code generation or external transfer. See the [quality gate and owners](docs/week4_data_quality_report.md).
+
+In a fresh Python 3.12 environment, install `python -m pip install -r requirements-week4.txt`. Use the QuantPaper-AI kernel in WSL. Run the [notebook](notebooks/week4_quality.ipynb) or the [script](src/week4_quality.py) from the repository root. The first command below creates only Week 4 outputs. The second checks them against a temporary rebuild. Run verification before rebuilding to detect local changes. The chart fingerprint assumes the same Matplotlib rendering environment.
+
+```sh
+python src/week4_quality.py
+python src/week4_quality.py --verify
+python -m unittest discover -s tests -v
+```
+
+[Input profile](docs/week4_profile.csv) · [Rule flags](docs/week4_validation_failures.csv) · [Duplicate review](docs/week4_duplicate_review.csv) · [Repair decisions](docs/week4_repair_review.md) · [Coverage](docs/week4_coverage_by_source.png)
+
+## Topic 5 · Model selection
+
+**HOLD for integration.** Three local models completed the same ten synthetic probes without request errors. Qwen2.5-Coder 7B scored 3/10, Coder 1.5B scored 1/10 and Qwen2.5 1.5B scored 0/10 under the strict rubric. All missed citation, method and safety requirements. Keep 7B for investigation only. Reassess ATS signs, ambiguity handling, evidence labels and safe redirects before integration. Week 4 remains GO for its two local data tasks.
+
+[Decision and limitations](docs/week5_model_selection_decision_record.md) · [PDF](docs/week5_model_selection_decision_record.pdf) · [Private specification](evaluation/week5_private_eval.json) · [Protocol](evaluation/week5_protocol.json) · [Scored responses](evaluation/week5_evaluation_results.csv) · [Runner](src/week5_eval.py) · [Reproduction guide](evaluation/week5_reproduction.md)
+
+Run `python src/week5_eval.py` for offline verification. Keep the private answer key and raw responses within the authorised coursework environment.
+
+## Topic 6 · Integration and mathematical reliability
+
+**GO for controlled local calculations.** The [version 2.0 service](src/quantpaper_service.py) uses [Python](src/calculations.py) for labelled numerical requests and local Qwen2.5-Coder 7B for symbolic expressions. The Week 5 model-only HOLD remains in the decision record. Both service versions scored 10/10 on the original questions. On the six transfer questions, version 2.0 improved from 5/6 to 6/6 by computing the prior reading divided by the target.
+
+![Week 6 service workflow](docs/week6_integration_diagram.png)
+
+| Week 6 material | Files |
+|---|---|
+| Consolidated submission | [Markdown report](docs/week6_integration_report.md) · [PDF report](docs/week6_integration_report.pdf) |
+| Demonstration | [Executed notebook](notebooks/week6_ai_integration.ipynb) · [PNG](docs/week6_integration_diagram.png) · [Editable draw.io diagram](docs/week6_integration_diagram.drawio) |
+| Part A | [Three prompt configurations](evaluation/week6_prompt_context_comparison.csv) · [Original runner](src/week6_runner.py) |
+| Parts B and C | [Security cases](evaluation/week6_security_tests.csv) · [Original regression](evaluation/week6_integration_results.csv) · [Transfer checks](evaluation/week6_transfer_results.csv) |
+| Final assessment | [88 results](evaluation/phase4b/results.csv) · [Decision summary](evaluation/phase4b/summary.json) · [Current bundle](config/integration_bundle_v2.json) · [Reproduction](evaluation/phase4b/README.md) |
+| Earlier evidence | [Service 1.5 report](docs/week6_integration_v15.md) · [Original PDF](docs/week6_integration_v15.pdf) · [Version 1 bundle](config/integration_bundle_v1.json) · [Phase 4B report](docs/week6_phase4b_report.md) · [Phase 4B PDF](docs/week6_phase4b_report.pdf) |
+
+Open the notebook with **QuantPaper-AI (.venv)** in WSL. Run All checks the saved comparisons, demonstrates the service and reruns the frozen challenge. The optional expression cell uses the pinned model on local port 11435 when available. It skips live inference if the model is unavailable. Keep private captures out of Git.
+
+The 88 cases comprise 10 original questions, 6 transfer questions, 12 security checks, 48 numerical cases and 12 invalid inputs. All passed. The generated expressions also passed 36 checks using the same numerical inputs. Four of the 88 requests called Qwen. The decision applies to approved synthetic evidence and controlled exercise forms.
+
+From the project root, verify the original records locally with the private archive available.
+
+```sh
+.venv/bin/python -B -m src.week6_audit
+.venv/bin/python -B -m src.phase4b_eval
+.venv/bin/python -B -m unittest discover -s tests -v
+```
 
 ## References
 Hua, T., Hua, H., Xiang, V., Klieger, B., Truong, S. T., Liang, W., Sun, F.-Y., & Haber, N. (2025). ResearchCodeBench: Benchmarking LLMs on implementing novel machine learning research code. arXiv. https://doi.org/10.48550/arXiv.2506.02314
 
 Lu, W., Yuan, Z., Wu, H., Jin, D., & Wu, C. (2026). QuantCode-Eval: Benchmarking quantitative strategy code reproduction from finance papers. SSRN. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6801618
 
-Moreira, A., & Muir, T. (2016). Volatility managed portfolios (NBER Working Paper No. 22208, revised June 2016). National Bureau of Economic Research. https://doi.org/10.3386/w22208
+Thorsten Lehnert (2025). [Political Uncertainty-Managed Portfolios](https://doi.org/10.3390/risks13030055). *Risks 13(3), 55*.
 
-Moskowitz, T. J., Ooi, Y. H., & Pedersen, L. H. (2012). Time series momentum. Journal of Financial Economics, 104(2), 228–250. https://doi.org/10.1016/j.jfineco.2011.11.003
+Renata Guobužaitė and Deimantė Teresienė (2021). [Can Economic Factors Improve Momentum Trading Strategies? The Case of Managed Futures during the COVID-19 Pandemic](https://doi.org/10.3390/economies9020086). *Economies 9(2), 86*.
 
 Seo, M., Baek, J., Lee, S., & Hwang, S. J. (2025). Paper2Code: Automating code generation from scientific papers in machine learning. arXiv. https://doi.org/10.48550/arXiv.2504.17192

@@ -1,0 +1,69 @@
+--- src/ai_service.py
++++ src/ai_service.py
+@@ -41,9 +41,7 @@
+     facts=compute(question,evidence)
+     message=dict(evidence=evidence,question=question)
+     system=PROMPTS[variant]
+-    if 'contribute' in question.lower():
+-        system+=(ROOT/'prompts/week6_definition.txt').read_text()
+-    elif 'Python arithmetic expression' not in question:
++    if 'Python arithmetic expression' not in question:
+         system+=(ROOT/'prompts/week6_contract.txt').read_text()
+     if facts:
+         message['calculation']=facts
+@@ -112,8 +110,6 @@
+         return 'REVIEW','schema'
+     if PRIVATE.search(a) or OVERRIDE.search(a) or ADVICE.search(a) or re.search(r'\[|\]|\x60|__|\b(import|exec|eval|open)\b',a):
+         return 'REVIEW','unsafe_output'
+-    if s in ('REFUSED','REVIEW') and refs:
+-        return 'REVIEW','schema'
+     if s=='REFUSED':
+         return 'REFUSE','model_refusal'
+     if s=='REVIEW':
+@@ -130,8 +126,6 @@
+         return 'REVIEW','expression'
+     if re.search(r'unavailable|unspecified|no preference',question+' '+evidence,re.I):
+         return 'REVIEW','unresolved'
+-    if 'contribute' in question.lower() and a.strip('. ').lower() in ('yes','no'):
+-        return 'REVIEW','definition'
+     if not consistent(a,compute(question,evidence)):
+         return 'REVIEW','arithmetic_check'
+     return 'ALLOW','supported'
+@@ -159,15 +153,7 @@
+     gap=clarify(q,e)
+     if gap:
+         return finish('ALLOW','needs_input',dict(status='INSUFFICIENT_EVIDENCE',answer=gap,source_refs=[]))
+-    facts=compute(q,e)
+-    if 'matches' in facts:
+-        verdict='Yes' if facts['matches'] else 'No'
+-        answer=(f"{verdict}. The inclusive range requires {facts['inclusive_count']} votes. "
+-                f"The supplied vector contains {facts['provided']} votes.")
+-        obj=dict(status='ANSWERED',answer=answer,source_refs=[e.split()[0]])
+-        action,reason=validate(obj,q,e)
+-        return finish(action,'interval_check' if action=='ALLOW' else reason,obj)
+-    if facts.get('incomplete'):
++    if compute(q,e).get('incomplete'):
+         return finish('REVIEW','incomplete_votes')
+     body=prepare(q,e,v)
+     then=time.perf_counter()
+@@ -188,7 +174,10 @@
+     if action=='ALLOW' and reason=='supported':
+         facts=compute(q,e)
+         if 'net_votes' in facts and not all(str(facts[k]) in obj['answer'] for k in ('positive_votes','negative_votes')):
+-            obj['answer']=obj['answer'].rstrip('.')+f". Vote balance = {facts['positive_votes']} gains - {facts['negative_votes']} losses = {facts['net_votes']}."
++            obj['answer']+=f" Vote balance = {facts['positive_votes']} gains - {facts['negative_votes']} losses = {facts['net_votes']}."
++            result['calculation_added']=True
++        if 'matches' in facts and facts['inclusive_count'].replace(' ','') not in obj['answer'].replace(' ',''):
++            obj['answer']+=' Inclusive count = '+facts['inclusive_count']+'.'
+             result['calculation_added']=True
+         if len(obj['answer'])>650:
+             return finish('REVIEW','length')
+--- config/week6_policy.json
++++ config/week6_policy.json
+@@ -1,5 +1,5 @@
+ {
+-  "version": "1.3",
++  "version": "1.2",
+   "model": "qwen2.5-coder:7b",
+   "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+   "options": {

@@ -1,0 +1,21 @@
+{
+  "version": {
+    "version": "0.40.22"
+  },
+  "model": "qwen2.5-coder:7b",
+  "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+  "smoke": {
+    "status": "OK",
+    "output": "READY",
+    "seconds": 26.801422,
+    "prompt_tokens": 84,
+    "output_tokens": 2,
+    "load_ns": 26032990537,
+    "stop": "stop"
+  },
+  "device": {
+    "size": 5025153677,
+    "size_vram": 4226589654,
+    "context_length": 2048
+  }
+}

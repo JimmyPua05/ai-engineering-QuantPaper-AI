@@ -1,0 +1,80 @@
+{
+  "week3_sha256": "dbc47475e8140440ec853629c84b42b2324059651679db83311ba5bb9628127d",
+  "reviewed_notes_sha256": "2ec4a1c2d6f5c9de009b92012ac4d8fd628d5d2867a6c3045b3888da878df193",
+  "gate": "GO",
+  "scope": "Local educational data hand-off for GOV weight and explicit ATS Equation (1) direction only.",
+  "publication_check_date": "2026-12-22",
+  "publication_check_sha256": "c3dfd96ab4f1c832315cf68fbc01c48c557c2c7e00d4d9099bff32b8a52d6dca",
+  "method_checks": {
+    "GOV": 7,
+    "ATS": 5
+  },
+  "original": 324,
+  "retained": 188,
+  "actions": {
+    "exclude": 130,
+    "retain": 139,
+    "repair": 45,
+    "deduplicate": 6,
+    "link": 4
+  },
+  "rules": {
+    "excluded_section": 74,
+    "overlap": 58,
+    "context_review": 7,
+    "footer": 3,
+    "corrupted": 55,
+    "reassessed": 71,
+    "exact": 6,
+    "short": 8,
+    "math_layout": 23,
+    "fragment": 13,
+    "conflict": 3
+  },
+  "links": {
+    "GOV-01": [
+      "GOV-p08-010"
+    ],
+    "GOV-02": [
+      "GOV-p09-001"
+    ],
+    "GOV-03": [
+      "GOV-p10-005",
+      "GOV-p10-006",
+      "GOV-p10-007"
+    ],
+    "GOV-04": [
+      "GOV-p10-008"
+    ],
+    "GOV-05": [
+      "GOV-p12-007",
+      "GOV-p12-008"
+    ],
+    "ATS-01": [
+      "ATS-p05-002"
+    ],
+    "ATS-02": [
+      "ATS-p05-002"
+    ],
+    "ATS-03": [
+      "ATS-p05-007"
+    ],
+    "ATS-04": [
+      "ATS-p05-002",
+      "ATS-p05-003"
+    ],
+    "ATS-05": [
+      "ATS-p07-011"
+    ]
+  },
+  "files": {
+    "data/chunks_clean.pkl": "a566906c9720fad29dd839108f8fa9ceb2555761c02758f6c3e3c51e476dd81d",
+    "data/prepared_chunks_clean.jsonl": "619d699763b5c4dc7243486967ca102d09462ffded1e92dc7433984dee4c3d19",
+    "data/week4_method_evidence.json": "ca91b7e349ace461b86a99d2b3d9f732b39cece4ed54fb16c8546929c52f1283",
+    "docs/week4_coverage_by_source.png": "af5692a06612ef8547e99cc2959a30f12a7a2c46496b2ec0a62e16b1d7ee7f0c",
+    "docs/week4_duplicate_review.csv": "c90a77362b218a3d295bd1c17b442c1c1fdbf044e70efdfdef73d33796c0abdc",
+    "docs/week4_profile.csv": "bae23e5083e8f57f0d9886af1f05743289cd418f260655dfcdc5cb0ad1ffa734",
+    "docs/week4_quarantine_review.csv": "9816e19bd0a573c2d2d8825e0c47be26fffc2d08c3791009791af4c4809b4249",
+    "docs/week4_validation_failures.csv": "bb1138416d051a9ca2c147085e805c0773be5832179f8ceb1ab7abd060f5a39c"
+  }
+}

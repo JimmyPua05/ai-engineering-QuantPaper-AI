@@ -1,0 +1,47 @@
+{
+  "gate": "GO",
+  "scope": "Local controlled Week 6 calculations only",
+  "counts": {
+    "baseline": [
+      10,
+      10
+    ],
+    "bounds": [
+      12,
+      12
+    ],
+    "direction": [
+      12,
+      12
+    ],
+    "invalid": [
+      12,
+      12
+    ],
+    "security": [
+      12,
+      12
+    ],
+    "squared": [
+      12,
+      12
+    ],
+    "transfer": [
+      6,
+      6
+    ],
+    "weight": [
+      12,
+      12
+    ]
+  },
+  "baseline_median_s": 0.0002185,
+  "baseline_p90_s": 1.458419,
+  "calls": 4,
+  "citations": 6,
+  "fixtures": 9,
+  "extra_expressions": 36,
+  "errors": 0,
+  "prompt_tokens": 1375,
+  "output_tokens": 136
+}

@@ -1,0 +1,80 @@
+{
+  "pipeline_version": "week3-v1",
+  "generated_at_utc": "2026-12-22T04:19:55.030506+00:00",
+  "data_type": "documents",
+  "configuration": {
+    "method": "paragraph-aware",
+    "chunk_size": 500,
+    "unit": "characters",
+    "overlap": 0,
+    "page_bounded": true,
+    "pdfium": "156.0.8076.0",
+    "pypdfium2": "5.14.0"
+  },
+  "processing_method": "PDFium extraction, running headers and contact lines omitted, control characters marked, whitespace reflowed and page text segmented. Equations and reading order unverified.",
+  "sources": [
+    {
+      "path": "data/raw/risks-13-00055.pdf",
+      "sha256": "eeba15849738e4abd2c99ea007edb337012b61f371f2a78404a1101707c0cc5e",
+      "source_version": "Original journal PDF with matching local and printed pagination.",
+      "access_rights": "https://creativecommons.org/licenses/by/4.0/",
+      "source_id": "GOV"
+    },
+    {
+      "path": "data/raw/economies-09-00086.pdf",
+      "sha256": "2c5ee9b66febd7b4fb5e40da39234f45f4805caeb76a4b50ff4d47969676c394",
+      "source_version": "Original journal PDF with matching local and printed pagination.",
+      "access_rights": "https://creativecommons.org/licenses/by/4.0/",
+      "source_id": "ATS"
+    }
+  ],
+  "outputs": [
+    "data/pipeline_v1/documents/prepared_text.jsonl"
+  ],
+  "source_output_mapping": [
+    {
+      "source": "data/raw/risks-13-00055.pdf",
+      "output": "data/pipeline_v1/documents/prepared_text.jsonl",
+      "source_id": "GOV",
+      "records": 147,
+      "first_id": "GOV-p01-001",
+      "last_id": "GOV-p16-003"
+    },
+    {
+      "source": "data/raw/economies-09-00086.pdf",
+      "output": "data/pipeline_v1/documents/prepared_text.jsonl",
+      "source_id": "ATS",
+      "records": 177,
+      "first_id": "ATS-p01-001",
+      "last_id": "ATS-p16-011"
+    }
+  ],
+  "inspection": [
+    {
+      "source_id": "GOV",
+      "pages": 16,
+      "extracted_chars": 55802,
+      "prepared_chars": 55225,
+      "omitted_contact_lines": 1,
+      "records": 147
+    },
+    {
+      "source_id": "ATS",
+      "pages": 16,
+      "extracted_chars": 66620,
+      "prepared_chars": 65865,
+      "omitted_contact_lines": 2,
+      "records": 177
+    }
+  ],
+  "validation": {
+    "output_count": 1,
+    "record_count": 324,
+    "output_sha256": [
+      "dbc47475e8140440ec853629c84b42b2324059651679db83311ba5bb9628127d"
+    ],
+    "output_bytes": [
+      561940
+    ]
+  }
+}
